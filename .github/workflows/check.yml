@@ -1,0 +1,49 @@
+name: Verify TVBox and initialize Pages
+on:
+  workflow_dispatch:
+  push:
+    paths: [.github/workflows/check.yml]
+    branches: [main]
+permissions:
+  contents: read
+  pages: write
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Read public playlists and linked assets
+        run: |
+          python3 - <<'PY'
+          import urllib.request as web, re, json, xml.etree.ElementTree as ET
+          base='https://raw.githubusercontent.com/B0T-stan/tvbox-live/tv-output/'
+          def read(path):
+              with web.urlopen(base+path,timeout=30) as f:
+                  b=f.read()
+                  print(path, f.status, len(b))
+                  return b
+          m=read('live.m3u').decode()
+          s=json.loads(read('status.json'))
+          assert m.startswith('#EXTM3U') and m.count('#EXTINF:')==s['lines']
+          assert '#genre#' in read('live.txt').decode()
+          assert read('best.m3u').count(b'#EXTINF:')==s['channels']
+          assert json.loads(read('tvbox.json'))['lives'][0]['url']==base+'live.m3u'
+          epg=ET.fromstring(read('epg.xml'))
+          names={p.get('channel') for p in epg.findall('programme')}
+          print('CCTV missing guide:', sorted({'CCTV'+str(i) for i in range(1,18)}.union({'CCTV5+'})-names))
+          path=re.search(r'logos/[a-f0-9]+[.](?:png|jpg|webp)',m)[0]
+          assert len(read(path))>250
+          PY
+      - name: Check public DNS
+        run: |
+          for type in A AAAA CNAME; do
+            echo "$type"
+            dig +noall +comments +answer tv.466665.xyz "$type" || true
+          done
+      - name: Enable GitHub Actions Pages for this repository if missing
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if ! gh api "repos/$GITHUB_REPOSITORY/pages" --jq '[.html_url,.build_type,.status]'; then
+            gh api --method POST "repos/$GITHUB_REPOSITORY/pages" -f build_type=workflow --jq '[.html_url,.build_type,.status]'
+          fi

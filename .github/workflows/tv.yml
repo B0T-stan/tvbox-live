@@ -1,0 +1,83 @@
+name: TVBox
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [build.py, sources.txt]
+  schedule:
+    - cron: '17 18 * * *'
+concurrency:
+  group: tvbox
+  cancel-in-progress: false
+permissions:
+  contents: read
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: sudo apt-get update -qq && sudo apt-get install -y ffmpeg
+      - run: python3 build.py
+        env:
+          SITE_URL: ${{ vars.SITE_URL }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: channels
+          path: public/
+          retention-days: 2
+  publish:
+    needs: generate
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pages: read
+    outputs:
+      pages: ${{ steps.check.outputs.active }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: channels
+          path: public
+      - name: Publish playlists to dedicated branch
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          if git ls-remote --exit-code --heads origin tv-output; then
+            git fetch origin tv-output
+            git worktree add -b tv-output output FETCH_HEAD
+          else
+            git worktree add --detach output HEAD
+            git -C output switch --orphan tv-output
+          fi
+          git -C output rm -rq --ignore-unmatch -- .
+          cp -R public/. output/
+          git -C output add .
+          git -C output diff --cached --quiet || git -C output commit -m 'Refresh TVBox playlists and guide'
+          git -C output push origin HEAD:tv-output
+      - id: check
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ "$(gh api repos/${GITHUB_REPOSITORY}/pages --jq .build_type || true)" = workflow ]; then
+            echo "active=true" >> "$GITHUB_OUTPUT"
+          fi
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: public
+  pages:
+    if: needs.publish.outputs.pages == 'true'
+    needs: publish
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@v4

@@ -1,4 +1,4 @@
-name: Verify TVBox and initialize Pages
+name: Verify public TVBox files and DNS
 on:
   workflow_dispatch:
   push:
@@ -6,7 +6,6 @@ on:
     branches: [main]
 permissions:
   contents: read
-  pages: write
 jobs:
   check:
     runs-on: ubuntu-latest
@@ -40,10 +39,3 @@ jobs:
             echo "$type"
             dig +noall +comments +answer tv.466665.xyz "$type" || true
           done
-      - name: Enable GitHub Actions Pages for this repository if missing
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          if ! gh api "repos/$GITHUB_REPOSITORY/pages" --jq '[.html_url,.build_type,.status]'; then
-            gh api --method POST "repos/$GITHUB_REPOSITORY/pages" -f build_type=workflow --jq '[.html_url,.build_type,.status]'
-          fi

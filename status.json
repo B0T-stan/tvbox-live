@@ -1,94 +1,116 @@
 {
-  "updated": "2026-12-22T23:29:42.378457+08:00",
-  "channels": 321,
-  "lines": 487,
-  "hd": 281,
+  "updated": "2026-12-23T07:17:13.147788+08:00",
+  "channels": 335,
+  "lines": 507,
+  "hd": 294,
   "epg": 121,
-  "logos": 230,
+  "logos": 247,
   "quality": {
     "河北卫视": [
       {
         "height": 2160,
-        "delay": 1.17,
-        "mbps": 13.17,
-        "v6": false
-      },
-      {
-        "height": 1080,
-        "delay": 0.2,
-        "mbps": 83.11,
+        "delay": 0.85,
+        "mbps": 11.45,
         "v6": false
       },
       {
         "height": 1080,
         "delay": 0.24,
-        "mbps": 93.88,
+        "mbps": 117.12,
         "v6": false
       },
       {
         "height": 1080,
-        "delay": 0.5,
-        "mbps": 18.47,
-        "v6": false
-      }
-    ],
-    "江苏卫视": [
-      {
-        "height": 2160,
-        "delay": 1.72,
-        "mbps": 8.47,
+        "delay": 0.48,
+        "mbps": 22.4,
         "v6": false
       },
       {
-        "height": 1080,
-        "delay": 0.16,
-        "mbps": 87.12,
-        "v6": false
-      },
-      {
-        "height": 1080,
-        "delay": 0.2,
-        "mbps": 69.32,
-        "v6": false
-      },
-      {
-        "height": 1080,
-        "delay": 0.25,
-        "mbps": 86.8,
-        "v6": false
-      }
-    ],
-    "河北4K": [
-      {
-        "height": 2160,
-        "delay": 1.51,
-        "mbps": 7.56,
+        "height": 720,
+        "delay": 0.7,
+        "mbps": 9.19,
         "v6": false
       }
     ],
     "贵州卫视": [
       {
         "height": 2160,
-        "delay": 1.34,
-        "mbps": 6.57,
+        "delay": 0.94,
+        "mbps": 9.47,
         "v6": false
       },
       {
         "height": 1080,
         "delay": 0.16,
-        "mbps": 138.13,
+        "mbps": 91.64,
         "v6": false
       },
       {
         "height": 1080,
-        "delay": 0.17,
-        "mbps": 87.39,
+        "delay": 0.24,
+        "mbps": 110.55,
+        "v6": false
+      },
+      {
+        "height": 720,
+        "delay": 0.72,
+        "mbps": 14.64,
+        "v6": false
+      }
+    ],
+    "河北4K": [
+      {
+        "height": 2160,
+        "delay": 1.12,
+        "mbps": 10.99,
+        "v6": false
+      }
+    ],
+    "苏州4K": [
+      {
+        "height": 2160,
+        "delay": 1.2,
+        "mbps": 9.9,
+        "v6": false
+      },
+      {
+        "height": 720,
+        "delay": 0.61,
+        "mbps": 14.69,
+        "v6": false
+      }
+    ],
+    "江苏卫视": [
+      {
+        "height": 2160,
+        "delay": 1.8,
+        "mbps": 8.42,
         "v6": false
       },
       {
         "height": 1080,
-        "delay": 0.2,
-        "mbps": 90.35,
+        "delay": 0.16,
+        "mbps": 101.62,
+        "v6": false
+      },
+      {
+        "height": 1080,
+        "delay": 0.21,
+        "mbps": 80.18,
+        "v6": false
+      },
+      {
+        "height": 1080,
+        "delay": 0.24,
+        "mbps": 84.19,
+        "v6": false
+      }
+    ],
+    "CGTN法语": [
+      {
+        "height": 1080,
+        "delay": 0.03,
+        "mbps": 392.98,
         "v6": false
       }
     ],
@@ -96,7 +118,7 @@
       {
         "height": 1080,
         "delay": 0.03,
-        "mbps": 106.55,
+        "mbps": 91.01,
         "v6": false
       }
     ],
@@ -104,3053 +126,23 @@
       {
         "height": 1080,
         "delay": 0.11,
-        "mbps": 256.04,
-        "v6": false
-      }
-    ],
-    "CGTN法语": [
-      {
-        "height": 1080,
-        "delay": 0.11,
-        "mbps": 408.28,
+        "mbps": 234.02,
         "v6": false
       }
     ],
     "港台电视32": [
       {
         "height": 1080,
-        "delay": 0.14,
-        "mbps": 106.24,
-        "v6": false
-      }
-    ],
-    "CHC动作电影": [
-      {
-        "height": 1080,
-        "delay": 0.15,
-        "mbps": 108.76,
-        "v6": false
-      },
-      {
-        "height": 1080,
-        "delay": 0.16,
-        "mbps": 29.01,
-        "v6": false
-      },
-      {
-        "height": 1080,
-        "delay": 0.2,
-        "mbps": 144.33,
-        "v6": false
-      }
-    ],
-    "水浒传": [
-      {
-        "height": 1080,
-        "delay": 0.15,
-        "mbps": 86.53,
-        "v6": false
-      }
-    ],
-    "CCTV13": [
-      {
-        "height": 1080,
-        "delay": 0.15,
-        "mbps": 89.45,
-        "v6": false
-      },
-      {
-        "height": 1080,
-        "delay": 0.24,
-        "mbps": 87.8,
-        "v6": false
-      },
-      {
-        "height": 1080,
-        "delay": 0.43,
-        "mbps": 9.99,
-        "v6": false
-      },
-      {
-        "height": 1080,
-        "delay": 1.26,
-        "mbps": 14.02,
-        "v6": false
-      }
-    ],
-    "CHC家庭影院": [
-      {
-        "height": 1080,
-        "delay": 0.15,
-        "mbps": 83.14,
-        "v6": false
-      },
-      {
-        "height": 1080,
-        "delay": 0.16,
-        "mbps": 77.7,
-        "v6": false
-      },
-      {
-        "height": 1080,
-        "delay": 0.17,
-        "mbps": 49.04,
-        "v6": false
-      },
-      {
-        "height": 1080,
-        "delay": 0.2,
-        "mbps": 66.61,
-        "v6": false
-      }
-    ],
-    "西游记": [
-      {
-        "height": 1080,
-        "delay": 0.15,
-        "mbps": 69.38,
-        "v6": false
-      }
-    ],
-    "宁夏卫视": [
-      {
-        "height": 1080,
-        "delay": 0.15,
-        "mbps": 91.94,
-        "v6": false
-      },
-      {
-        "height": 1080,
-        "delay": 0.16,
-        "mbps": 65.76,
-        "v6": false
-      },
-      {
-        "height": 576,
-        "delay": 1.54,
-        "mbps": 12.73,
-        "v6": false
-      }
-    ],
-    "闯关东": [
-      {
-        "height": 1080,
-        "delay": 0.15,
-        "mbps": 100.14,
-        "v6": false
-      }
-    ],
-    "广西新闻": [
-      {
-        "height": 1080,
-        "delay": 0.15,
-        "mbps": 76.86,
-        "v6": false
-      },
-      {
-        "height": 1080,
-        "delay": 0.16,
-        "mbps": 92.82,
-        "v6": false
-      }
-    ],
-    "陕西卫视": [
-      {
-        "height": 1080,
-        "delay": 0.16,
-        "mbps": 83.72,
-        "v6": false
-      },
-      {
-        "height": 1080,
-        "delay": 0.16,
-        "mbps": 106.41,
-        "v6": false
-      },
-      {
-        "height": 1080,
-        "delay": 0.24,
-        "mbps": 84.94,
-        "v6": false
-      }
-    ],
-    "深圳卫视": [
-      {
-        "height": 1080,
-        "delay": 0.16,
-        "mbps": 62.33,
-        "v6": false
-      },
-      {
-        "height": 1080,
-        "delay": 0.2,
-        "mbps": 62.41,
-        "v6": false
-      },
-      {
-        "height": 1080,
-        "delay": 0.5,
-        "mbps": 15.69,
-        "v6": false
-      },
-      {
-        "height": 720,
-        "delay": 2.31,
-        "mbps": 12.92,
-        "v6": false
-      }
-    ],
-    "湖北卫视": [
-      {
-        "height": 1080,
-        "delay": 0.16,
-        "mbps": 79.76,
-        "v6": false
-      },
-      {
-        "height": 1080,
-        "delay": 0.24,
-        "mbps": 79.6,
-        "v6": false
-      },
-      {
-        "height": 1080,
-        "delay": 1.22,
-        "mbps": 17.14,
-        "v6": false
-      }
-    ],
-    "广东卫视": [
-      {
-        "height": 1080,
-        "delay": 0.16,
-        "mbps": 92.83,
-        "v6": false
-      },
-      {
-        "height": 1080,
-        "delay": 0.21,
-        "mbps": 86.86,
-        "v6": false
-      },
-      {
-        "height": 1080,
-        "delay": 0.24,
-        "mbps": 111.35,
-        "v6": false
-      },
-      {
-        "height": 1080,
-        "delay": 0.49,
-        "mbps": 16.29,
-        "v6": false
-      }
-    ],
-    "安徽卫视": [
-      {
-        "height": 1080,
-        "delay": 0.16,
-        "mbps": 49.66,
-        "v6": false
-      },
-      {
-        "height": 1080,
-        "delay": 0.16,
-        "mbps": 88.51,
-        "v6": false
-      },
-      {
-        "height": 1080,
-        "delay": 0.17,
-        "mbps": 60.79,
-        "v6": false
-      },
-      {
-        "height": 1080,
-        "delay": 0.23,
-        "mbps": 93.12,
-        "v6": false
-      }
-    ],
-    "CCTV3": [
-      {
-        "height": 1080,
-        "delay": 0.16,
-        "mbps": 89.93,
-        "v6": false
-      },
-      {
-        "height": 1080,
-        "delay": 0.16,
-        "mbps": 92.59,
-        "v6": false
-      },
-      {
-        "height": 720,
-        "delay": 0.16,
-        "mbps": 29.77,
-        "v6": false
-      },
-      {
-        "height": 720,
-        "delay": 0.24,
-        "mbps": 38.72,
-        "v6": false
-      }
-    ],
-    "湖南卫视": [
-      {
-        "height": 1080,
-        "delay": 0.16,
-        "mbps": 90.61,
-        "v6": false
-      },
-      {
-        "height": 1080,
-        "delay": 0.24,
-        "mbps": 82.43,
-        "v6": false
-      },
-      {
-        "height": 1080,
-        "delay": 0.87,
-        "mbps": 47.93,
-        "v6": false
-      },
-      {
-        "height": 720,
-        "delay": 0.16,
-        "mbps": 27.55,
-        "v6": false
-      }
-    ],
-    "新疆卫视": [
-      {
-        "height": 1080,
-        "delay": 0.16,
-        "mbps": 79.82,
-        "v6": false
-      },
-      {
-        "height": 1080,
-        "delay": 0.16,
-        "mbps": 92.81,
-        "v6": false
-      },
-      {
-        "height": 1080,
-        "delay": 0.2,
-        "mbps": 87.33,
-        "v6": false
-      },
-      {
-        "height": 1080,
-        "delay": 0.24,
-        "mbps": 93.76,
-        "v6": false
-      }
-    ],
-    "CCTV10": [
-      {
-        "height": 1080,
-        "delay": 0.16,
-        "mbps": 97.21,
-        "v6": false
-      },
-      {
-        "height": 1080,
-        "delay": 0.16,
-        "mbps": 62.81,
-        "v6": false
-      },
-      {
-        "height": 720,
-        "delay": 0.16,
-        "mbps": 36.45,
-        "v6": false
-      },
-      {
-        "height": 720,
-        "delay": 0.21,
-        "mbps": 57.96,
-        "v6": false
-      }
-    ],
-    "CCTV6": [
-      {
-        "height": 1080,
-        "delay": 0.16,
-        "mbps": 69.35,
-        "v6": false
-      },
-      {
-        "height": 1080,
-        "delay": 0.24,
-        "mbps": 75.78,
-        "v6": false
-      },
-      {
-        "height": 720,
-        "delay": 0.16,
-        "mbps": 78.3,
-        "v6": false
-      },
-      {
-        "height": 720,
-        "delay": 0.16,
-        "mbps": 91.08,
-        "v6": false
-      }
-    ],
-    "CCTV17": [
-      {
-        "height": 1080,
-        "delay": 0.16,
-        "mbps": 107.09,
-        "v6": false
-      },
-      {
-        "height": 1080,
-        "delay": 0.25,
-        "mbps": 73.2,
-        "v6": false
-      },
-      {
-        "height": 720,
-        "delay": 0.2,
-        "mbps": 36.4,
-        "v6": false
-      }
-    ],
-    "CCTV2": [
-      {
-        "height": 1080,
-        "delay": 0.16,
-        "mbps": 108.53,
-        "v6": false
-      },
-      {
-        "height": 720,
-        "delay": 0.16,
-        "mbps": 24.93,
-        "v6": false
-      },
-      {
-        "height": 720,
-        "delay": 0.16,
-        "mbps": 22.36,
-        "v6": false
-      },
-      {
-        "height": 720,
-        "delay": 0.16,
-        "mbps": 25.05,
-        "v6": false
-      }
-    ],
-    "CCTV11": [
-      {
-        "height": 1080,
-        "delay": 0.16,
-        "mbps": 76.38,
-        "v6": false
-      },
-      {
-        "height": 1080,
-        "delay": 0.16,
-        "mbps": 87.0,
-        "v6": false
-      },
-      {
-        "height": 1080,
-        "delay": 0.21,
-        "mbps": 92.29,
-        "v6": false
-      },
-      {
-        "height": 720,
-        "delay": 0.16,
-        "mbps": 18.08,
-        "v6": false
-      }
-    ],
-    "辽宁卫视": [
-      {
-        "height": 1080,
-        "delay": 0.16,
-        "mbps": 91.59,
-        "v6": false
-      },
-      {
-        "height": 1080,
-        "delay": 0.16,
-        "mbps": 90.42,
-        "v6": false
-      },
-      {
-        "height": 1080,
-        "delay": 0.16,
-        "mbps": 103.24,
-        "v6": false
-      },
-      {
-        "height": 1080,
-        "delay": 0.2,
-        "mbps": 90.67,
-        "v6": false
-      }
-    ],
-    "山西卫视": [
-      {
-        "height": 1080,
-        "delay": 0.16,
-        "mbps": 98.73,
-        "v6": false
-      },
-      {
-        "height": 1080,
-        "delay": 0.16,
-        "mbps": 67.58,
-        "v6": false
-      },
-      {
-        "height": 1080,
-        "delay": 0.24,
-        "mbps": 68.25,
-        "v6": false
-      }
-    ],
-    "港台电视31": [
-      {
-        "height": 1080,
-        "delay": 0.16,
-        "mbps": 93.79,
-        "v6": false
-      }
-    ],
-    "山东卫视": [
-      {
-        "height": 1080,
-        "delay": 0.16,
-        "mbps": 73.2,
-        "v6": false
-      },
-      {
-        "height": 1080,
-        "delay": 0.16,
-        "mbps": 89.67,
-        "v6": false
-      },
-      {
-        "height": 1080,
-        "delay": 0.21,
-        "mbps": 81.57,
-        "v6": false
-      },
-      {
-        "height": 1080,
-        "delay": 0.25,
-        "mbps": 104.44,
-        "v6": false
-      }
-    ],
-    "三沙卫视": [
-      {
-        "height": 1080,
-        "delay": 0.16,
-        "mbps": 104.66,
-        "v6": false
-      },
-      {
-        "height": 1080,
-        "delay": 0.16,
-        "mbps": 94.53,
-        "v6": false
-      },
-      {
-        "height": 1080,
-        "delay": 0.2,
-        "mbps": 105.81,
-        "v6": false
-      },
-      {
-        "height": 720,
-        "delay": 1.24,
-        "mbps": 12.66,
-        "v6": false
-      }
-    ],
-    "江西卫视": [
-      {
-        "height": 1080,
-        "delay": 0.16,
-        "mbps": 96.4,
-        "v6": false
-      },
-      {
-        "height": 1080,
-        "delay": 0.21,
-        "mbps": 95.28,
-        "v6": false
-      },
-      {
-        "height": 1080,
-        "delay": 0.42,
-        "mbps": 13.14,
-        "v6": false
-      },
-      {
-        "height": 1080,
-        "delay": 0.72,
-        "mbps": 96.14,
-        "v6": false
-      }
-    ],
-    "浙江卫视": [
-      {
-        "height": 1080,
-        "delay": 0.16,
-        "mbps": 87.69,
-        "v6": false
-      },
-      {
-        "height": 1080,
-        "delay": 0.21,
-        "mbps": 87.66,
-        "v6": false
-      },
-      {
-        "height": 1080,
-        "delay": 0.25,
-        "mbps": 88.61,
-        "v6": false
-      },
-      {
-        "height": 1080,
-        "delay": 0.36,
-        "mbps": 63.63,
-        "v6": false
-      }
-    ],
-    "吉林卫视": [
-      {
-        "height": 1080,
-        "delay": 0.16,
-        "mbps": 71.44,
-        "v6": false
-      },
-      {
-        "height": 1080,
-        "delay": 0.2,
-        "mbps": 80.77,
-        "v6": false
-      },
-      {
-        "height": 1080,
-        "delay": 0.25,
-        "mbps": 73.31,
-        "v6": false
-      },
-      {
-        "height": 1080,
-        "delay": 0.5,
-        "mbps": 15.07,
-        "v6": false
-      }
-    ],
-    "大湾区卫视": [
-      {
-        "height": 1080,
-        "delay": 0.16,
-        "mbps": 98.99,
-        "v6": false
-      },
-      {
-        "height": 1080,
-        "delay": 0.17,
-        "mbps": 88.62,
-        "v6": false
-      },
-      {
-        "height": 1080,
-        "delay": 0.2,
-        "mbps": 90.65,
-        "v6": false
-      },
-      {
-        "height": 1080,
-        "delay": 0.25,
-        "mbps": 73.54,
-        "v6": false
-      }
-    ],
-    "广西卫视": [
-      {
-        "height": 1080,
-        "delay": 0.16,
-        "mbps": 79.97,
-        "v6": false
-      },
-      {
-        "height": 1080,
-        "delay": 0.17,
-        "mbps": 76.24,
-        "v6": false
-      },
-      {
-        "height": 1080,
-        "delay": 0.2,
-        "mbps": 87.33,
-        "v6": false
-      },
-      {
-        "height": 1080,
-        "delay": 0.24,
-        "mbps": 81.34,
-        "v6": false
-      }
-    ],
-    "CCTV8K": [
-      {
-        "height": 1080,
-        "delay": 0.16,
-        "mbps": 110.12,
-        "v6": false
-      },
-      {
-        "height": 1080,
-        "delay": 0.23,
-        "mbps": 102.87,
-        "v6": false
-      }
-    ],
-    "青海卫视": [
-      {
-        "height": 1080,
-        "delay": 0.16,
-        "mbps": 98.97,
-        "v6": false
-      },
-      {
-        "height": 1080,
-        "delay": 0.23,
-        "mbps": 99.6,
-        "v6": false
-      },
-      {
-        "height": 1080,
-        "delay": 0.49,
-        "mbps": 14.79,
-        "v6": false
-      }
-    ],
-    "CCTV7": [
-      {
-        "height": 1080,
-        "delay": 0.16,
-        "mbps": 82.55,
-        "v6": false
-      },
-      {
-        "height": 1080,
-        "delay": 0.16,
-        "mbps": 86.08,
-        "v6": false
-      },
-      {
-        "height": 720,
-        "delay": 0.16,
-        "mbps": 35.26,
-        "v6": false
-      },
-      {
-        "height": 720,
-        "delay": 0.24,
-        "mbps": 30.25,
-        "v6": false
-      }
-    ],
-    "CETV-1": [
-      {
-        "height": 1080,
-        "delay": 0.16,
-        "mbps": 106.49,
-        "v6": false
-      },
-      {
-        "height": 1080,
-        "delay": 0.23,
-        "mbps": 107.64,
-        "v6": false
-      },
-      {
-        "height": 1080,
-        "delay": 0.5,
-        "mbps": 9.85,
-        "v6": false
-      },
-      {
-        "height": 720,
-        "delay": 0.71,
-        "mbps": 7.44,
-        "v6": false
-      }
-    ],
-    "CCTV15": [
-      {
-        "height": 1080,
-        "delay": 0.16,
-        "mbps": 89.29,
-        "v6": false
-      },
-      {
-        "height": 1080,
-        "delay": 0.25,
-        "mbps": 81.54,
-        "v6": false
-      },
-      {
-        "height": 720,
-        "delay": 0.16,
-        "mbps": 55.76,
-        "v6": false
-      },
-      {
-        "height": 720,
-        "delay": 0.17,
-        "mbps": 73.04,
-        "v6": false
-      }
-    ],
-    "河南卫视": [
-      {
-        "height": 1080,
-        "delay": 0.16,
-        "mbps": 108.09,
-        "v6": false
-      },
-      {
-        "height": 1080,
-        "delay": 0.24,
-        "mbps": 108.15,
-        "v6": false
-      },
-      {
-        "height": 720,
-        "delay": 0.66,
-        "mbps": 18.71,
-        "v6": false
-      },
-      {
-        "height": 720,
-        "delay": 0.71,
-        "mbps": 9.9,
-        "v6": false
-      }
-    ],
-    "云南卫视": [
-      {
-        "height": 1080,
-        "delay": 0.16,
-        "mbps": 82.27,
-        "v6": false
-      },
-      {
-        "height": 1080,
-        "delay": 0.17,
-        "mbps": 87.69,
-        "v6": false
-      },
-      {
-        "height": 1080,
-        "delay": 0.23,
-        "mbps": 86.05,
-        "v6": false
-      },
-      {
-        "height": 1080,
-        "delay": 0.5,
-        "mbps": 15.54,
-        "v6": false
-      }
-    ],
-    "天津卫视": [
-      {
-        "height": 1080,
-        "delay": 0.16,
-        "mbps": 84.18,
-        "v6": false
-      },
-      {
-        "height": 1080,
-        "delay": 0.2,
-        "mbps": 82.82,
-        "v6": false
-      },
-      {
-        "height": 1080,
-        "delay": 0.23,
-        "mbps": 100.32,
-        "v6": false
-      }
-    ],
-    "东南卫视": [
-      {
-        "height": 1080,
-        "delay": 0.16,
-        "mbps": 81.33,
-        "v6": false
-      },
-      {
-        "height": 1080,
-        "delay": 0.2,
-        "mbps": 74.48,
-        "v6": false
-      },
-      {
-        "height": 1080,
-        "delay": 0.24,
-        "mbps": 116.29,
-        "v6": false
-      },
-      {
-        "height": 1080,
-        "delay": 1.5,
-        "mbps": 16.43,
-        "v6": false
-      }
-    ],
-    "广西国际": [
-      {
-        "height": 1080,
-        "delay": 0.16,
-        "mbps": 108.5,
-        "v6": false
-      },
-      {
-        "height": 1080,
-        "delay": 0.16,
-        "mbps": 94.11,
-        "v6": false
-      },
-      {
-        "height": 1080,
-        "delay": 0.17,
-        "mbps": 108.73,
-        "v6": false
-      },
-      {
-        "height": 1080,
-        "delay": 0.2,
-        "mbps": 111.07,
-        "v6": false
-      }
-    ],
-    "北京卫视": [
-      {
-        "height": 1080,
-        "delay": 0.16,
-        "mbps": 51.4,
-        "v6": false
-      },
-      {
-        "height": 1080,
-        "delay": 0.2,
-        "mbps": 73.37,
-        "v6": false
-      },
-      {
-        "height": 1080,
-        "delay": 0.25,
-        "mbps": 64.82,
-        "v6": false
-      },
-      {
-        "height": 1080,
-        "delay": 0.5,
-        "mbps": 18.01,
-        "v6": false
-      }
-    ],
-    "东方卫视": [
-      {
-        "height": 1080,
-        "delay": 0.16,
-        "mbps": 76.74,
-        "v6": false
-      },
-      {
-        "height": 1080,
-        "delay": 0.2,
-        "mbps": 116.65,
-        "v6": false
-      },
-      {
-        "height": 1080,
-        "delay": 0.25,
-        "mbps": 114.94,
-        "v6": false
-      }
-    ],
-    "CCTV9": [
-      {
-        "height": 1080,
-        "delay": 0.16,
-        "mbps": 76.55,
-        "v6": false
-      },
-      {
-        "height": 1080,
-        "delay": 0.25,
-        "mbps": 77.17,
-        "v6": false
-      },
-      {
-        "height": 720,
-        "delay": 0.15,
-        "mbps": 52.24,
-        "v6": false
-      },
-      {
-        "height": 720,
-        "delay": 0.16,
-        "mbps": 45.8,
-        "v6": false
-      }
-    ],
-    "西藏卫视": [
-      {
-        "height": 1080,
-        "delay": 0.16,
-        "mbps": 71.14,
-        "v6": false
-      },
-      {
-        "height": 1080,
-        "delay": 0.25,
-        "mbps": 92.84,
-        "v6": false
-      },
-      {
-        "height": 1080,
-        "delay": 0.5,
-        "mbps": 15.48,
-        "v6": false
-      },
-      {
-        "height": 576,
-        "delay": 0.41,
-        "mbps": 12.11,
-        "v6": false
-      }
-    ],
-    "内蒙古卫视": [
-      {
-        "height": 1080,
-        "delay": 0.16,
+        "delay": 0.11,
         "mbps": 80.19,
-        "v6": false
-      },
-      {
-        "height": 1080,
-        "delay": 0.25,
-        "mbps": 83.23,
-        "v6": false
-      },
-      {
-        "height": 1080,
-        "delay": 0.56,
-        "mbps": 11.67,
-        "v6": false
-      },
-      {
-        "height": 576,
-        "delay": 0.52,
-        "mbps": 11.09,
-        "v6": false
-      }
-    ],
-    "重庆卫视": [
-      {
-        "height": 1080,
-        "delay": 0.16,
-        "mbps": 81.31,
-        "v6": false
-      },
-      {
-        "height": 1080,
-        "delay": 0.24,
-        "mbps": 100.76,
-        "v6": false
-      }
-    ],
-    "CCTV4": [
-      {
-        "height": 1080,
-        "delay": 0.16,
-        "mbps": 59.22,
-        "v6": false
-      },
-      {
-        "height": 720,
-        "delay": 0.16,
-        "mbps": 26.76,
-        "v6": false
-      },
-      {
-        "height": 720,
-        "delay": 0.17,
-        "mbps": 24.64,
-        "v6": false
-      }
-    ],
-    "四川卫视": [
-      {
-        "height": 1080,
-        "delay": 0.17,
-        "mbps": 104.22,
-        "v6": false
-      },
-      {
-        "height": 1080,
-        "delay": 0.2,
-        "mbps": 102.19,
-        "v6": false
-      },
-      {
-        "height": 1080,
-        "delay": 0.24,
-        "mbps": 100.07,
-        "v6": false
-      }
-    ],
-    "CCTV14": [
-      {
-        "height": 1080,
-        "delay": 0.17,
-        "mbps": 111.32,
-        "v6": false
-      },
-      {
-        "height": 1080,
-        "delay": 0.24,
-        "mbps": 87.55,
-        "v6": false
-      },
-      {
-        "height": 720,
-        "delay": 0.16,
-        "mbps": 30.83,
-        "v6": false
-      },
-      {
-        "height": 720,
-        "delay": 0.16,
-        "mbps": 41.5,
-        "v6": false
-      }
-    ],
-    "黑龙江卫视": [
-      {
-        "height": 1080,
-        "delay": 0.17,
-        "mbps": 111.39,
-        "v6": false
-      },
-      {
-        "height": 1080,
-        "delay": 0.21,
-        "mbps": 88.72,
-        "v6": false
-      },
-      {
-        "height": 1080,
-        "delay": 0.24,
-        "mbps": 107.94,
-        "v6": false
-      },
-      {
-        "height": 1080,
-        "delay": 0.5,
-        "mbps": 17.81,
-        "v6": false
-      }
-    ],
-    "CBCNews": [
-      {
-        "height": 1080,
-        "delay": 0.17,
-        "mbps": 93.62,
-        "v6": false
-      }
-    ],
-    "TraceSports": [
-      {
-        "height": 1080,
-        "delay": 0.17,
-        "mbps": 424.64,
-        "v6": false
-      }
-    ],
-    "都市剧场": [
-      {
-        "height": 1080,
-        "delay": 0.2,
-        "mbps": 86.31,
-        "v6": false
-      }
-    ],
-    "CCTV12": [
-      {
-        "height": 1080,
-        "delay": 0.2,
-        "mbps": 77.82,
-        "v6": false
-      },
-      {
-        "height": 720,
-        "delay": 0.16,
-        "mbps": 44.15,
-        "v6": false
-      },
-      {
-        "height": 720,
-        "delay": 0.16,
-        "mbps": 26.47,
-        "v6": false
-      }
-    ],
-    "CCTV兵器科技": [
-      {
-        "height": 1080,
-        "delay": 0.2,
-        "mbps": 93.47,
-        "v6": false
-      }
-    ],
-    "CCTV风云剧场": [
-      {
-        "height": 1080,
-        "delay": 0.2,
-        "mbps": 67.23,
-        "v6": false
-      }
-    ],
-    "欢笑剧场": [
-      {
-        "height": 1080,
-        "delay": 0.2,
-        "mbps": 108.07,
-        "v6": false
-      }
-    ],
-    "CCTV卫生健康": [
-      {
-        "height": 1080,
-        "delay": 0.2,
-        "mbps": 72.5,
-        "v6": false
-      }
-    ],
-    "甘肃卫视": [
-      {
-        "height": 1080,
-        "delay": 0.2,
-        "mbps": 74.55,
-        "v6": false
-      },
-      {
-        "height": 1080,
-        "delay": 0.24,
-        "mbps": 56.02,
-        "v6": false
-      },
-      {
-        "height": 1080,
-        "delay": 0.5,
-        "mbps": 16.3,
-        "v6": false
-      }
-    ],
-    "CCTV女性时尚": [
-      {
-        "height": 1080,
-        "delay": 0.2,
-        "mbps": 77.79,
-        "v6": false
-      }
-    ],
-    "CCTV风云音乐": [
-      {
-        "height": 1080,
-        "delay": 0.2,
-        "mbps": 73.38,
-        "v6": false
-      }
-    ],
-    "CCTV4K": [
-      {
-        "height": 1080,
-        "delay": 0.2,
-        "mbps": 45.46,
-        "v6": false
-      }
-    ],
-    "CCTV高尔夫网球": [
-      {
-        "height": 1080,
-        "delay": 0.2,
-        "mbps": 79.08,
-        "v6": false
-      }
-    ],
-    "CCTV5+": [
-      {
-        "height": 1080,
-        "delay": 0.2,
-        "mbps": 77.49,
-        "v6": false
-      },
-      {
-        "height": 1080,
-        "delay": 1.29,
-        "mbps": 16.21,
-        "v6": false
-      }
-    ],
-    "CCTV第一剧场": [
-      {
-        "height": 1080,
-        "delay": 0.2,
-        "mbps": 91.96,
-        "v6": false
-      }
-    ],
-    "CCTV世界地理": [
-      {
-        "height": 1080,
-        "delay": 0.2,
-        "mbps": 72.8,
-        "v6": false
-      }
-    ],
-    "CCTV文化精品": [
-      {
-        "height": 1080,
-        "delay": 0.21,
-        "mbps": 85.15,
-        "v6": false
-      }
-    ],
-    "CCTV风云足球": [
-      {
-        "height": 1080,
-        "delay": 0.21,
-        "mbps": 89.3,
-        "v6": false
-      }
-    ],
-    "CCTV怀旧剧场": [
-      {
-        "height": 1080,
-        "delay": 0.21,
-        "mbps": 33.23,
-        "v6": false
-      }
-    ],
-    "CCTV16": [
-      {
-        "height": 1080,
-        "delay": 0.21,
-        "mbps": 74.08,
-        "v6": false
-      }
-    ],
-    "CCTV台球": [
-      {
-        "height": 1080,
-        "delay": 0.21,
-        "mbps": 71.75,
-        "v6": false
-      }
-    ],
-    "WildEarth": [
-      {
-        "height": 1080,
-        "delay": 0.23,
-        "mbps": 380.54,
-        "v6": false
-      }
-    ],
-    "CCTV1": [
-      {
-        "height": 1080,
-        "delay": 0.24,
-        "mbps": 84.19,
-        "v6": false
-      },
-      {
-        "height": 720,
-        "delay": 0.16,
-        "mbps": 27.11,
-        "v6": false
-      },
-      {
-        "height": 720,
-        "delay": 0.16,
-        "mbps": 30.53,
-        "v6": false
-      },
-      {
-        "height": 720,
-        "delay": 0.2,
-        "mbps": 28.89,
-        "v6": false
-      }
-    ],
-    "ABCNewsLive": [
-      {
-        "height": 1080,
-        "delay": 0.27,
-        "mbps": 267.63,
         "v6": false
       }
     ],
     "CNA": [
       {
         "height": 1080,
-        "delay": 0.27,
-        "mbps": 307.96,
-        "v6": false
-      }
-    ],
-    "VIUTV": [
-      {
-        "height": 1080,
-        "delay": 0.27,
-        "mbps": 92.55,
-        "v6": false
-      },
-      {
-        "height": 1080,
-        "delay": 0.45,
-        "mbps": 222.36,
-        "v6": false
-      }
-    ],
-    "WionNews": [
-      {
-        "height": 1080,
-        "delay": 0.27,
-        "mbps": 340.02,
-        "v6": false
-      }
-    ],
-    "无线新闻台": [
-      {
-        "height": 1080,
-        "delay": 0.28,
-        "mbps": 67.83,
-        "v6": false
-      },
-      {
-        "height": 1080,
-        "delay": 0.37,
-        "mbps": 99.26,
-        "v6": false
-      },
-      {
-        "height": 720,
-        "delay": 0.16,
-        "mbps": 30.89,
-        "v6": false
-      }
-    ],
-    "CGTN西语": [
-      {
-        "height": 1080,
-        "delay": 0.33,
-        "mbps": 263.51,
-        "v6": false
-      }
-    ],
-    "明珠台": [
-      {
-        "height": 1080,
-        "delay": 0.34,
-        "mbps": 117.28,
-        "v6": false
-      },
-      {
-        "height": 1080,
-        "delay": 2.42,
-        "mbps": 92.98,
-        "v6": false
-      }
-    ],
-    "翡翠台": [
-      {
-        "height": 1080,
-        "delay": 0.35,
-        "mbps": 248.79,
-        "v6": false
-      },
-      {
-        "height": 1080,
-        "delay": 1.99,
-        "mbps": 74.1,
-        "v6": false
-      }
-    ],
-    "凤凰卫视台": [
-      {
-        "height": 1080,
-        "delay": 0.42,
-        "mbps": 212.41,
-        "v6": false
-      }
-    ],
-    "浙江经济": [
-      {
-        "height": 1080,
-        "delay": 0.43,
-        "mbps": 9.23,
-        "v6": false
-      }
-    ],
-    "浙江公共新闻": [
-      {
-        "height": 1080,
-        "delay": 0.43,
-        "mbps": 8.0,
-        "v6": false
-      }
-    ],
-    "浙江经济生活": [
-      {
-        "height": 1080,
-        "delay": 0.44,
-        "mbps": 11.25,
-        "v6": false
-      }
-    ],
-    "TVB星河": [
-      {
-        "height": 1080,
-        "delay": 0.46,
-        "mbps": 152.97,
-        "v6": false
-      }
-    ],
-    "广东体育": [
-      {
-        "height": 1080,
-        "delay": 0.48,
-        "mbps": 125.99,
-        "v6": false
-      },
-      {
-        "height": 1080,
-        "delay": 0.51,
-        "mbps": 41.01,
-        "v6": false
-      },
-      {
-        "height": 720,
-        "delay": 0.31,
-        "mbps": 70.98,
-        "v6": false
-      }
-    ],
-    "凤凰香港台": [
-      {
-        "height": 1080,
-        "delay": 0.48,
-        "mbps": 138.67,
-        "v6": false
-      },
-      {
-        "height": 1080,
-        "delay": 0.62,
-        "mbps": 164.5,
-        "v6": false
-      }
-    ],
-    "纪实科教": [
-      {
-        "height": 1080,
-        "delay": 0.49,
-        "mbps": 9.71,
-        "v6": false
-      }
-    ],
-    "衢江新闻综合": [
-      {
-        "height": 1080,
-        "delay": 0.49,
-        "mbps": 8.96,
-        "v6": false
-      }
-    ],
-    "辽宁都市": [
-      {
-        "height": 1080,
-        "delay": 0.5,
-        "mbps": 12.19,
-        "v6": false
-      }
-    ],
-    "辽宁经济": [
-      {
-        "height": 1080,
-        "delay": 0.5,
-        "mbps": 9.72,
-        "v6": false
-      }
-    ],
-    "RTHK32": [
-      {
-        "height": 1080,
-        "delay": 0.5,
-        "mbps": 129.3,
-        "v6": false
-      }
-    ],
-    "HOYTV": [
-      {
-        "height": 1080,
-        "delay": 0.5,
-        "mbps": 60.65,
-        "v6": false
-      },
-      {
-        "height": 1080,
-        "delay": 0.54,
-        "mbps": 67.36,
-        "v6": false
-      }
-    ],
-    "TVBS亚洲": [
-      {
-        "height": 1080,
-        "delay": 0.13,
-        "mbps": 7.66,
-        "v6": false
-      }
-    ],
-    "松阳综合": [
-      {
-        "height": 1080,
-        "delay": 0.51,
-        "mbps": 20.07,
-        "v6": false
-      }
-    ],
-    "朝阳新闻综合": [
-      {
-        "height": 1080,
-        "delay": 0.52,
-        "mbps": 15.75,
-        "v6": false
-      }
-    ],
-    "辽宁生活": [
-      {
-        "height": 1080,
-        "delay": 0.52,
-        "mbps": 14.69,
-        "v6": false
-      }
-    ],
-    "AstroAOD": [
-      {
-        "height": 1080,
-        "delay": 0.52,
-        "mbps": 103.51,
-        "v6": false
-      }
-    ],
-    "海南卫视": [
-      {
-        "height": 1080,
-        "delay": 0.53,
-        "mbps": 16.5,
-        "v6": false
-      }
-    ],
-    "新视觉": [
-      {
-        "height": 1080,
-        "delay": 0.53,
-        "mbps": 15.37,
-        "v6": false
-      }
-    ],
-    "华丽翡翠台": [
-      {
-        "height": 1080,
-        "delay": 0.54,
-        "mbps": 86.96,
-        "v6": false
-      }
-    ],
-    "凤凰资讯台": [
-      {
-        "height": 1080,
-        "delay": 0.54,
-        "mbps": 154.66,
-        "v6": false
-      },
-      {
-        "height": 1080,
-        "delay": 0.65,
-        "mbps": 151.38,
-        "v6": false
-      }
-    ],
-    "广东珠江": [
-      {
-        "height": 1080,
-        "delay": 0.56,
-        "mbps": 74.57,
-        "v6": false
-      },
-      {
-        "height": 720,
-        "delay": 0.7,
-        "mbps": 15.42,
-        "v6": false
-      }
-    ],
-    "永嘉新闻综合": [
-      {
-        "height": 1080,
-        "delay": 0.57,
-        "mbps": 12.05,
-        "v6": false
-      }
-    ],
-    "KangbaTV": [
-      {
-        "height": 1080,
-        "delay": 0.57,
-        "mbps": 10.7,
-        "v6": false
-      }
-    ],
-    "余杭未来E": [
-      {
-        "height": 1080,
-        "delay": 0.59,
-        "mbps": 10.2,
-        "v6": false
-      }
-    ],
-    "TVB娱乐新闻台": [
-      {
-        "height": 1080,
-        "delay": 0.61,
-        "mbps": 118.27,
-        "v6": false
-      }
-    ],
-    "RTHK31": [
-      {
-        "height": 1080,
-        "delay": 0.63,
-        "mbps": 134.3,
-        "v6": false
-      }
-    ],
-    "福州生活": [
-      {
-        "height": 1080,
-        "delay": 0.63,
-        "mbps": 14.99,
-        "v6": false
-      }
-    ],
-    "环球旅游": [
-      {
-        "height": 1080,
-        "delay": 0.63,
-        "mbps": 17.94,
-        "v6": false
-      }
-    ],
-    "凤凰中文台": [
-      {
-        "height": 1080,
-        "delay": 0.63,
-        "mbps": 188.54,
-        "v6": false
-      }
-    ],
-    "辽宁公共": [
-      {
-        "height": 1080,
-        "delay": 0.64,
-        "mbps": 16.38,
-        "v6": false
-      }
-    ],
-    "TVBPlus": [
-      {
-        "height": 1080,
-        "delay": 0.64,
-        "mbps": 70.38,
-        "v6": false
-      }
-    ],
-    "浙江经视": [
-      {
-        "height": 1080,
-        "delay": 0.65,
-        "mbps": 8.5,
-        "v6": false
-      }
-    ],
-    "XinjiangTV5": [
-      {
-        "height": 1080,
-        "delay": 0.68,
-        "mbps": 9.28,
-        "v6": false
-      }
-    ],
-    "浙江钱江频道": [
-      {
-        "height": 1080,
-        "delay": 0.49,
-        "mbps": 7.82,
-        "v6": false
-      }
-    ],
-    "XinjiangTV8": [
-      {
-        "height": 1080,
-        "delay": 0.7,
-        "mbps": 8.83,
-        "v6": false
-      }
-    ],
-    "CGTN阿语": [
-      {
-        "height": 1080,
-        "delay": 0.74,
-        "mbps": 272.27,
-        "v6": false
-      }
-    ],
-    "翡翠台北美版": [
-      {
-        "height": 1080,
-        "delay": 0.76,
-        "mbps": 153.4,
-        "v6": false
-      }
-    ],
-    "VoATVChina": [
-      {
-        "height": 1080,
-        "delay": 0.79,
-        "mbps": 20.93,
-        "v6": false
-      }
-    ],
-    "兴隆综合": [
-      {
-        "height": 1080,
-        "delay": 0.82,
-        "mbps": 9.85,
-        "v6": false
-      }
-    ],
-    "浙江少儿": [
-      {
-        "height": 1080,
-        "delay": 0.65,
-        "mbps": 7.83,
-        "v6": false
-      }
-    ],
-    "象山综合": [
-      {
-        "height": 1080,
-        "delay": 0.85,
-        "mbps": 11.28,
-        "v6": false
-      }
-    ],
-    "浙江教科": [
-      {
-        "height": 1080,
-        "delay": 0.43,
-        "mbps": 7.58,
-        "v6": false
-      }
-    ],
-    "美亚C+": [
-      {
-        "height": 1080,
-        "delay": 0.53,
-        "mbps": 7.65,
-        "v6": false
-      }
-    ],
-    "RTDocumentary（英语纪录）": [
-      {
-        "height": 1080,
-        "delay": 1.01,
-        "mbps": 14.13,
-        "v6": false
-      }
-    ],
-    "RTBalkan（塞尔维亚语）": [
-      {
-        "height": 1080,
-        "delay": 1.02,
-        "mbps": 13.36,
-        "v6": false
-      }
-    ],
-    "松潘新闻综合": [
-      {
-        "height": 1080,
-        "delay": 1.04,
-        "mbps": 15.87,
-        "v6": false
-      }
-    ],
-    "HunanEconomyChannel": [
-      {
-        "height": 1080,
-        "delay": 1.12,
-        "mbps": 79.92,
-        "v6": false
-      }
-    ],
-    "RTFrançais（法语）": [
-      {
-        "height": 1080,
-        "delay": 1.19,
-        "mbps": 13.76,
-        "v6": false
-      }
-    ],
-    "之江纪录": [
-      {
-        "height": 1080,
-        "delay": 0.43,
-        "mbps": 7.36,
-        "v6": false
-      }
-    ],
-    "RTArabic（阿语）": [
-      {
-        "height": 1080,
-        "delay": 1.33,
-        "mbps": 14.33,
-        "v6": false
-      }
-    ],
-    "青川综合": [
-      {
-        "height": 1080,
-        "delay": 0.58,
-        "mbps": 7.37,
-        "v6": false
-      }
-    ],
-    "XizangTVChinese": [
-      {
-        "height": 1080,
-        "delay": 1.38,
-        "mbps": 9.0,
-        "v6": false
-      }
-    ],
-    "四海钓鱼": [
-      {
-        "height": 1080,
-        "delay": 1.53,
-        "mbps": 16.67,
-        "v6": false
-      }
-    ],
-    "YichangSanxiaGeneralChannel": [
-      {
-        "height": 1080,
-        "delay": 1.54,
-        "mbps": 12.62,
-        "v6": false
-      }
-    ],
-    "广安公共": [
-      {
-        "height": 1080,
-        "delay": 1.57,
-        "mbps": 13.29,
-        "v6": false
-      }
-    ],
-    "辽宁教育青少": [
-      {
-        "height": 1080,
-        "delay": 1.57,
-        "mbps": 9.72,
-        "v6": false
-      }
-    ],
-    "乐至综合": [
-      {
-        "height": 1080,
-        "delay": 0.52,
-        "mbps": 7.15,
-        "v6": false
-      }
-    ],
-    "RTEspañol（西语）": [
-      {
-        "height": 1080,
-        "delay": 1.6,
-        "mbps": 12.59,
-        "v6": false
-      }
-    ],
-    "浙江钱江都市": [
-      {
-        "height": 1080,
-        "delay": 0.65,
-        "mbps": 7.2,
-        "v6": false
-      },
-      {
-        "height": 1080,
-        "delay": 1.09,
-        "mbps": 4.61,
-        "v6": false
-      }
-    ],
-    "浙江钱江": [
-      {
-        "height": 1080,
-        "delay": 0.72,
-        "mbps": 7.22,
-        "v6": false
-      }
-    ],
-    "浙江民生": [
-      {
-        "height": 1080,
-        "delay": 0.65,
-        "mbps": 7.12,
-        "v6": false
-      }
-    ],
-    "TVBRICSChinese": [
-      {
-        "height": 1080,
-        "delay": 1.77,
-        "mbps": 11.94,
-        "v6": false
-      }
-    ],
-    "浙江新闻": [
-      {
-        "height": 1080,
-        "delay": 0.66,
-        "mbps": 7.02,
-        "v6": false
-      }
-    ],
-    "白银综合": [
-      {
-        "height": 1080,
-        "delay": 1.94,
-        "mbps": 8.49,
-        "v6": false
-      }
-    ],
-    "RTNews（英语国际）": [
-      {
-        "height": 1080,
-        "delay": 1.98,
-        "mbps": 13.6,
-        "v6": false
-      }
-    ],
-    "祁门综合": [
-      {
-        "height": 1080,
-        "delay": 2.03,
-        "mbps": 99.24,
-        "v6": false
-      }
-    ],
-    "浙江教科影视": [
-      {
-        "height": 1080,
-        "delay": 0.72,
-        "mbps": 6.96,
-        "v6": false
-      }
-    ],
-    "RTDE（德语）": [
-      {
-        "height": 1080,
-        "delay": 2.1,
-        "mbps": 13.65,
-        "v6": false
-      }
-    ],
-    "邯郸公共频道": [
-      {
-        "height": 1080,
-        "delay": 0.84,
-        "mbps": 7.03,
-        "v6": false
-      }
-    ],
-    "CCTV5": [
-      {
-        "height": 720,
-        "delay": 0.15,
-        "mbps": 40.81,
-        "v6": false
-      }
-    ],
-    "湖南娱乐": [
-      {
-        "height": 720,
-        "delay": 0.16,
-        "mbps": 60.53,
-        "v6": false
-      }
-    ],
-    "CCTV8": [
-      {
-        "height": 720,
-        "delay": 0.16,
-        "mbps": 32.61,
-        "v6": false
-      },
-      {
-        "height": 720,
-        "delay": 0.16,
-        "mbps": 27.8,
-        "v6": false
-      }
-    ],
-    "韩国电影2": [
-      {
-        "height": 720,
-        "delay": 0.19,
-        "mbps": 17.03,
-        "v6": false
-      }
-    ],
-    "天津体育": [
-      {
-        "height": 720,
-        "delay": 0.2,
-        "mbps": 38.2,
-        "v6": false
-      },
-      {
-        "height": 720,
-        "delay": 0.24,
-        "mbps": 40.85,
-        "v6": false
-      }
-    ],
-    "广东新闻": [
-      {
-        "height": 720,
-        "delay": 0.21,
-        "mbps": 25.68,
-        "v6": false
-      }
-    ],
-    "广东民生": [
-      {
-        "height": 720,
-        "delay": 0.22,
-        "mbps": 52.69,
-        "v6": false
-      }
-    ],
-    "旺苍新闻综合": [
-      {
-        "height": 1080,
-        "delay": 2.57,
-        "mbps": 16.81,
-        "v6": false
-      }
-    ],
-    "韩国电影1": [
-      {
-        "height": 720,
-        "delay": 0.23,
-        "mbps": 9.63,
-        "v6": false
-      }
-    ],
-    "浙江民生休闲": [
-      {
-        "height": 1080,
-        "delay": 0.65,
-        "mbps": 6.44,
-        "v6": false
-      }
-    ],
-    "浙江数码时代": [
-      {
-        "height": 720,
-        "delay": 0.43,
-        "mbps": 10.29,
-        "v6": false
-      }
-    ],
-    "AnhuiTV": [
-      {
-        "height": 1080,
-        "delay": 1.48,
-        "mbps": 7.02,
-        "v6": false
-      }
-    ],
-    "太谷新闻综合": [
-      {
-        "height": 768,
-        "delay": 0.78,
-        "mbps": 94.0,
-        "v6": false
-      }
-    ],
-    "开化新闻综合": [
-      {
-        "height": 720,
-        "delay": 0.51,
-        "mbps": 4.61,
-        "v6": false
-      }
-    ],
-    "浙江教育": [
-      {
-        "height": 720,
-        "delay": 0.51,
-        "mbps": 4.63,
-        "v6": false
-      }
-    ],
-    "缙云新闻综合": [
-      {
-        "height": 720,
-        "delay": 0.51,
-        "mbps": 4.31,
-        "v6": false
-      }
-    ],
-    "龙游新闻综合": [
-      {
-        "height": 720,
-        "delay": 0.51,
-        "mbps": 6.29,
-        "v6": false
-      }
-    ],
-    "重温经典": [
-      {
-        "height": 1080,
-        "delay": 2.95,
-        "mbps": 8.66,
-        "v6": false
-      }
-    ],
-    "浙江休闲台": [
-      {
-        "height": 720,
-        "delay": 0.53,
-        "mbps": 7.61,
-        "v6": false
-      }
-    ],
-    "开化国家公园": [
-      {
-        "height": 720,
-        "delay": 0.53,
-        "mbps": 4.24,
-        "v6": false
-      }
-    ],
-    "萧山综合": [
-      {
-        "height": 720,
-        "delay": 0.54,
-        "mbps": 9.12,
-        "v6": false
-      }
-    ],
-    "象山新闻综合": [
-      {
-        "height": 720,
-        "delay": 0.54,
-        "mbps": 4.29,
-        "v6": false
-      }
-    ],
-    "缙云综合": [
-      {
-        "height": 720,
-        "delay": 0.56,
-        "mbps": 6.48,
-        "v6": false
-      }
-    ],
-    "苏州4K": [
-      {
-        "height": 720,
-        "delay": 0.58,
-        "mbps": 4.56,
-        "v6": false
-      },
-      {
-        "height": 2160,
-        "delay": 1.78,
-        "mbps": 3.07,
-        "v6": false
-      }
-    ],
-    "邢台综合": [
-      {
-        "height": 720,
-        "delay": 0.59,
-        "mbps": 4.15,
-        "v6": false
-      }
-    ],
-    "亚洲武侠": [
-      {
-        "height": 720,
-        "delay": 0.59,
-        "mbps": 62.81,
-        "v6": false
-      }
-    ],
-    "苏州生活资讯": [
-      {
-        "height": 720,
-        "delay": 0.6,
-        "mbps": 7.86,
-        "v6": false
-      }
-    ],
-    "大立电视台": [
-      {
-        "height": 720,
-        "delay": 0.6,
-        "mbps": 17.79,
-        "v6": false
-      }
-    ],
-    "天元围棋": [
-      {
-        "height": 720,
-        "delay": 0.67,
-        "mbps": 18.76,
-        "v6": false
-      }
-    ],
-    "广州综合": [
-      {
-        "height": 720,
-        "delay": 0.74,
-        "mbps": 4.95,
-        "v6": false
-      },
-      {
-        "height": 720,
-        "delay": 1.96,
-        "mbps": 2.4,
-        "v6": false
-      }
-    ],
-    "CGTN记录": [
-      {
-        "height": 720,
-        "delay": 0.79,
-        "mbps": 12.16,
-        "v6": false
-      }
-    ],
-    "昌黎综合": [
-      {
-        "height": 720,
-        "delay": 0.79,
-        "mbps": 10.61,
-        "v6": false
-      }
-    ],
-    "邢台生活": [
-      {
-        "height": 720,
-        "delay": 0.84,
-        "mbps": 5.56,
-        "v6": false
-      }
-    ],
-    "滦平新闻": [
-      {
-        "height": 1080,
-        "delay": 1.81,
-        "mbps": 6.93,
-        "v6": false
-      }
-    ],
-    "河北农民": [
-      {
-        "height": 720,
-        "delay": 0.88,
-        "mbps": 10.74,
-        "v6": false
-      },
-      {
-        "height": 540,
-        "delay": 1.47,
-        "mbps": 2.56,
-        "v6": false
-      }
-    ],
-    "CGTN纪录": [
-      {
-        "height": 720,
-        "delay": 0.9,
-        "mbps": 12.34,
-        "v6": false
-      }
-    ],
-    "CGTN英语": [
-      {
-        "height": 720,
-        "delay": 0.93,
-        "mbps": 58.0,
-        "v6": false
-      }
-    ],
-    "苏州文化生活": [
-      {
-        "height": 720,
-        "delay": 1.1,
-        "mbps": 7.76,
-        "v6": false
-      }
-    ],
-    "CGTN": [
-      {
-        "height": 720,
-        "delay": 1.19,
-        "mbps": 12.05,
-        "v6": false
-      }
-    ],
-    "萧山生活": [
-      {
-        "height": 720,
-        "delay": 1.32,
-        "mbps": 8.64,
-        "v6": false
-      }
-    ],
-    "AngelTVChinese": [
-      {
-        "height": 720,
-        "delay": 1.36,
-        "mbps": 6.77,
-        "v6": false
-      }
-    ],
-    "厦门卫视": [
-      {
-        "height": 576,
-        "delay": 0.16,
-        "mbps": 106.97,
-        "v6": false
-      },
-      {
-        "height": 576,
-        "delay": 0.16,
-        "mbps": 106.34,
-        "v6": false
-      },
-      {
-        "height": 576,
-        "delay": 0.24,
-        "mbps": 106.81,
-        "v6": false
-      },
-      {
-        "height": 576,
-        "delay": 1.2,
-        "mbps": 108.96,
-        "v6": false
-      }
-    ],
-    "浙江国际": [
-      {
-        "height": 1080,
-        "delay": 0.65,
-        "mbps": 5.8,
-        "v6": false
-      }
-    ],
-    "汶川新闻综合": [
-      {
-        "height": 720,
-        "delay": 1.43,
-        "mbps": 4.78,
-        "v6": false
-      }
-    ],
-    "余姚综合": [
-      {
-        "height": 1080,
-        "delay": 1.51,
-        "mbps": 6.3,
-        "v6": false
-      }
-    ],
-    "雅安新闻综合": [
-      {
-        "height": 1080,
-        "delay": 1.63,
-        "mbps": 6.36,
-        "v6": false
-      }
-    ],
-    "云和新闻综合": [
-      {
-        "height": 720,
-        "delay": 1.5,
-        "mbps": 10.01,
-        "v6": false
-      }
-    ],
-    "兰溪新闻综合": [
-      {
-        "height": 720,
-        "delay": 1.59,
-        "mbps": 5.85,
-        "v6": false
-      }
-    ],
-    "湖南电影": [
-      {
-        "height": 720,
-        "delay": 1.66,
-        "mbps": 48.53,
-        "v6": false
-      }
-    ],
-    "LanzhouCulture&TourismChannel": [
-      {
-        "height": 1080,
-        "delay": 1.2,
-        "mbps": 5.98,
-        "v6": false
-      }
-    ],
-    "泸县新闻综合": [
-      {
-        "height": 720,
-        "delay": 1.7,
-        "mbps": 5.91,
-        "v6": false
-      }
-    ],
-    "延边卫视": [
-      {
-        "height": 576,
-        "delay": 0.5,
-        "mbps": 4.12,
-        "v6": false
-      },
-      {
-        "height": 1080,
-        "delay": 3.63,
-        "mbps": 6.96,
-        "v6": false
-      }
-    ],
-    "中华特产": [
-      {
-        "height": 576,
-        "delay": 0.5,
-        "mbps": 6.95,
-        "v6": false
-      }
-    ],
-    "ChangshaNewsChannel": [
-      {
-        "height": 720,
-        "delay": 1.78,
-        "mbps": 6.86,
-        "v6": false
-      }
-    ],
-    "武义新闻综合": [
-      {
-        "height": 576,
-        "delay": 0.52,
-        "mbps": 4.27,
-        "v6": false
-      }
-    ],
-    "农林卫视": [
-      {
-        "height": 576,
-        "delay": 0.52,
-        "mbps": 10.48,
-        "v6": false
-      }
-    ],
-    "CCTV+2": [
-      {
-        "height": 600,
-        "delay": 0.77,
-        "mbps": 17.27,
-        "v6": false
-      }
-    ],
-    "新闻综合": [
-      {
-        "height": 1080,
-        "delay": 1.39,
-        "mbps": 5.99,
-        "v6": false
-      }
-    ],
-    "余姚新闻综合": [
-      {
-        "height": 1080,
-        "delay": 0.56,
-        "mbps": 5.38,
-        "v6": false
-      }
-    ],
-    "NeiMonggolTV": [
-      {
-        "height": 720,
-        "delay": 2.06,
-        "mbps": 5.61,
-        "v6": false
-      }
-    ],
-    "苏州社会经济": [
-      {
-        "height": 1080,
-        "delay": 0.69,
-        "mbps": 5.35,
-        "v6": false
-      }
-    ],
-    "金川乡村": [
-      {
-        "height": 576,
-        "delay": 0.94,
-        "mbps": 5.84,
-        "v6": false
-      }
-    ],
-    "句容生活": [
-      {
-        "height": 576,
-        "delay": 1.04,
-        "mbps": 4.96,
-        "v6": false
-      }
-    ],
-    "南国都市": [
-      {
-        "height": 1080,
-        "delay": 1.34,
-        "mbps": 5.46,
-        "v6": false
-      },
-      {
-        "height": 1080,
-        "delay": 1.59,
-        "mbps": 4.23,
-        "v6": false
-      }
-    ],
-    "苏州新闻综合": [
-      {
-        "height": 1080,
-        "delay": 1.0,
-        "mbps": 5.25,
-        "v6": false
-      }
-    ],
-    "西峰综合": [
-      {
-        "height": 720,
-        "delay": 3.1,
-        "mbps": 5.45,
-        "v6": false
-      }
-    ],
-    "邯郸科技教育": [
-      {
-        "height": 1080,
-        "delay": 0.83,
-        "mbps": 4.96,
-        "v6": false
-      }
-    ],
-    "荥经综合": [
-      {
-        "height": 1080,
-        "delay": 1.76,
-        "mbps": 5.42,
-        "v6": false
-      }
-    ],
-    "嘉峪关综合": [
-      {
-        "height": 1080,
-        "delay": 6.84,
-        "mbps": 8.4,
-        "v6": false
-      }
-    ],
-    "嘉兴新闻综合": [
-      {
-        "height": 1080,
-        "delay": 1.58,
-        "mbps": 5.21,
-        "v6": false
-      },
-      {
-        "height": 1080,
-        "delay": 0.57,
-        "mbps": 1.1,
-        "v6": false
-      }
-    ],
-    "镇江二套社会民生": [
-      {
-        "height": 1080,
-        "delay": 1.01,
-        "mbps": 4.91,
-        "v6": false
-      }
-    ],
-    "井研综合": [
-      {
-        "height": 1080,
-        "delay": 1.85,
-        "mbps": 5.23,
-        "v6": false
-      }
-    ],
-    "梨园": [
-      {
-        "height": 1080,
-        "delay": 1.19,
-        "mbps": 4.88,
-        "v6": false
-      }
-    ],
-    "广州新闻": [
-      {
-        "height": 720,
-        "delay": 0.63,
-        "mbps": 2.9,
-        "v6": false
-      }
-    ],
-    "ChuxiongNewsChannel": [
-      {
-        "height": 720,
-        "delay": 2.02,
-        "mbps": 3.33,
-        "v6": false
-      }
-    ],
-    "金川新闻综合": [
-      {
-        "height": 1080,
-        "delay": 1.95,
-        "mbps": 5.09,
-        "v6": false
-      },
-      {
-        "height": 1080,
-        "delay": 0.88,
-        "mbps": 4.37,
-        "v6": false
-      }
-    ],
-    "ABNChina": [
-      {
-        "height": 360,
-        "delay": 0.09,
-        "mbps": 37.72,
-        "v6": false
-      }
-    ],
-    "ChifengComprehensiveNewsChanel": [
-      {
-        "height": 1080,
-        "delay": 0.93,
-        "mbps": 4.4,
-        "v6": false
-      }
-    ],
-    "古县综合": [
-      {
-        "height": 576,
-        "delay": 3.22,
-        "mbps": 5.26,
-        "v6": false
-      }
-    ],
-    "南京新闻综合": [
-      {
-        "height": 720,
-        "delay": 0.74,
-        "mbps": 2.74,
-        "v6": false
-      }
-    ],
-    "东森超视": [
-      {
-        "height": 1080,
-        "delay": 0.13,
-        "mbps": 3.93,
-        "v6": false
-      }
-    ],
-    "七台河新闻综合": [
-      {
-        "height": 720,
-        "delay": 2.15,
-        "mbps": 3.06,
-        "v6": false
-      }
-    ],
-    "青田电视台": [
-      {
-        "height": 1080,
-        "delay": 0.58,
-        "mbps": 4.08,
-        "v6": false
-      }
-    ],
-    "HunanPolitics&LawChannel": [
-      {
-        "height": 720,
-        "delay": 2.23,
-        "mbps": 3.06,
-        "v6": false
-      }
-    ],
-    "固镇新闻": [
-      {
-        "height": 1080,
-        "delay": 0.56,
-        "mbps": 3.97,
-        "v6": false
-      }
-    ],
-    "遂昌综合": [
-      {
-        "height": 1080,
-        "delay": 0.56,
-        "mbps": 3.97,
-        "v6": false
-      }
-    ],
-    "三立戏剧": [
-      {
-        "height": 720,
-        "delay": 0.38,
-        "mbps": 2.44,
-        "v6": false
-      }
-    ],
-    "FujianChildren'sChannel": [
-      {
-        "height": 1080,
-        "delay": 0.49,
-        "mbps": 3.87,
-        "v6": false
-      }
-    ],
-    "镇江新闻综合": [
-      {
-        "height": 1080,
-        "delay": 1.43,
-        "mbps": 4.27,
-        "v6": false
-      }
-    ],
-    "纬来精采": [
-      {
-        "height": 720,
-        "delay": 0.38,
-        "mbps": 2.43,
-        "v6": false
-      }
-    ],
-    "韩国EBS少儿": [
-      {
-        "height": 360,
-        "delay": 1.29,
-        "mbps": 5.02,
-        "v6": false
-      }
-    ],
-    "邯郸新闻": [
-      {
-        "height": 1080,
-        "delay": 0.82,
-        "mbps": 3.93,
-        "v6": false
-      }
-    ],
-    "四川科教": [
-      {
-        "height": 1080,
-        "delay": 1.33,
-        "mbps": 4.11,
-        "v6": false
-      }
-    ],
-    "音乐欣赏": [
-      {
-        "height": 720,
-        "delay": 0.38,
-        "mbps": 2.33,
-        "v6": false
-      }
-    ],
-    "张掖新闻综合": [
-      {
-        "height": 1080,
-        "delay": 2.75,
-        "mbps": 4.58,
-        "v6": false
-      }
-    ],
-    "南宁都市生活": [
-      {
-        "height": 720,
-        "delay": 2.17,
-        "mbps": 2.77,
-        "v6": false
-      }
-    ],
-    "名山综合": [
-      {
-        "height": 1080,
-        "delay": 3.68,
-        "mbps": 4.88,
-        "v6": false
-      }
-    ],
-    "YichangSanxiaTravel&LifeChannel": [
-      {
-        "height": 1080,
-        "delay": 2.88,
-        "mbps": 4.51,
-        "v6": false
-      }
-    ],
-    "万荣综合": [
-      {
-        "height": 720,
-        "delay": 0.79,
-        "mbps": 2.25,
-        "v6": false
-      }
-    ],
-    "河北影视": [
-      {
-        "height": 540,
-        "delay": 2.84,
-        "mbps": 3.25,
-        "v6": false
-      }
-    ],
-    "辉南新闻": [
-      {
-        "height": 576,
-        "delay": 0.59,
-        "mbps": 2.44,
-        "v6": false
-      }
-    ],
-    "环球电视": [
-      {
-        "height": 720,
-        "delay": 1.02,
-        "mbps": 2.22,
-        "v6": false
-      }
-    ],
-    "海宁新闻综合": [
-      {
-        "height": 720,
-        "delay": 1.48,
-        "mbps": 2.31,
-        "v6": false
-      }
-    ],
-    "YanbianCineseComprehensiveChannel": [
-      {
-        "height": 1080,
-        "delay": 1.78,
-        "mbps": 3.65,
-        "v6": false
-      }
-    ],
-    "福建综合": [
-      {
-        "height": 360,
-        "delay": 3.14,
-        "mbps": 64.85,
-        "v6": false
-      }
-    ],
-    "津南一套": [
-      {
-        "height": 576,
-        "delay": 6.91,
-        "mbps": 57.34,
-        "v6": false
-      }
-    ],
-    "江夏新闻综合": [
-      {
-        "height": 576,
-        "delay": 0.77,
-        "mbps": 2.38,
-        "v6": false
-      }
-    ],
-    "人间卫视": [
-      {
-        "height": 720,
-        "delay": 0.81,
-        "mbps": 2.06,
-        "v6": false
-      },
-      {
-        "height": 720,
-        "delay": 0.59,
-        "mbps": 1.96,
+        "delay": 0.12,
+        "mbps": 275.69,
         "v6": false
       }
     ],
@@ -3158,415 +150,3571 @@
       {
         "height": 1080,
         "delay": 0.13,
-        "mbps": 2.91,
+        "mbps": 14.66,
         "v6": false
       }
     ],
-    "天祝综合": [
+    "TraceSports": [
       {
         "height": 1080,
-        "delay": 2.98,
-        "mbps": 3.87,
+        "delay": 0.15,
+        "mbps": 421.34,
         "v6": false
       }
     ],
-    "东丰": [
-      {
-        "height": 576,
-        "delay": 0.66,
-        "mbps": 2.15,
-        "v6": false
-      }
-    ],
-    "XizangTVTibetan": [
+    "黑龙江卫视": [
       {
         "height": 1080,
-        "delay": 3.12,
-        "mbps": 3.74,
+        "delay": 0.15,
+        "mbps": 97.56,
         "v6": false
-      }
-    ],
-    "南京教科": [
+      },
+      {
+        "height": 1080,
+        "delay": 0.23,
+        "mbps": 98.76,
+        "v6": false
+      },
+      {
+        "height": 1080,
+        "delay": 0.5,
+        "mbps": 11.15,
+        "v6": false
+      },
       {
         "height": 720,
-        "delay": 0.78,
-        "mbps": 1.89,
+        "delay": 1.13,
+        "mbps": 13.44,
         "v6": false
       }
     ],
-    "玛纳斯综合": [
+    "CHC家庭影院": [
       {
         "height": 1080,
-        "delay": 0.94,
-        "mbps": 3.01,
+        "delay": 0.15,
+        "mbps": 81.38,
         "v6": false
-      }
-    ],
-    "湖州公共民生": [
+      },
+      {
+        "height": 1080,
+        "delay": 0.24,
+        "mbps": 56.86,
+        "v6": false
+      },
       {
         "height": 720,
         "delay": 0.7,
-        "mbps": 1.87,
+        "mbps": 8.26,
         "v6": false
-      }
-    ],
-    "Arirang": [
-      {
-        "height": 1080,
-        "delay": 0.27,
-        "mbps": 2.74,
-        "v6": false
-      }
-    ],
-    "湖州新闻综合": [
+      },
       {
         "height": 720,
-        "delay": 0.65,
-        "mbps": 1.8,
-        "v6": false
-      }
-    ],
-    "河北经济": [
-      {
-        "height": 540,
-        "delay": 2.05,
-        "mbps": 2.47,
-        "v6": false
-      }
-    ],
-    "东莞新闻综合": [
-      {
-        "height": 720,
-        "delay": 1.57,
-        "mbps": 1.97,
-        "v6": false
-      }
-    ],
-    "河北少儿": [
-      {
-        "height": 540,
-        "delay": 1.77,
-        "mbps": 2.36,
-        "v6": false
-      }
-    ],
-    "荆门新闻综合": [
-      {
-        "height": 1080,
-        "delay": 3.29,
-        "mbps": 3.52,
-        "v6": false
-      }
-    ],
-    "余杭综合": [
-      {
-        "height": 1080,
-        "delay": 1.6,
-        "mbps": 2.96,
-        "v6": false
-      }
-    ],
-    "辉南新闻综合": [
-      {
-        "height": 576,
-        "delay": 1.23,
-        "mbps": 2.02,
-        "v6": false
-      }
-    ],
-    "GuangzhouTV": [
-      {
-        "height": 720,
-        "delay": 1.53,
-        "mbps": 1.82,
-        "v6": false
-      }
-    ],
-    "舒兰新闻": [
-      {
-        "height": 576,
-        "delay": 0.56,
-        "mbps": 1.87,
-        "v6": false
-      }
-    ],
-    "白山公共": [
-      {
-        "height": 576,
         "delay": 1.14,
-        "mbps": 1.98,
+        "mbps": 22.3,
         "v6": false
       }
     ],
-    "平泉综合": [
+    "CCTV14": [
+      {
+        "height": 1080,
+        "delay": 0.15,
+        "mbps": 98.0,
+        "v6": false
+      },
+      {
+        "height": 1080,
+        "delay": 0.24,
+        "mbps": 77.69,
+        "v6": false
+      },
       {
         "height": 720,
-        "delay": 0.83,
-        "mbps": 1.64,
+        "delay": 0.15,
+        "mbps": 30.91,
         "v6": false
-      }
-    ],
-    "河北公共": [
+      },
       {
-        "height": 540,
-        "delay": 1.52,
-        "mbps": 2.09,
+        "height": 720,
+        "delay": 0.2,
+        "mbps": 54.52,
         "v6": false
       }
     ],
-    "汾西综合": [
+    "CCTV6": [
       {
         "height": 1080,
-        "delay": 2.66,
-        "mbps": 2.99,
+        "delay": 0.15,
+        "mbps": 75.07,
         "v6": false
-      }
-    ],
-    "LanzhouComprehensiveNewsChannel": [
+      },
       {
         "height": 1080,
-        "delay": 1.2,
-        "mbps": 2.55,
+        "delay": 0.23,
+        "mbps": 80.51,
+        "v6": false
+      },
+      {
+        "height": 720,
+        "delay": 0.16,
+        "mbps": 32.67,
+        "v6": false
+      },
+      {
+        "height": 720,
+        "delay": 0.23,
+        "mbps": 33.11,
         "v6": false
       }
     ],
-    "中国蓝新闻": [
+    "CCTV10": [
       {
         "height": 1080,
-        "delay": 0.52,
-        "mbps": 2.18,
+        "delay": 0.15,
+        "mbps": 74.11,
+        "v6": false
+      },
+      {
+        "height": 1080,
+        "delay": 0.16,
+        "mbps": 77.89,
+        "v6": false
+      },
+      {
+        "height": 720,
+        "delay": 0.16,
+        "mbps": 57.52,
+        "v6": false
+      },
+      {
+        "height": 720,
+        "delay": 0.2,
+        "mbps": 81.75,
         "v6": false
       }
     ],
-    "FujianStraitsTV": [
+    "水浒传": [
+      {
+        "height": 1080,
+        "delay": 0.15,
+        "mbps": 23.64,
+        "v6": false
+      }
+    ],
+    "西游记": [
+      {
+        "height": 1080,
+        "delay": 0.15,
+        "mbps": 41.29,
+        "v6": false
+      }
+    ],
+    "CCTV11": [
+      {
+        "height": 1080,
+        "delay": 0.15,
+        "mbps": 94.05,
+        "v6": false
+      },
+      {
+        "height": 1080,
+        "delay": 0.16,
+        "mbps": 103.5,
+        "v6": false
+      },
+      {
+        "height": 1080,
+        "delay": 0.2,
+        "mbps": 98.25,
+        "v6": false
+      },
+      {
+        "height": 720,
+        "delay": 0.16,
+        "mbps": 35.76,
+        "v6": false
+      }
+    ],
+    "山东卫视": [
+      {
+        "height": 1080,
+        "delay": 0.15,
+        "mbps": 89.08,
+        "v6": false
+      },
+      {
+        "height": 1080,
+        "delay": 0.23,
+        "mbps": 104.5,
+        "v6": false
+      },
       {
         "height": 1080,
         "delay": 0.49,
-        "mbps": 2.14,
+        "mbps": 13.3,
+        "v6": false
+      },
+      {
+        "height": 720,
+        "delay": 0.69,
+        "mbps": 8.94,
         "v6": false
       }
     ],
-    "玛纳斯": [
+    "CCTV7": [
+      {
+        "height": 1080,
+        "delay": 0.15,
+        "mbps": 75.43,
+        "v6": false
+      },
+      {
+        "height": 720,
+        "delay": 0.16,
+        "mbps": 46.61,
+        "v6": false
+      },
+      {
+        "height": 720,
+        "delay": 0.24,
+        "mbps": 29.03,
+        "v6": false
+      },
+      {
+        "height": 720,
+        "delay": 1.17,
+        "mbps": 18.48,
+        "v6": false
+      }
+    ],
+    "WionNews": [
+      {
+        "height": 1080,
+        "delay": 0.15,
+        "mbps": 289.53,
+        "v6": false
+      }
+    ],
+    "广西国际": [
+      {
+        "height": 1080,
+        "delay": 0.15,
+        "mbps": 110.0,
+        "v6": false
+      },
+      {
+        "height": 1080,
+        "delay": 0.24,
+        "mbps": 111.69,
+        "v6": false
+      },
+      {
+        "height": 720,
+        "delay": 0.7,
+        "mbps": 8.96,
+        "v6": false
+      },
+      {
+        "height": 720,
+        "delay": 1.17,
+        "mbps": 8.91,
+        "v6": false
+      }
+    ],
+    "闯关东": [
+      {
+        "height": 1080,
+        "delay": 0.15,
+        "mbps": 125.89,
+        "v6": false
+      }
+    ],
+    "山西卫视": [
+      {
+        "height": 1080,
+        "delay": 0.15,
+        "mbps": 11.48,
+        "v6": false
+      },
+      {
+        "height": 1080,
+        "delay": 0.24,
+        "mbps": 125.21,
+        "v6": false
+      },
+      {
+        "height": 720,
+        "delay": 1.13,
+        "mbps": 9.08,
+        "v6": false
+      }
+    ],
+    "陕西卫视": [
+      {
+        "height": 1080,
+        "delay": 0.15,
+        "mbps": 126.21,
+        "v6": false
+      },
+      {
+        "height": 1080,
+        "delay": 0.16,
+        "mbps": 89.35,
+        "v6": false
+      },
+      {
+        "height": 1080,
+        "delay": 0.25,
+        "mbps": 98.47,
+        "v6": false
+      }
+    ],
+    "CCTV3": [
+      {
+        "height": 1080,
+        "delay": 0.16,
+        "mbps": 78.73,
+        "v6": false
+      },
+      {
+        "height": 1080,
+        "delay": 0.16,
+        "mbps": 95.17,
+        "v6": false
+      },
+      {
+        "height": 1080,
+        "delay": 0.16,
+        "mbps": 86.06,
+        "v6": false
+      },
+      {
+        "height": 720,
+        "delay": 0.24,
+        "mbps": 27.55,
+        "v6": false
+      }
+    ],
+    "青海卫视": [
+      {
+        "height": 1080,
+        "delay": 0.16,
+        "mbps": 86.31,
+        "v6": false
+      },
+      {
+        "height": 1080,
+        "delay": 0.23,
+        "mbps": 112.35,
+        "v6": false
+      },
+      {
+        "height": 1080,
+        "delay": 0.51,
+        "mbps": 13.31,
+        "v6": false
+      }
+    ],
+    "CCTV13": [
+      {
+        "height": 1080,
+        "delay": 0.16,
+        "mbps": 92.52,
+        "v6": false
+      },
+      {
+        "height": 1080,
+        "delay": 0.23,
+        "mbps": 86.56,
+        "v6": false
+      },
+      {
+        "height": 1080,
+        "delay": 0.49,
+        "mbps": 12.61,
+        "v6": false
+      },
+      {
+        "height": 1080,
+        "delay": 0.53,
+        "mbps": 8.92,
+        "v6": false
+      }
+    ],
+    "CCTV17": [
+      {
+        "height": 1080,
+        "delay": 0.16,
+        "mbps": 84.56,
+        "v6": false
+      },
+      {
+        "height": 1080,
+        "delay": 0.23,
+        "mbps": 89.25,
+        "v6": false
+      },
+      {
+        "height": 720,
+        "delay": 0.2,
+        "mbps": 62.21,
+        "v6": false
+      }
+    ],
+    "CHC动作电影": [
+      {
+        "height": 1080,
+        "delay": 0.16,
+        "mbps": 122.74,
+        "v6": false
+      },
+      {
+        "height": 720,
+        "delay": 0.71,
+        "mbps": 9.06,
+        "v6": false
+      },
+      {
+        "height": 720,
+        "delay": 1.15,
+        "mbps": 13.18,
+        "v6": false
+      }
+    ],
+    "新疆卫视": [
+      {
+        "height": 1080,
+        "delay": 0.16,
+        "mbps": 86.63,
+        "v6": false
+      },
+      {
+        "height": 1080,
+        "delay": 0.24,
+        "mbps": 83.2,
+        "v6": false
+      },
+      {
+        "height": 720,
+        "delay": 0.71,
+        "mbps": 9.06,
+        "v6": false
+      },
+      {
+        "height": 720,
+        "delay": 1.16,
+        "mbps": 0.81,
+        "v6": false
+      }
+    ],
+    "CCTV8K": [
+      {
+        "height": 1080,
+        "delay": 0.16,
+        "mbps": 107.79,
+        "v6": false
+      },
+      {
+        "height": 1080,
+        "delay": 0.23,
+        "mbps": 101.32,
+        "v6": false
+      }
+    ],
+    "广西新闻": [
+      {
+        "height": 1080,
+        "delay": 0.16,
+        "mbps": 102.92,
+        "v6": false
+      },
+      {
+        "height": 1080,
+        "delay": 0.16,
+        "mbps": 55.58,
+        "v6": false
+      },
+      {
+        "height": 1080,
+        "delay": 0.23,
+        "mbps": 103.65,
+        "v6": false
+      },
+      {
+        "height": 720,
+        "delay": 0.7,
+        "mbps": 8.21,
+        "v6": false
+      }
+    ],
+    "CCTV15": [
+      {
+        "height": 1080,
+        "delay": 0.16,
+        "mbps": 90.67,
+        "v6": false
+      },
+      {
+        "height": 1080,
+        "delay": 0.24,
+        "mbps": 80.06,
+        "v6": false
+      },
+      {
+        "height": 720,
+        "delay": 0.16,
+        "mbps": 59.6,
+        "v6": false
+      },
+      {
+        "height": 720,
+        "delay": 0.2,
+        "mbps": 100.5,
+        "v6": false
+      }
+    ],
+    "三沙卫视": [
+      {
+        "height": 1080,
+        "delay": 0.16,
+        "mbps": 107.08,
+        "v6": false
+      },
+      {
+        "height": 1080,
+        "delay": 0.23,
+        "mbps": 105.04,
+        "v6": false
+      },
+      {
+        "height": 720,
+        "delay": 0.71,
+        "mbps": 10.08,
+        "v6": false
+      },
+      {
+        "height": 720,
+        "delay": 1.16,
+        "mbps": 14.62,
+        "v6": false
+      }
+    ],
+    "CCTV1": [
+      {
+        "height": 1080,
+        "delay": 0.16,
+        "mbps": 84.47,
+        "v6": false
+      },
+      {
+        "height": 720,
+        "delay": 0.2,
+        "mbps": 26.59,
+        "v6": false
+      },
+      {
+        "height": 720,
+        "delay": 0.23,
+        "mbps": 18.13,
+        "v6": false
+      },
+      {
+        "height": 720,
+        "delay": 0.25,
+        "mbps": 28.33,
+        "v6": false
+      }
+    ],
+    "CCTV4": [
+      {
+        "height": 1080,
+        "delay": 0.16,
+        "mbps": 88.48,
+        "v6": false
+      },
+      {
+        "height": 720,
+        "delay": 1.15,
+        "mbps": 10.53,
+        "v6": false
+      },
+      {
+        "height": 720,
+        "delay": 1.15,
+        "mbps": 3.88,
+        "v6": false
+      }
+    ],
+    "辽宁卫视": [
+      {
+        "height": 1080,
+        "delay": 0.16,
+        "mbps": 85.29,
+        "v6": false
+      },
+      {
+        "height": 1080,
+        "delay": 0.23,
+        "mbps": 85.94,
+        "v6": false
+      },
+      {
+        "height": 720,
+        "delay": 1.14,
+        "mbps": 14.32,
+        "v6": false
+      },
+      {
+        "height": 720,
+        "delay": 1.15,
+        "mbps": 10.55,
+        "v6": false
+      }
+    ],
+    "东南卫视": [
+      {
+        "height": 1080,
+        "delay": 0.16,
+        "mbps": 116.21,
+        "v6": false
+      },
+      {
+        "height": 1080,
+        "delay": 0.23,
+        "mbps": 95.09,
+        "v6": false
+      },
+      {
+        "height": 1080,
+        "delay": 0.5,
+        "mbps": 10.24,
+        "v6": false
+      },
+      {
+        "height": 720,
+        "delay": 0.72,
+        "mbps": 3.07,
+        "v6": false
+      }
+    ],
+    "浙江卫视": [
+      {
+        "height": 1080,
+        "delay": 0.16,
+        "mbps": 74.84,
+        "v6": false
+      },
+      {
+        "height": 1080,
+        "delay": 0.23,
+        "mbps": 73.18,
+        "v6": false
+      },
+      {
+        "height": 1080,
+        "delay": 0.44,
+        "mbps": 9.12,
+        "v6": false
+      },
+      {
+        "height": 720,
+        "delay": 0.72,
+        "mbps": 14.88,
+        "v6": false
+      }
+    ],
+    "安徽卫视": [
+      {
+        "height": 1080,
+        "delay": 0.16,
+        "mbps": 44.93,
+        "v6": false
+      },
+      {
+        "height": 1080,
+        "delay": 0.23,
+        "mbps": 111.68,
+        "v6": false
+      },
+      {
+        "height": 720,
+        "delay": 1.13,
+        "mbps": 27.6,
+        "v6": false
+      },
+      {
+        "height": 720,
+        "delay": 1.14,
+        "mbps": 10.61,
+        "v6": false
+      }
+    ],
+    "云南卫视": [
+      {
+        "height": 1080,
+        "delay": 0.16,
+        "mbps": 113.77,
+        "v6": false
+      },
+      {
+        "height": 1080,
+        "delay": 0.24,
+        "mbps": 77.94,
+        "v6": false
+      },
+      {
+        "height": 1080,
+        "delay": 0.63,
+        "mbps": 12.48,
+        "v6": false
+      },
+      {
+        "height": 720,
+        "delay": 1.14,
+        "mbps": 14.73,
+        "v6": false
+      }
+    ],
+    "广西卫视": [
+      {
+        "height": 1080,
+        "delay": 0.16,
+        "mbps": 76.96,
+        "v6": false
+      },
+      {
+        "height": 1080,
+        "delay": 0.24,
+        "mbps": 128.87,
+        "v6": false
+      },
+      {
+        "height": 1080,
+        "delay": 0.49,
+        "mbps": 12.47,
+        "v6": false
+      },
+      {
+        "height": 720,
+        "delay": 0.7,
+        "mbps": 9.24,
+        "v6": false
+      }
+    ],
+    "CBCNews": [
+      {
+        "height": 1080,
+        "delay": 0.18,
+        "mbps": 162.34,
+        "v6": false
+      }
+    ],
+    "WildEarth": [
+      {
+        "height": 1080,
+        "delay": 0.19,
+        "mbps": 155.42,
+        "v6": false
+      }
+    ],
+    "CCTV兵器科技": [
+      {
+        "height": 1080,
+        "delay": 0.2,
+        "mbps": 91.17,
+        "v6": false
+      }
+    ],
+    "河南卫视": [
+      {
+        "height": 1080,
+        "delay": 0.2,
+        "mbps": 67.89,
+        "v6": false
+      },
+      {
+        "height": 1080,
+        "delay": 0.24,
+        "mbps": 120.79,
+        "v6": false
+      },
+      {
+        "height": 720,
+        "delay": 1.15,
+        "mbps": 9.1,
+        "v6": false
+      }
+    ],
+    "吉林卫视": [
+      {
+        "height": 1080,
+        "delay": 0.2,
+        "mbps": 85.42,
+        "v6": false
+      },
+      {
+        "height": 1080,
+        "delay": 0.24,
+        "mbps": 91.4,
+        "v6": false
+      },
+      {
+        "height": 1080,
+        "delay": 0.52,
+        "mbps": 11.4,
+        "v6": false
+      },
+      {
+        "height": 720,
+        "delay": 1.15,
+        "mbps": 14.86,
+        "v6": false
+      }
+    ],
+    "北京卫视": [
+      {
+        "height": 1080,
+        "delay": 0.2,
+        "mbps": 69.74,
+        "v6": false
+      },
+      {
+        "height": 1080,
+        "delay": 0.23,
+        "mbps": 103.13,
+        "v6": false
+      },
+      {
+        "height": 1080,
+        "delay": 0.5,
+        "mbps": 13.36,
+        "v6": false
+      },
+      {
+        "height": 720,
+        "delay": 1.17,
+        "mbps": 25.35,
+        "v6": false
+      }
+    ],
+    "天津卫视": [
+      {
+        "height": 1080,
+        "delay": 0.2,
+        "mbps": 79.36,
+        "v6": false
+      },
+      {
+        "height": 1080,
+        "delay": 0.23,
+        "mbps": 103.85,
+        "v6": false
+      },
+      {
+        "height": 720,
+        "delay": 1.13,
+        "mbps": 9.15,
+        "v6": false
+      }
+    ],
+    "CCTV世界地理": [
+      {
+        "height": 1080,
+        "delay": 0.2,
+        "mbps": 103.16,
+        "v6": false
+      }
+    ],
+    "CCTV文化精品": [
+      {
+        "height": 1080,
+        "delay": 0.2,
+        "mbps": 91.24,
+        "v6": false
+      }
+    ],
+    "东方卫视": [
+      {
+        "height": 1080,
+        "delay": 0.21,
+        "mbps": 80.85,
+        "v6": false
+      },
+      {
+        "height": 1080,
+        "delay": 0.23,
+        "mbps": 78.74,
+        "v6": false
+      },
+      {
+        "height": 1080,
+        "delay": 0.71,
+        "mbps": 5.65,
+        "v6": false
+      },
+      {
+        "height": 720,
+        "delay": 1.18,
+        "mbps": 1.13,
+        "v6": false
+      }
+    ],
+    "CCTV高尔夫网球": [
+      {
+        "height": 1080,
+        "delay": 0.21,
+        "mbps": 10.5,
+        "v6": false
+      }
+    ],
+    "港台电视31": [
+      {
+        "height": 1080,
+        "delay": 0.22,
+        "mbps": 100.78,
+        "v6": false
+      }
+    ],
+    "湖北卫视": [
+      {
+        "height": 1080,
+        "delay": 0.23,
+        "mbps": 122.75,
+        "v6": false
+      },
+      {
+        "height": 1080,
+        "delay": 0.49,
+        "mbps": 12.52,
+        "v6": false
+      },
+      {
+        "height": 720,
+        "delay": 1.14,
+        "mbps": 14.33,
+        "v6": false
+      }
+    ],
+    "CGTN西语": [
+      {
+        "height": 1080,
+        "delay": 0.23,
+        "mbps": 283.68,
+        "v6": false
+      }
+    ],
+    "CETV-1": [
+      {
+        "height": 1080,
+        "delay": 0.23,
+        "mbps": 106.69,
+        "v6": false
+      },
+      {
+        "height": 1080,
+        "delay": 0.5,
+        "mbps": 8.34,
+        "v6": false
+      },
+      {
+        "height": 720,
+        "delay": 1.13,
+        "mbps": 13.53,
+        "v6": false
+      },
+      {
+        "height": 720,
+        "delay": 0.76,
+        "mbps": 3.24,
+        "v6": false
+      }
+    ],
+    "湖南卫视": [
+      {
+        "height": 1080,
+        "delay": 0.23,
+        "mbps": 111.0,
+        "v6": false
+      },
+      {
+        "height": 1080,
+        "delay": 0.55,
+        "mbps": 74.0,
+        "v6": false
+      },
+      {
+        "height": 720,
+        "delay": 0.15,
+        "mbps": 27.33,
+        "v6": false
+      },
+      {
+        "height": 720,
+        "delay": 1.23,
+        "mbps": 13.81,
+        "v6": false
+      }
+    ],
+    "大湾区卫视": [
+      {
+        "height": 1080,
+        "delay": 0.23,
+        "mbps": 107.68,
+        "v6": false
+      },
+      {
+        "height": 720,
+        "delay": 1.14,
+        "mbps": 10.28,
+        "v6": false
+      },
+      {
+        "height": 720,
+        "delay": 1.15,
+        "mbps": 19.08,
+        "v6": false
+      },
+      {
+        "height": 720,
+        "delay": 0.73,
+        "mbps": 1.79,
+        "v6": false
+      }
+    ],
+    "重庆卫视": [
+      {
+        "height": 1080,
+        "delay": 0.23,
+        "mbps": 129.98,
+        "v6": false
+      },
+      {
+        "height": 720,
+        "delay": 1.16,
+        "mbps": 13.55,
+        "v6": false
+      }
+    ],
+    "西藏卫视": [
+      {
+        "height": 1080,
+        "delay": 0.23,
+        "mbps": 115.47,
+        "v6": false
+      },
+      {
+        "height": 1080,
+        "delay": 0.5,
+        "mbps": 14.09,
+        "v6": false
+      },
+      {
+        "height": 720,
+        "delay": 1.15,
+        "mbps": 1.9,
+        "v6": false
+      }
+    ],
+    "甘肃卫视": [
+      {
+        "height": 1080,
+        "delay": 0.24,
+        "mbps": 84.83,
+        "v6": false
+      },
       {
         "height": 1080,
         "delay": 0.64,
-        "mbps": 2.02,
+        "mbps": 12.54,
+        "v6": false
+      },
+      {
+        "height": 720,
+        "delay": 0.72,
+        "mbps": 9.92,
         "v6": false
       }
     ],
-    "福州少儿": [
+    "深圳卫视": [
+      {
+        "height": 1080,
+        "delay": 0.24,
+        "mbps": 88.36,
+        "v6": false
+      },
+      {
+        "height": 1080,
+        "delay": 0.51,
+        "mbps": 12.55,
+        "v6": false
+      },
+      {
+        "height": 720,
+        "delay": 0.7,
+        "mbps": 10.25,
+        "v6": false
+      },
+      {
+        "height": 720,
+        "delay": 1.13,
+        "mbps": 1.77,
+        "v6": false
+      }
+    ],
+    "CCTV9": [
+      {
+        "height": 1080,
+        "delay": 0.24,
+        "mbps": 88.76,
+        "v6": false
+      },
+      {
+        "height": 720,
+        "delay": 0.15,
+        "mbps": 44.75,
+        "v6": false
+      },
+      {
+        "height": 720,
+        "delay": 0.16,
+        "mbps": 97.53,
+        "v6": false
+      },
+      {
+        "height": 720,
+        "delay": 1.14,
+        "mbps": 13.49,
+        "v6": false
+      }
+    ],
+    "内蒙古卫视": [
+      {
+        "height": 1080,
+        "delay": 0.24,
+        "mbps": 92.72,
+        "v6": false
+      },
       {
         "height": 1080,
         "delay": 1.05,
-        "mbps": 2.02,
+        "mbps": 9.29,
+        "v6": false
+      },
+      {
+        "height": 720,
+        "delay": 1.15,
+        "mbps": 14.42,
+        "v6": false
+      },
+      {
+        "height": 576,
+        "delay": 0.5,
+        "mbps": 11.06,
         "v6": false
       }
     ],
-    "云霄综合": [
+    "江西卫视": [
       {
         "height": 1080,
-        "delay": 1.06,
-        "mbps": 1.97,
+        "delay": 0.24,
+        "mbps": 71.7,
         "v6": false
-      }
-    ],
-    "铜梁综合": [
-      {
-        "height": 576,
-        "delay": 0.88,
-        "mbps": 1.38,
-        "v6": false
-      }
-    ],
-    "河北都市": [
-      {
-        "height": 540,
-        "delay": 1.49,
-        "mbps": 1.53,
-        "v6": false
-      }
-    ],
-    "平湖新闻综合": [
+      },
       {
         "height": 720,
+        "delay": 0.7,
+        "mbps": 8.97,
+        "v6": false
+      },
+      {
+        "height": 720,
+        "delay": 1.16,
+        "mbps": 14.13,
+        "v6": false
+      }
+    ],
+    "广东卫视": [
+      {
+        "height": 1080,
+        "delay": 0.24,
+        "mbps": 85.92,
+        "v6": false
+      },
+      {
+        "height": 1080,
+        "delay": 0.51,
+        "mbps": 10.64,
+        "v6": false
+      },
+      {
+        "height": 720,
+        "delay": 1.14,
+        "mbps": 25.44,
+        "v6": false
+      },
+      {
+        "height": 720,
+        "delay": 0.71,
+        "mbps": 0.62,
+        "v6": false
+      }
+    ],
+    "TVBS亚洲": [
+      {
+        "height": 1080,
+        "delay": 0.26,
+        "mbps": 8.31,
+        "v6": false
+      }
+    ],
+    "无线新闻台": [
+      {
+        "height": 1080,
+        "delay": 0.31,
+        "mbps": 50.01,
+        "v6": false
+      },
+      {
+        "height": 1080,
         "delay": 0.56,
-        "mbps": 1.12,
+        "mbps": 43.25,
         "v6": false
-      }
-    ],
-    "柳河": [
-      {
-        "height": 576,
-        "delay": 0.59,
-        "mbps": 1.27,
-        "v6": false
-      }
-    ],
-    "湖州文化娱乐": [
+      },
       {
         "height": 720,
+        "delay": 0.12,
+        "mbps": 7.56,
+        "v6": false
+      }
+    ],
+    "东森超视": [
+      {
+        "height": 1080,
+        "delay": 0.32,
+        "mbps": 14.55,
+        "v6": false
+      }
+    ],
+    "翡翠台": [
+      {
+        "height": 1080,
+        "delay": 0.35,
+        "mbps": 100.55,
+        "v6": false
+      },
+      {
+        "height": 1080,
+        "delay": 0.47,
+        "mbps": 99.84,
+        "v6": false
+      }
+    ],
+    "VoATVChina": [
+      {
+        "height": 1080,
+        "delay": 0.36,
+        "mbps": 266.26,
+        "v6": false
+      }
+    ],
+    "VIUTV": [
+      {
+        "height": 1080,
+        "delay": 0.36,
+        "mbps": 102.06,
+        "v6": false
+      },
+      {
+        "height": 1080,
+        "delay": 1.44,
+        "mbps": 172.57,
+        "v6": false
+      }
+    ],
+    "HOYTV": [
+      {
+        "height": 1080,
+        "delay": 0.36,
+        "mbps": 150.6,
+        "v6": false
+      },
+      {
+        "height": 1080,
+        "delay": 0.56,
+        "mbps": 69.1,
+        "v6": false
+      }
+    ],
+    "凤凰资讯台": [
+      {
+        "height": 1080,
+        "delay": 0.4,
+        "mbps": 164.57,
+        "v6": false
+      },
+      {
+        "height": 1080,
+        "delay": 0.61,
+        "mbps": 84.44,
+        "v6": false
+      }
+    ],
+    "翡翠台北美版": [
+      {
+        "height": 1080,
+        "delay": 0.42,
+        "mbps": 99.35,
+        "v6": false
+      }
+    ],
+    "浙江经济": [
+      {
+        "height": 1080,
+        "delay": 0.43,
+        "mbps": 9.26,
+        "v6": false
+      }
+    ],
+    "RTHK31": [
+      {
+        "height": 1080,
+        "delay": 0.43,
+        "mbps": 142.61,
+        "v6": false
+      }
+    ],
+    "广东珠江": [
+      {
+        "height": 1080,
+        "delay": 0.43,
+        "mbps": 55.77,
+        "v6": false
+      },
+      {
+        "height": 720,
+        "delay": 0.7,
+        "mbps": 9.0,
+        "v6": false
+      }
+    ],
+    "明珠台": [
+      {
+        "height": 1080,
+        "delay": 0.44,
+        "mbps": 141.66,
+        "v6": false
+      },
+      {
+        "height": 1080,
+        "delay": 2.57,
+        "mbps": 18.57,
+        "v6": false
+      }
+    ],
+    "凤凰香港台": [
+      {
+        "height": 1080,
+        "delay": 0.44,
+        "mbps": 258.33,
+        "v6": false
+      },
+      {
+        "height": 1080,
+        "delay": 0.47,
+        "mbps": 80.49,
+        "v6": false
+      }
+    ],
+    "浙江经济生活": [
+      {
+        "height": 1080,
+        "delay": 0.44,
+        "mbps": 11.2,
+        "v6": false
+      }
+    ],
+    "华丽翡翠台": [
+      {
+        "height": 1080,
+        "delay": 0.45,
+        "mbps": 100.33,
+        "v6": false
+      }
+    ],
+    "TVBPlus": [
+      {
+        "height": 1080,
+        "delay": 0.47,
+        "mbps": 93.8,
+        "v6": false
+      }
+    ],
+    "RTHK32": [
+      {
+        "height": 1080,
+        "delay": 0.47,
+        "mbps": 111.24,
+        "v6": false
+      }
+    ],
+    "上虞新闻综合": [
+      {
+        "height": 1080,
+        "delay": 0.48,
+        "mbps": 12.58,
+        "v6": false
+      }
+    ],
+    "纪实科教": [
+      {
+        "height": 1080,
+        "delay": 0.49,
+        "mbps": 9.79,
+        "v6": false
+      }
+    ],
+    "辽宁生活": [
+      {
+        "height": 1080,
+        "delay": 0.49,
+        "mbps": 22.03,
+        "v6": false
+      }
+    ],
+    "四海钓鱼": [
+      {
+        "height": 1080,
+        "delay": 0.5,
+        "mbps": 20.13,
+        "v6": false
+      }
+    ],
+    "广东体育": [
+      {
+        "height": 1080,
+        "delay": 0.5,
+        "mbps": 14.17,
+        "v6": false
+      },
+      {
+        "height": 1080,
+        "delay": 0.62,
+        "mbps": 200.44,
+        "v6": false
+      },
+      {
+        "height": 720,
+        "delay": 0.41,
+        "mbps": 26.17,
+        "v6": false
+      },
+      {
+        "height": 720,
+        "delay": 0.71,
+        "mbps": 1.21,
+        "v6": false
+      }
+    ],
+    "环球旅游": [
+      {
+        "height": 1080,
+        "delay": 0.5,
+        "mbps": 23.06,
+        "v6": false
+      }
+    ],
+    "朝阳新闻综合": [
+      {
+        "height": 1080,
+        "delay": 0.5,
+        "mbps": 19.08,
+        "v6": false
+      }
+    ],
+    "辽宁教育青少": [
+      {
+        "height": 1080,
+        "delay": 0.5,
+        "mbps": 8.93,
+        "v6": false
+      }
+    ],
+    "AstroAOD": [
+      {
+        "height": 1080,
+        "delay": 0.5,
+        "mbps": 98.1,
+        "v6": false
+      }
+    ],
+    "海南卫视": [
+      {
+        "height": 1080,
+        "delay": 0.5,
+        "mbps": 20.69,
+        "v6": false
+      }
+    ],
+    "CCTV5+": [
+      {
+        "height": 1080,
+        "delay": 0.5,
+        "mbps": 17.45,
+        "v6": false
+      },
+      {
+        "height": 720,
+        "delay": 0.2,
+        "mbps": 42.92,
+        "v6": false
+      },
+      {
+        "height": 1080,
+        "delay": 0.44,
+        "mbps": 4.54,
+        "v6": false
+      }
+    ],
+    "辽宁公共": [
+      {
+        "height": 1080,
+        "delay": 0.5,
+        "mbps": 18.86,
+        "v6": false
+      }
+    ],
+    "辽宁经济": [
+      {
+        "height": 1080,
+        "delay": 0.5,
+        "mbps": 20.83,
+        "v6": false
+      }
+    ],
+    "凤凰卫视台": [
+      {
+        "height": 1080,
+        "delay": 0.5,
+        "mbps": 94.71,
+        "v6": false
+      }
+    ],
+    "新视觉": [
+      {
+        "height": 1080,
+        "delay": 0.5,
+        "mbps": 16.8,
+        "v6": false
+      }
+    ],
+    "诸暨新闻综合": [
+      {
+        "height": 1080,
+        "delay": 0.51,
+        "mbps": 11.46,
+        "v6": false
+      }
+    ],
+    "庆元综合": [
+      {
+        "height": 1080,
+        "delay": 0.51,
+        "mbps": 8.32,
+        "v6": false
+      }
+    ],
+    "TVB娱乐新闻台": [
+      {
+        "height": 1080,
+        "delay": 0.51,
+        "mbps": 95.75,
+        "v6": false
+      }
+    ],
+    "辽宁影视剧": [
+      {
+        "height": 1080,
+        "delay": 0.51,
+        "mbps": 9.84,
+        "v6": false
+      }
+    ],
+    "松阳综合": [
+      {
+        "height": 1080,
+        "delay": 0.51,
+        "mbps": 25.59,
+        "v6": false
+      }
+    ],
+    "凤凰中文台": [
+      {
+        "height": 1080,
+        "delay": 0.51,
+        "mbps": 193.41,
+        "v6": false
+      }
+    ],
+    "庆元新闻综合": [
+      {
+        "height": 1080,
+        "delay": 0.52,
+        "mbps": 8.36,
+        "v6": false
+      }
+    ],
+    "浙江公共新闻": [
+      {
+        "height": 1080,
+        "delay": 0.52,
+        "mbps": 12.57,
+        "v6": false
+      }
+    ],
+    "KangbaTV": [
+      {
+        "height": 1080,
+        "delay": 0.52,
+        "mbps": 10.01,
+        "v6": false
+      }
+    ],
+    "上虞新商都": [
+      {
+        "height": 1080,
+        "delay": 0.53,
+        "mbps": 12.85,
+        "v6": false
+      }
+    ],
+    "浙江钱江频道": [
+      {
+        "height": 1080,
+        "delay": 0.5,
+        "mbps": 7.96,
+        "v6": false
+      }
+    ],
+    "永嘉新闻综合": [
+      {
+        "height": 1080,
+        "delay": 0.57,
+        "mbps": 18.82,
+        "v6": false
+      }
+    ],
+    "衢江新闻综合": [
+      {
+        "height": 1080,
+        "delay": 0.57,
+        "mbps": 11.3,
+        "v6": false
+      }
+    ],
+    "CGTN阿语": [
+      {
+        "height": 1080,
+        "delay": 0.58,
+        "mbps": 265.61,
+        "v6": false
+      }
+    ],
+    "余杭未来E": [
+      {
+        "height": 1080,
+        "delay": 0.58,
+        "mbps": 10.53,
+        "v6": false
+      }
+    ],
+    "嘉兴新闻综合": [
+      {
+        "height": 1080,
+        "delay": 0.61,
+        "mbps": 11.1,
+        "v6": false
+      },
+      {
+        "height": 1080,
+        "delay": 1.89,
+        "mbps": 4.61,
+        "v6": false
+      }
+    ],
+    "辽宁都市": [
+      {
+        "height": 1080,
+        "delay": 0.61,
+        "mbps": 8.94,
+        "v6": false
+      }
+    ],
+    "TVB星河": [
+      {
+        "height": 1080,
+        "delay": 0.65,
+        "mbps": 149.86,
+        "v6": false
+      }
+    ],
+    "苏州新闻综合": [
+      {
+        "height": 1080,
         "delay": 0.66,
-        "mbps": 1.11,
+        "mbps": 12.1,
         "v6": false
       }
     ],
-    "南宁影视娱乐": [
+    "XinjiangTV8": [
       {
-        "height": 720,
-        "delay": 4.9,
-        "mbps": 1.58,
+        "height": 1080,
+        "delay": 0.67,
+        "mbps": 9.54,
         "v6": false
       }
     ],
-    "舒兰新闻综合": [
+    "XinjiangTV5": [
       {
-        "height": 576,
-        "delay": 1.01,
-        "mbps": 1.25,
+        "height": 1080,
+        "delay": 0.69,
+        "mbps": 10.18,
         "v6": false
       }
     ],
-    "珲春新闻": [
+    "浙江少儿": [
       {
-        "height": 576,
-        "delay": 0.63,
-        "mbps": 1.14,
+        "height": 1080,
+        "delay": 0.64,
+        "mbps": 7.88,
+        "v6": false
+      }
+    ],
+    "邯郸公共频道": [
+      {
+        "height": 1080,
+        "delay": 0.79,
+        "mbps": 10.63,
+        "v6": false
+      }
+    ],
+    "新昌新闻综合": [
+      {
+        "height": 1080,
+        "delay": 0.81,
+        "mbps": 8.04,
+        "v6": false
+      }
+    ],
+    "苍南新闻综合": [
+      {
+        "height": 1080,
+        "delay": 0.82,
+        "mbps": 22.09,
+        "v6": false
+      }
+    ],
+    "兴隆综合": [
+      {
+        "height": 1080,
+        "delay": 0.82,
+        "mbps": 11.02,
+        "v6": false
+      }
+    ],
+    "邯郸新闻": [
+      {
+        "height": 1080,
+        "delay": 0.82,
+        "mbps": 9.57,
+        "v6": false
+      }
+    ],
+    "邯郸科技教育": [
+      {
+        "height": 1080,
+        "delay": 0.84,
+        "mbps": 14.9,
+        "v6": false
+      }
+    ],
+    "美亚C+": [
+      {
+        "height": 1080,
+        "delay": 0.64,
+        "mbps": 7.78,
         "v6": false
       }
     ],
     "清河经济综艺": [
       {
         "height": 1080,
-        "delay": 0.92,
-        "mbps": 1.29,
+        "delay": 0.9,
+        "mbps": 9.7,
         "v6": false
       }
     ],
-    "平湖民生休闲": [
+    "广安公共": [
+      {
+        "height": 1080,
+        "delay": 0.93,
+        "mbps": 10.29,
+        "v6": false
+      }
+    ],
+    "RTFrançais（法语）": [
+      {
+        "height": 1080,
+        "delay": 0.95,
+        "mbps": 12.72,
+        "v6": false
+      }
+    ],
+    "松潘新闻综合": [
+      {
+        "height": 1080,
+        "delay": 0.85,
+        "mbps": 7.91,
+        "v6": false
+      }
+    ],
+    "浙江教科": [
+      {
+        "height": 1080,
+        "delay": 0.48,
+        "mbps": 7.58,
+        "v6": false
+      }
+    ],
+    "YichangSanxiaTravel&LifeChannel": [
+      {
+        "height": 1080,
+        "delay": 1.03,
+        "mbps": 20.67,
+        "v6": false
+      }
+    ],
+    "旺苍新闻综合": [
+      {
+        "height": 1080,
+        "delay": 0.86,
+        "mbps": 7.82,
+        "v6": false
+      }
+    ],
+    "之江纪录": [
+      {
+        "height": 1080,
+        "delay": 0.44,
+        "mbps": 7.46,
+        "v6": false
+      }
+    ],
+    "HunanEconomyChannel": [
+      {
+        "height": 1080,
+        "delay": 1.09,
+        "mbps": 18.86,
+        "v6": false
+      }
+    ],
+    "余姚新闻综合": [
+      {
+        "height": 1080,
+        "delay": 0.52,
+        "mbps": 7.47,
+        "v6": false
+      }
+    ],
+    "余姚综合": [
+      {
+        "height": 1080,
+        "delay": 0.48,
+        "mbps": 7.41,
+        "v6": false
+      }
+    ],
+    "上虞文化影院": [
+      {
+        "height": 1080,
+        "delay": 1.33,
+        "mbps": 12.41,
+        "v6": false
+      }
+    ],
+    "RTEspañol（西语）": [
+      {
+        "height": 1080,
+        "delay": 1.34,
+        "mbps": 14.03,
+        "v6": false
+      }
+    ],
+    "延边卫视": [
+      {
+        "height": 1080,
+        "delay": 1.36,
+        "mbps": 22.55,
+        "v6": false
+      },
+      {
+        "height": 576,
+        "delay": 0.5,
+        "mbps": 4.27,
+        "v6": false
+      }
+    ],
+    "TVBRICSChinese": [
+      {
+        "height": 1080,
+        "delay": 1.43,
+        "mbps": 35.17,
+        "v6": false
+      }
+    ],
+    "RTDE（德语）": [
+      {
+        "height": 1080,
+        "delay": 1.51,
+        "mbps": 11.59,
+        "v6": false
+      }
+    ],
+    "YanbianCineseComprehensiveChannel": [
+      {
+        "height": 1080,
+        "delay": 1.52,
+        "mbps": 21.38,
+        "v6": false
+      }
+    ],
+    "浙江钱江": [
+      {
+        "height": 1080,
+        "delay": 0.65,
+        "mbps": 7.21,
+        "v6": false
+      },
+      {
+        "height": 1080,
+        "delay": 0.53,
+        "mbps": 7.03,
+        "v6": false
+      }
+    ],
+    "浙江钱江都市": [
+      {
+        "height": 1080,
+        "delay": 0.65,
+        "mbps": 7.19,
+        "v6": false
+      },
       {
         "height": 720,
-        "delay": 0.51,
-        "mbps": 0.78,
+        "delay": 1.14,
+        "mbps": 4.14,
         "v6": false
       }
     ],
-    "任丘综合": [
+    "苏州社会经济": [
+      {
+        "height": 1080,
+        "delay": 0.61,
+        "mbps": 7.16,
+        "v6": false
+      }
+    ],
+    "新昌生活": [
+      {
+        "height": 1080,
+        "delay": 0.49,
+        "mbps": 7.02,
+        "v6": false
+      }
+    ],
+    "RTNews（英语国际）": [
+      {
+        "height": 1080,
+        "delay": 1.72,
+        "mbps": 13.7,
+        "v6": false
+      }
+    ],
+    "RTBalkan（塞尔维亚语）": [
+      {
+        "height": 1080,
+        "delay": 1.72,
+        "mbps": 13.87,
+        "v6": false
+      }
+    ],
+    "RTArabic（阿语）": [
       {
         "height": 1080,
         "delay": 1.74,
-        "mbps": 1.34,
+        "mbps": 13.72,
         "v6": false
       }
     ],
-    "SipingTV": [
-      {
-        "height": 576,
-        "delay": 0.8,
-        "mbps": 0.83,
-        "v6": false
-      }
-    ],
-    "浙江留学": [
-      {
-        "height": 360,
-        "delay": 0.85,
-        "mbps": 1.07,
-        "v6": false
-      }
-    ],
-    "AndoTV": [
-      {
-        "height": 576,
-        "delay": 4.23,
-        "mbps": 1.04,
-        "v6": false
-      }
-    ],
-    "龙井": [
-      {
-        "height": 576,
-        "delay": 0.59,
-        "mbps": 0.7,
-        "v6": false
-      }
-    ],
-    "广德生活": [
+    "浙江民生休闲": [
       {
         "height": 1080,
-        "delay": 2.34,
-        "mbps": 1.14,
+        "delay": 0.64,
+        "mbps": 7.1,
         "v6": false
       }
     ],
-    "武进生活": [
+    "浙江新闻": [
+      {
+        "height": 1080,
+        "delay": 0.66,
+        "mbps": 7.05,
+        "v6": false
+      }
+    ],
+    "梨园": [
+      {
+        "height": 1080,
+        "delay": 1.09,
+        "mbps": 7.3,
+        "v6": false
+      }
+    ],
+    "RTDocumentary（英语纪录）": [
+      {
+        "height": 1080,
+        "delay": 2.13,
+        "mbps": 12.57,
+        "v6": false
+      }
+    ],
+    "白银综合": [
+      {
+        "height": 1080,
+        "delay": 1.19,
+        "mbps": 7.25,
+        "v6": false
+      }
+    ],
+    "祁门综合": [
+      {
+        "height": 1080,
+        "delay": 2.27,
+        "mbps": 103.52,
+        "v6": false
+      }
+    ],
+    "浙江教科影视": [
+      {
+        "height": 1080,
+        "delay": 0.48,
+        "mbps": 6.64,
+        "v6": false
+      }
+    ],
+    "CCTV8": [
+      {
+        "height": 720,
+        "delay": 0.15,
+        "mbps": 35.38,
+        "v6": false
+      },
+      {
+        "height": 720,
+        "delay": 0.16,
+        "mbps": 31.65,
+        "v6": false
+      }
+    ],
+    "CCTV2": [
+      {
+        "height": 720,
+        "delay": 0.16,
+        "mbps": 28.66,
+        "v6": false
+      },
+      {
+        "height": 720,
+        "delay": 0.16,
+        "mbps": 40.65,
+        "v6": false
+      },
+      {
+        "height": 720,
+        "delay": 0.16,
+        "mbps": 40.62,
+        "v6": false
+      },
+      {
+        "height": 720,
+        "delay": 1.16,
+        "mbps": 3.89,
+        "v6": false
+      }
+    ],
+    "湖南娱乐": [
+      {
+        "height": 720,
+        "delay": 0.16,
+        "mbps": 62.14,
+        "v6": false
+      }
+    ],
+    "CCTV12": [
+      {
+        "height": 720,
+        "delay": 0.16,
+        "mbps": 15.31,
+        "v6": false
+      },
+      {
+        "height": 720,
+        "delay": 0.2,
+        "mbps": 19.33,
+        "v6": false
+      },
+      {
+        "height": 720,
+        "delay": 1.17,
+        "mbps": 25.44,
+        "v6": false
+      }
+    ],
+    "韩国电影2": [
+      {
+        "height": 720,
+        "delay": 0.2,
+        "mbps": 17.66,
+        "v6": false
+      }
+    ],
+    "CCTV16": [
+      {
+        "height": 720,
+        "delay": 0.2,
+        "mbps": 36.2,
+        "v6": false
+      }
+    ],
+    "广东民生": [
+      {
+        "height": 720,
+        "delay": 0.2,
+        "mbps": 66.98,
+        "v6": false
+      }
+    ],
+    "天津体育": [
+      {
+        "height": 720,
+        "delay": 0.24,
+        "mbps": 43.56,
+        "v6": false
+      },
+      {
+        "height": 720,
+        "delay": 0.71,
+        "mbps": 8.25,
+        "v6": false
+      }
+    ],
+    "名山综合": [
+      {
+        "height": 1080,
+        "delay": 1.71,
+        "mbps": 7.34,
+        "v6": false
+      }
+    ],
+    "龙泉新闻综合": [
+      {
+        "height": 1080,
+        "delay": 0.55,
+        "mbps": 6.49,
+        "v6": false
+      }
+    ],
+    "韩国电影1": [
+      {
+        "height": 720,
+        "delay": 0.28,
+        "mbps": 8.36,
+        "v6": false
+      }
+    ],
+    "乐至综合": [
+      {
+        "height": 1080,
+        "delay": 0.52,
+        "mbps": 6.41,
+        "v6": false
+      }
+    ],
+    "CGTN记录": [
+      {
+        "height": 720,
+        "delay": 0.34,
+        "mbps": 31.41,
+        "v6": false
+      }
+    ],
+    "雅安新闻综合": [
+      {
+        "height": 1080,
+        "delay": 1.43,
+        "mbps": 7.01,
+        "v6": false
+      }
+    ],
+    "太谷新闻综合": [
+      {
+        "height": 768,
+        "delay": 0.77,
+        "mbps": 7.31,
+        "v6": false
+      }
+    ],
+    "浙江数码时代": [
+      {
+        "height": 720,
+        "delay": 0.43,
+        "mbps": 10.03,
+        "v6": false
+      }
+    ],
+    "亚洲武侠": [
+      {
+        "height": 720,
+        "delay": 0.48,
+        "mbps": 57.76,
+        "v6": false
+      }
+    ],
+    "浙江经视": [
+      {
+        "height": 720,
+        "delay": 0.48,
+        "mbps": 7.82,
+        "v6": false
+      }
+    ],
+    "萧山生活": [
+      {
+        "height": 720,
+        "delay": 0.48,
+        "mbps": 9.39,
+        "v6": false
+      }
+    ],
+    "象山新闻综合": [
+      {
+        "height": 720,
+        "delay": 0.48,
+        "mbps": 6.4,
+        "v6": false
+      }
+    ],
+    "文成新闻综合": [
+      {
+        "height": 720,
+        "delay": 0.49,
+        "mbps": 6.6,
+        "v6": false
+      }
+    ],
+    "缙云新闻综合": [
+      {
+        "height": 720,
+        "delay": 0.49,
+        "mbps": 6.85,
+        "v6": false
+      }
+    ],
+    "萧山综合": [
+      {
+        "height": 720,
+        "delay": 0.49,
+        "mbps": 10.74,
+        "v6": false
+      }
+    ],
+    "文成综合": [
+      {
+        "height": 720,
+        "delay": 0.49,
+        "mbps": 6.45,
+        "v6": false
+      }
+    ],
+    "嵊州新闻综合": [
+      {
+        "height": 720,
+        "delay": 0.5,
+        "mbps": 6.9,
+        "v6": false
+      }
+    ],
+    "云和新闻综合": [
+      {
+        "height": 720,
+        "delay": 0.5,
+        "mbps": 9.47,
+        "v6": false
+      }
+    ],
+    "兰溪新闻综合": [
+      {
+        "height": 720,
+        "delay": 0.51,
+        "mbps": 6.92,
+        "v6": false
+      }
+    ],
+    "开化国家公园": [
+      {
+        "height": 720,
+        "delay": 0.51,
+        "mbps": 6.79,
+        "v6": false
+      }
+    ],
+    "缙云综合": [
+      {
+        "height": 720,
+        "delay": 0.52,
+        "mbps": 7.08,
+        "v6": false
+      }
+    ],
+    "浙江民生": [
+      {
+        "height": 720,
+        "delay": 0.52,
+        "mbps": 5.73,
+        "v6": false
+      }
+    ],
+    "浙江教育": [
+      {
+        "height": 720,
+        "delay": 0.53,
+        "mbps": 4.59,
+        "v6": false
+      }
+    ],
+    "龙游新闻综合": [
+      {
+        "height": 720,
+        "delay": 0.53,
+        "mbps": 12.17,
+        "v6": false
+      }
+    ],
+    "开化新闻综合": [
+      {
+        "height": 720,
+        "delay": 0.53,
+        "mbps": 6.9,
+        "v6": false
+      }
+    ],
+    "浙江休闲台": [
+      {
+        "height": 720,
+        "delay": 0.55,
+        "mbps": 7.54,
+        "v6": false
+      }
+    ],
+    "普陀电视台": [
+      {
+        "height": 720,
+        "delay": 0.56,
+        "mbps": 7.13,
+        "v6": false
+      }
+    ],
+    "龙游生活娱乐": [
+      {
+        "height": 720,
+        "delay": 0.57,
+        "mbps": 7.22,
+        "v6": false
+      }
+    ],
+    "邢台综合": [
+      {
+        "height": 720,
+        "delay": 0.58,
+        "mbps": 8.35,
+        "v6": false
+      }
+    ],
+    "南京新闻综合": [
+      {
+        "height": 720,
+        "delay": 0.59,
+        "mbps": 6.46,
+        "v6": false
+      }
+    ],
+    "浙江国际": [
+      {
+        "height": 1080,
+        "delay": 0.43,
+        "mbps": 6.14,
+        "v6": false
+      }
+    ],
+    "苏州生活资讯": [
+      {
+        "height": 720,
+        "delay": 0.63,
+        "mbps": 10.06,
+        "v6": false
+      }
+    ],
+    "CCTV第一剧场": [
+      {
+        "height": 720,
+        "delay": 0.7,
+        "mbps": 13.95,
+        "v6": false
+      }
+    ],
+    "四川卫视": [
+      {
+        "height": 720,
+        "delay": 0.7,
+        "mbps": 9.11,
+        "v6": false
+      },
+      {
+        "height": 720,
+        "delay": 1.17,
+        "mbps": 14.44,
+        "v6": false
+      },
+      {
+        "height": 720,
+        "delay": 1.24,
+        "mbps": 27.82,
+        "v6": false
+      }
+    ],
+    "CCTV怀旧剧场": [
+      {
+        "height": 720,
+        "delay": 0.7,
+        "mbps": 27.71,
+        "v6": false
+      }
+    ],
+    "CCTV风云足球": [
+      {
+        "height": 720,
+        "delay": 0.7,
+        "mbps": 18.55,
+        "v6": false
+      }
+    ],
+    "都市剧场": [
+      {
+        "height": 720,
+        "delay": 0.71,
+        "mbps": 22.68,
+        "v6": false
+      }
+    ],
+    "CCTV风云剧场": [
+      {
+        "height": 720,
+        "delay": 0.71,
+        "mbps": 25.29,
+        "v6": false
+      }
+    ],
+    "广东新闻": [
+      {
+        "height": 720,
+        "delay": 0.71,
+        "mbps": 8.96,
+        "v6": false
+      }
+    ],
+    "重庆新闻": [
+      {
+        "height": 720,
+        "delay": 0.71,
+        "mbps": 8.99,
+        "v6": false
+      }
+    ],
+    "CCTV4K": [
+      {
+        "height": 720,
+        "delay": 0.72,
+        "mbps": 14.4,
+        "v6": false
+      }
+    ],
+    "欢笑剧场": [
+      {
+        "height": 720,
+        "delay": 0.72,
+        "mbps": 10.23,
+        "v6": false
+      }
+    ],
+    "CCTV女性时尚": [
+      {
+        "height": 720,
+        "delay": 0.72,
+        "mbps": 14.07,
+        "v6": false
+      }
+    ],
+    "CCTV风云音乐": [
+      {
+        "height": 720,
+        "delay": 0.72,
+        "mbps": 14.06,
+        "v6": false
+      }
+    ],
+    "萧山新闻综合": [
+      {
+        "height": 720,
+        "delay": 0.75,
+        "mbps": 10.46,
+        "v6": false
+      }
+    ],
+    "大立电视台": [
+      {
+        "height": 720,
+        "delay": 0.78,
+        "mbps": 17.5,
+        "v6": false
+      }
+    ],
+    "昌黎综合": [
+      {
+        "height": 720,
+        "delay": 0.85,
+        "mbps": 10.97,
+        "v6": false
+      }
+    ],
+    "南京教科": [
+      {
+        "height": 720,
+        "delay": 0.73,
+        "mbps": 3.94,
+        "v6": false
+      }
+    ],
+    "河北农民": [
+      {
+        "height": 720,
+        "delay": 0.86,
+        "mbps": 10.98,
+        "v6": false
+      },
+      {
+        "height": 540,
+        "delay": 1.47,
+        "mbps": 2.71,
+        "v6": false
+      }
+    ],
+    "苏州文化生活": [
+      {
+        "height": 720,
+        "delay": 0.89,
+        "mbps": 4.62,
+        "v6": false
+      }
+    ],
+    "邢台生活": [
+      {
+        "height": 720,
+        "delay": 0.89,
+        "mbps": 6.09,
+        "v6": false
+      }
+    ],
+    "平泉综合": [
+      {
+        "height": 720,
+        "delay": 0.93,
+        "mbps": 12.97,
+        "v6": false
+      }
+    ],
+    "ChuxiongNewsChannel": [
+      {
+        "height": 720,
+        "delay": 0.94,
+        "mbps": 5.11,
+        "v6": false
+      }
+    ],
+    "CGTN": [
+      {
+        "height": 720,
+        "delay": 0.95,
+        "mbps": 52.21,
+        "v6": false
+      }
+    ],
+    "CGTN纪录": [
+      {
+        "height": 720,
+        "delay": 1.03,
+        "mbps": 35.41,
+        "v6": false
+      }
+    ],
+    "南宁都市生活": [
+      {
+        "height": 720,
+        "delay": 1.09,
+        "mbps": 4.48,
+        "v6": false
+      }
+    ],
+    "CGTN英语": [
+      {
+        "height": 720,
+        "delay": 1.11,
+        "mbps": 14.19,
+        "v6": false
+      }
+    ],
+    "CETV-3": [
+      {
+        "height": 720,
+        "delay": 1.14,
+        "mbps": 4.26,
+        "v6": false
+      },
+      {
+        "height": 720,
+        "delay": 1.14,
+        "mbps": 18.49,
+        "v6": false
+      },
+      {
+        "height": 720,
+        "delay": 0.73,
+        "mbps": 1.01,
+        "v6": false
+      }
+    ],
+    "宁夏卫视": [
+      {
+        "height": 720,
+        "delay": 1.15,
+        "mbps": 9.22,
+        "v6": false
+      },
+      {
+        "height": 720,
+        "delay": 1.16,
+        "mbps": 10.69,
+        "v6": false
+      },
       {
         "height": 576,
-        "delay": 1.67,
-        "mbps": 0.77,
+        "delay": 0.52,
+        "mbps": 9.93,
         "v6": false
       }
     ],
-    "桦甸": [
+    "厦门卫视": [
+      {
+        "height": 720,
+        "delay": 1.16,
+        "mbps": 9.2,
+        "v6": false
+      },
+      {
+        "height": 576,
+        "delay": 0.15,
+        "mbps": 108.18,
+        "v6": false
+      },
+      {
+        "height": 576,
+        "delay": 0.24,
+        "mbps": 108.27,
+        "v6": false
+      },
+      {
+        "height": 720,
+        "delay": 1.16,
+        "mbps": 2.94,
+        "v6": false
+      }
+    ],
+    "湖南电影": [
+      {
+        "height": 720,
+        "delay": 1.2,
+        "mbps": 27.17,
+        "v6": false
+      }
+    ],
+    "东阳影视生活": [
+      {
+        "height": 720,
+        "delay": 1.26,
+        "mbps": 9.83,
+        "v6": false
+      }
+    ],
+    "四川科教": [
+      {
+        "height": 1080,
+        "delay": 0.8,
+        "mbps": 5.95,
+        "v6": false
+      }
+    ],
+    "广州综合": [
+      {
+        "height": 720,
+        "delay": 0.67,
+        "mbps": 3.72,
+        "v6": false
+      },
+      {
+        "height": 720,
+        "delay": 1.47,
+        "mbps": 2.94,
+        "v6": false
+      }
+    ],
+    "AngelTVChinese": [
+      {
+        "height": 720,
+        "delay": 1.43,
+        "mbps": 6.83,
+        "v6": false
+      }
+    ],
+    "HunanPolitics&LawChannel": [
+      {
+        "height": 720,
+        "delay": 1.44,
+        "mbps": 8.21,
+        "v6": false
+      }
+    ],
+    "ChangshaNewsChannel": [
+      {
+        "height": 720,
+        "delay": 1.45,
+        "mbps": 8.06,
+        "v6": false
+      }
+    ],
+    "荥经综合": [
+      {
+        "height": 1080,
+        "delay": 1.39,
+        "mbps": 6.22,
+        "v6": false
+      }
+    ],
+    "泸县新闻综合": [
+      {
+        "height": 720,
+        "delay": 1.49,
+        "mbps": 6.37,
+        "v6": false
+      }
+    ],
+    "CCTV+2": [
+      {
+        "height": 600,
+        "delay": 0.52,
+        "mbps": 20.85,
+        "v6": false
+      }
+    ],
+    "金川新闻综合": [
+      {
+        "height": 1080,
+        "delay": 0.84,
+        "mbps": 5.75,
+        "v6": false
+      },
+      {
+        "height": 1080,
+        "delay": 0.85,
+        "mbps": 5.64,
+        "v6": false
+      }
+    ],
+    "农林卫视": [
+      {
+        "height": 576,
+        "delay": 0.48,
+        "mbps": 12.89,
+        "v6": false
+      }
+    ],
+    "武义新闻综合": [
+      {
+        "height": 576,
+        "delay": 0.48,
+        "mbps": 5.14,
+        "v6": false
+      }
+    ],
+    "中华特产": [
+      {
+        "height": 576,
+        "delay": 0.49,
+        "mbps": 7.03,
+        "v6": false
+      }
+    ],
+    "余姚姚江文化": [
+      {
+        "height": 576,
+        "delay": 0.52,
+        "mbps": 4.65,
+        "v6": false
+      }
+    ],
+    "辉南新闻": [
+      {
+        "height": 576,
+        "delay": 0.54,
+        "mbps": 4.13,
+        "v6": false
+      }
+    ],
+    "嵊泗综合": [
       {
         "height": 576,
         "delay": 0.59,
-        "mbps": 0.64,
+        "mbps": 5.68,
         "v6": false
       }
     ],
-    "磐石": [
+    "柳河": [
       {
         "height": 576,
-        "delay": 0.57,
-        "mbps": 0.59,
+        "delay": 0.63,
+        "mbps": 5.19,
         "v6": false
       }
     ],
-    "BaichengTV": [
+    "东丰": [
       {
         "height": 576,
-        "delay": 0.8,
-        "mbps": 0.6,
-        "v6": false
-      }
-    ],
-    "武进新闻": [
-      {
-        "height": 576,
-        "delay": 1.45,
-        "mbps": 0.6,
-        "v6": false
-      }
-    ],
-    "句容影院": [
-      {
-        "height": 576,
-        "delay": 0.55,
-        "mbps": 0.54,
+        "delay": 0.51,
+        "mbps": 3.9,
         "v6": false
       }
     ],
     "靖宇": [
       {
         "height": 576,
-        "delay": 1.35,
-        "mbps": 0.52,
+        "delay": 0.56,
+        "mbps": 3.89,
         "v6": false
       }
     ],
-    "句容党建": [
+    "AnhuiTV": [
+      {
+        "height": 1080,
+        "delay": 1.77,
+        "mbps": 6.05,
+        "v6": false
+      }
+    ],
+    "NeiMonggolTV": [
+      {
+        "height": 720,
+        "delay": 2.15,
+        "mbps": 5.83,
+        "v6": false
+      }
+    ],
+    "洞头综合": [
+      {
+        "height": 540,
+        "delay": 0.51,
+        "mbps": 7.37,
+        "v6": false
+      }
+    ],
+    "金川乡村": [
       {
         "height": 576,
-        "delay": 2.5,
-        "mbps": 0.56,
+        "delay": 0.89,
+        "mbps": 5.89,
+        "v6": false
+      }
+    ],
+    "余杭综合": [
+      {
+        "height": 1080,
+        "delay": 0.57,
+        "mbps": 5.22,
+        "v6": false
+      }
+    ],
+    "滨海新闻综合": [
+      {
+        "height": 1080,
+        "delay": 1.52,
+        "mbps": 5.64,
+        "v6": false
+      }
+    ],
+    "南宁影视娱乐": [
+      {
+        "height": 720,
+        "delay": 2.65,
+        "mbps": 5.39,
+        "v6": false
+      }
+    ],
+    "广州新闻": [
+      {
+        "height": 720,
+        "delay": 0.67,
+        "mbps": 3.24,
+        "v6": false
+      }
+    ],
+    "SipingTV": [
+      {
+        "height": 576,
+        "delay": 1.51,
+        "mbps": 4.6,
+        "v6": false
+      }
+    ],
+    "古县综合": [
+      {
+        "height": 576,
+        "delay": 1.69,
+        "mbps": 6.61,
+        "v6": false
+      }
+    ],
+    "镇江二套社会民生": [
+      {
+        "height": 1080,
+        "delay": 0.88,
+        "mbps": 5.02,
+        "v6": false
+      }
+    ],
+    "海宁新闻综合": [
+      {
+        "height": 720,
+        "delay": 1.37,
+        "mbps": 3.29,
+        "v6": false
+      }
+    ],
+    "GuangzhouTV": [
+      {
+        "height": 720,
+        "delay": 1.35,
+        "mbps": 3.28,
+        "v6": false
+      }
+    ],
+    "镇江新闻综合": [
+      {
+        "height": 1080,
+        "delay": 1.19,
+        "mbps": 5.0,
+        "v6": false
+      }
+    ],
+    "句容生活": [
+      {
+        "height": 576,
+        "delay": 1.31,
+        "mbps": 3.68,
+        "v6": false
+      }
+    ],
+    "津南一套": [
+      {
+        "height": 576,
+        "delay": 2.19,
+        "mbps": 64.01,
+        "v6": false
+      }
+    ],
+    "南国都市": [
+      {
+        "height": 1080,
+        "delay": 1.48,
+        "mbps": 4.86,
+        "v6": false
+      },
+      {
+        "height": 1080,
+        "delay": 0.79,
+        "mbps": 3.54,
+        "v6": false
+      }
+    ],
+    "ABNChina": [
+      {
+        "height": 360,
+        "delay": 0.09,
+        "mbps": 51.72,
+        "v6": false
+      }
+    ],
+    "遂昌综合": [
+      {
+        "height": 1080,
+        "delay": 0.51,
+        "mbps": 4.26,
+        "v6": false
+      }
+    ],
+    "井研综合": [
+      {
+        "height": 1080,
+        "delay": 2.13,
+        "mbps": 5.01,
+        "v6": false
+      }
+    ],
+    "任丘综合": [
+      {
+        "height": 1080,
+        "delay": 1.49,
+        "mbps": 4.53,
         "v6": false
       }
     ],
     "德惠综合": [
       {
         "height": 576,
-        "delay": 1.03,
-        "mbps": 0.37,
+        "delay": 0.86,
+        "mbps": 3.09,
+        "v6": false
+      }
+    ],
+    "七台河新闻综合": [
+      {
+        "height": 720,
+        "delay": 2.1,
+        "mbps": 3.05,
+        "v6": false
+      }
+    ],
+    "FujianChildren'sChannel": [
+      {
+        "height": 1080,
+        "delay": 0.5,
+        "mbps": 4.04,
+        "v6": false
+      }
+    ],
+    "XizangTVChinese": [
+      {
+        "height": 1080,
+        "delay": 1.33,
+        "mbps": 4.38,
+        "v6": false
+      }
+    ],
+    "固镇新闻": [
+      {
+        "height": 1080,
+        "delay": 0.54,
+        "mbps": 4.01,
+        "v6": false
+      }
+    ],
+    "LanzhouCulture&TourismChannel": [
+      {
+        "height": 1080,
+        "delay": 1.38,
+        "mbps": 4.36,
+        "v6": false
+      }
+    ],
+    "璧山综合": [
+      {
+        "height": 1080,
+        "delay": 0.82,
+        "mbps": 4.11,
+        "v6": false
+      }
+    ],
+    "荆门新闻综合": [
+      {
+        "height": 1080,
+        "delay": 0.68,
+        "mbps": 4.04,
+        "v6": false
+      }
+    ],
+    "三立戏剧": [
+      {
+        "height": 720,
+        "delay": 0.4,
+        "mbps": 2.43,
+        "v6": false
+      }
+    ],
+    "环球电视": [
+      {
+        "height": 720,
+        "delay": 0.78,
+        "mbps": 2.51,
+        "v6": false
+      }
+    ],
+    "韩国EBS少儿": [
+      {
+        "height": 360,
+        "delay": 1.33,
+        "mbps": 4.72,
+        "v6": false
+      }
+    ],
+    "东莞新闻综合": [
+      {
+        "height": 720,
+        "delay": 1.43,
+        "mbps": 2.65,
+        "v6": false
+      }
+    ],
+    "辉南新闻综合": [
+      {
+        "height": 576,
+        "delay": 0.56,
+        "mbps": 2.75,
+        "v6": false
+      }
+    ],
+    "纬来精采": [
+      {
+        "height": 720,
+        "delay": 0.4,
+        "mbps": 2.36,
+        "v6": false
+      }
+    ],
+    "广德生活": [
+      {
+        "height": 1080,
+        "delay": 1.41,
+        "mbps": 4.1,
+        "v6": false
+      }
+    ],
+    "白山公共": [
+      {
+        "height": 576,
+        "delay": 1.09,
+        "mbps": 2.88,
+        "v6": false
+      }
+    ],
+    "汾西综合": [
+      {
+        "height": 1080,
+        "delay": 2.1,
+        "mbps": 4.26,
+        "v6": false
+      }
+    ],
+    "Arirang": [
+      {
+        "height": 1080,
+        "delay": 0.29,
+        "mbps": 3.52,
+        "v6": false
+      }
+    ],
+    "福建综合": [
+      {
+        "height": 360,
+        "delay": 1.85,
+        "mbps": 4.65,
+        "v6": false
+      }
+    ],
+    "XizangTVTibetan": [
+      {
+        "height": 1080,
+        "delay": 1.79,
+        "mbps": 4.03,
+        "v6": false
+      }
+    ],
+    "FujianStraitsTV": [
+      {
+        "height": 1080,
+        "delay": 0.5,
+        "mbps": 3.51,
+        "v6": false
+      }
+    ],
+    "龙井": [
+      {
+        "height": 576,
+        "delay": 0.53,
+        "mbps": 2.56,
+        "v6": false
+      }
+    ],
+    "浙江遂昌": [
+      {
+        "height": 1080,
+        "delay": 0.54,
+        "mbps": 3.49,
+        "v6": false
+      }
+    ],
+    "桦甸": [
+      {
+        "height": 576,
+        "delay": 0.6,
+        "mbps": 2.54,
+        "v6": false
+      }
+    ],
+    "人间卫视": [
+      {
+        "height": 720,
+        "delay": 0.55,
+        "mbps": 2.18,
+        "v6": false
+      },
+      {
+        "height": 720,
+        "delay": 0.8,
+        "mbps": 2.12,
+        "v6": false
+      }
+    ],
+    "河北公共": [
+      {
+        "height": 540,
+        "delay": 1.5,
+        "mbps": 2.86,
+        "v6": false
+      }
+    ],
+    "ChifengComprehensiveNewsChanel": [
+      {
+        "height": 1080,
+        "delay": 1.02,
+        "mbps": 3.54,
+        "v6": false
+      }
+    ],
+    "YichangSanxiaGeneralChannel": [
+      {
+        "height": 1080,
+        "delay": 1.05,
+        "mbps": 3.52,
+        "v6": false
+      }
+    ],
+    "平湖新闻综合": [
+      {
+        "height": 720,
+        "delay": 0.55,
+        "mbps": 2.08,
+        "v6": false
+      }
+    ],
+    "河北少儿": [
+      {
+        "height": 540,
+        "delay": 1.5,
+        "mbps": 2.67,
+        "v6": false
+      }
+    ],
+    "青川综合": [
+      {
+        "height": 1080,
+        "delay": 0.56,
+        "mbps": 3.16,
+        "v6": false
+      }
+    ],
+    "JingmenComprehensiveNewsChannel": [
+      {
+        "height": 1080,
+        "delay": 1.37,
+        "mbps": 3.3,
+        "v6": false
+      }
+    ],
+    "河北影视": [
+      {
+        "height": 540,
+        "delay": 1.6,
+        "mbps": 2.53,
+        "v6": false
+      }
+    ],
+    "河北都市": [
+      {
+        "height": 540,
+        "delay": 3.13,
+        "mbps": 2.92,
+        "v6": false
+      }
+    ],
+    "江夏新闻综合": [
+      {
+        "height": 576,
+        "delay": 0.74,
+        "mbps": 2.21,
+        "v6": false
+      }
+    ],
+    "CCTV卫生健康": [
+      {
+        "height": 720,
+        "delay": 0.73,
+        "mbps": 1.88,
+        "v6": false
+      }
+    ],
+    "舒兰新闻": [
+      {
+        "height": 576,
+        "delay": 0.58,
+        "mbps": 2.1,
+        "v6": false
+      }
+    ],
+    "CCTV台球": [
+      {
+        "height": 720,
+        "delay": 0.72,
+        "mbps": 1.84,
+        "v6": false
+      }
+    ],
+    "河北经济": [
+      {
+        "height": 540,
+        "delay": 3.24,
+        "mbps": 2.8,
+        "v6": false
+      }
+    ],
+    "平湖民生休闲": [
+      {
+        "height": 720,
+        "delay": 0.54,
+        "mbps": 1.76,
+        "v6": false
+      }
+    ],
+    "滦平新闻": [
+      {
+        "height": 1080,
+        "delay": 1.23,
+        "mbps": 2.85,
+        "v6": false
+      }
+    ],
+    "BaichengTV": [
+      {
+        "height": 576,
+        "delay": 1.22,
+        "mbps": 2.08,
+        "v6": false
+      }
+    ],
+    "青田电视台": [
+      {
+        "height": 1080,
+        "delay": 0.58,
+        "mbps": 2.63,
+        "v6": false
+      }
+    ],
+    "CCTV5": [
+      {
+        "height": 720,
+        "delay": 1.17,
+        "mbps": 1.76,
+        "v6": false
+      },
+      {
+        "height": 720,
+        "delay": 0.67,
+        "mbps": 0.89,
+        "v6": false
+      }
+    ],
+    "万荣综合": [
+      {
+        "height": 720,
+        "delay": 0.77,
+        "mbps": 1.6,
+        "v6": false
+      }
+    ],
+    "磐石": [
+      {
+        "height": 576,
+        "delay": 0.54,
+        "mbps": 1.77,
+        "v6": false
+      }
+    ],
+    "铜梁综合": [
+      {
+        "height": 576,
+        "delay": 0.81,
+        "mbps": 1.64,
+        "v6": false
+      }
+    ],
+    "LanzhouComprehensiveNewsChannel": [
+      {
+        "height": 1080,
+        "delay": 1.49,
+        "mbps": 2.41,
+        "v6": false
+      }
+    ],
+    "珲春新闻": [
+      {
+        "height": 576,
+        "delay": 0.54,
+        "mbps": 1.58,
+        "v6": false
+      }
+    ],
+    "中国蓝新闻": [
+      {
+        "height": 1080,
+        "delay": 0.54,
+        "mbps": 2.15,
+        "v6": false
+      }
+    ],
+    "AndoTV": [
+      {
+        "height": 576,
+        "delay": 2.56,
+        "mbps": 1.81,
+        "v6": false
+      }
+    ],
+    "舒兰新闻综合": [
+      {
+        "height": 576,
+        "delay": 0.53,
+        "mbps": 1.45,
+        "v6": false
+      }
+    ],
+    "福州生活": [
+      {
+        "height": 1080,
+        "delay": 0.62,
+        "mbps": 1.99,
+        "v6": false
+      }
+    ],
+    "玛纳斯": [
+      {
+        "height": 1080,
+        "delay": 0.63,
+        "mbps": 1.73,
+        "v6": false
+      }
+    ],
+    "玛纳斯综合": [
+      {
+        "height": 1080,
+        "delay": 0.58,
+        "mbps": 1.68,
+        "v6": false
+      }
+    ],
+    "兵团五师双河新闻综合": [
+      {
+        "height": 576,
+        "delay": 1.84,
+        "mbps": 1.23,
+        "v6": false
+      }
+    ],
+    "句容影院": [
+      {
+        "height": 576,
+        "delay": 0.78,
+        "mbps": 1.05,
+        "v6": false
+      }
+    ],
+    "句容党建": [
+      {
+        "height": 576,
+        "delay": 1.67,
+        "mbps": 1.06,
+        "v6": false
+      }
+    ],
+    "嘉峪关综合": [
+      {
+        "height": 1080,
+        "delay": 2.53,
+        "mbps": 1.56,
+        "v6": false
+      }
+    ],
+    "兵团五师双河影": [
+      {
+        "height": 576,
+        "delay": 1.52,
+        "mbps": 0.8,
+        "v6": false
+      }
+    ],
+    "象山综合": [
+      {
+        "height": 1080,
+        "delay": 0.64,
+        "mbps": 0.98,
+        "v6": false
+      }
+    ],
+    "云霄综合": [
+      {
+        "height": 1080,
+        "delay": 1.27,
+        "mbps": 0.87,
+        "v6": false
+      }
+    ],
+    "天祝综合": [
+      {
+        "height": 1080,
+        "delay": 1.83,
+        "mbps": 0.36,
         "v6": false
       }
     ]

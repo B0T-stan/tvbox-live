@@ -65,7 +65,25 @@ jobs:
           if [ "$(gh api repos/${GITHUB_REPOSITORY}/pages --jq .build_type || true)" = workflow ]; then
             echo "active=true" >> "$GITHUB_OUTPUT"
           fi
+      - name: Use the configured Pages domain for guide and logos
+        if: steps.check.outputs.active == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          export ROOT="$(gh api repos/${GITHUB_REPOSITORY}/pages --jq .html_url)"
+          python3 - <<'PY'
+          from pathlib import Path
+          import os, gzip, re
+          root = os.environ['ROOT'].rstrip('/') + '/'
+          assert re.fullmatch('https?://[a-zA-Z0-9./_-]+/',root)
+          old = b'https://raw.githubusercontent.com/B0T-stan/tvbox-live/tv-output/'
+          for path in Path('public').iterdir():
+              if path.suffix in ('.html','.xml','.m3u','.json'):
+                  path.write_bytes(path.read_bytes().replace(old,root.encode()))
+          Path('public/epg.xml.gz').write_bytes(gzip.compress(Path('public/epg.xml').read_bytes()))
+          PY
       - uses: actions/upload-pages-artifact@v3
+        if: steps.check.outputs.active == 'true'
         with:
           path: public
   pages:

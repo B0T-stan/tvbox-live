@@ -91,6 +91,26 @@ def parse(b):
                 name='CCTV'+('5+' if m[1].startswith('5') else m[1].upper())
             yield dict(name=name,group=group,logo=attrs.get('tvg-logo',''),url=url,host=host,v6=':' in host)
 
+from bisect import bisect_right
+
+cn_ranges=[]
+regional=[]
+def load_ranges():
+    try:
+        data=fetch('https://raw.githubusercontent.com/17mon/china_ip_list/master/china_ip_list.txt',timeout=15)[0]
+        nets=[ipaddress.IPv4Network(line) for line in data.decode().splitlines() if line]
+        if len(nets)>1000:
+            cn_ranges[:]=sorted((int(n.network_address), int(n.broadcast_address)) for n in nets)
+    except Exception as e: print('IP data unavailable',type(e).__name__)
+
+def mainland(url):
+    u=urlsplit(url)
+    try:
+        ip=int(ipaddress.ip_address(address(u.hostname,u.port or (443 if u.scheme=='https' else 80),socket.AF_INET)))
+        i=bisect_right(cn_ranges,(ip,2**32))-1
+        return i>=0 and ip<=cn_ranges[i][1]
+    except Exception: return False
+
 def probe(r):
     family=socket.AF_INET6 if r['v6'] else socket.AF_INET
     start=clock()
@@ -112,22 +132,57 @@ def probe(r):
     init=re.search(r'#EXT-X-MAP:URI="([^"]+)"',s)
     prefix=fetch(urljoin(base,init[1]),family=family)[0] if init else b''
     t=clock()
-    data=fetch(seg,10000000,family,10)[0]
+    data,media=fetch(seg,10000000,family,10)
     speed=len(data)*8/1e6/max(.01,clock()-t)
     p=subprocess.run(['ffprobe','-v','error','-protocol_whitelist','pipe','-format_whitelist','mpegts,mov,flv',
-        '-select_streams','v:0','-show_entries','stream=width,height','-of','json','pipe:0'],
+        '-select_streams','v:0','-show_entries','stream=width,height,codec_name','-of','json','pipe:0'],
         input=prefix+data,capture_output=True,timeout=6)
-    height=json.loads(p.stdout)['streams'][0]['height']
+    video=json.loads(p.stdout)['streams'][0]
+    height=video['height']
     if height>=360 and speed>=.35:
-        score=min(2160,height)**.6*min(1,speed/(8 if height>=1080 else 4))/(1+.12*delay)
-        return dict(r,height=height,mbps=round(speed,2),delay=round(delay,2),score=score)
+        # Compare actual transfer time against the duration of two different segments.
+        durations=re.findall(r'#EXTINF:([0-9.]+)',s)
+        def bitrate(chunk,index):
+            duration=float(durations[index]) if len(durations)==len(parts) else 0
+            return len(chunk)*8/1e6/duration if duration>0 else 0
+        rate1=bitrate(data,-2 if len(parts)>1 else -1)
+        bitrate_max=rate1
+        headroom=speed/max(.1,rate1)
+        stable=False
+        if len(parts)>1 and parts[-1]!=parts[-2] and rate1 and headroom>=1.25 and delay<=5:
+            try:
+                t=clock()
+                other,other_url=fetch(urljoin(base,parts[-1]),10000000,family,8)
+                elapsed=max(.01,clock()-t)
+                if other!=data and len(other)>16000 and not other.lstrip().startswith((b'<',b'{',b'#')):
+                    rate2=bitrate(other,-1)
+                    if rate2:
+                        speed=min(speed,len(other)*8/1e6/elapsed)
+                        bitrate_max=max(rate1,rate2)
+                        headroom=speed/bitrate_max
+                        stable=headroom>=1.25
+            except Exception: pass
+        local=mainland(media) and mainland(r['url'])
+        codec=video.get('codec_name','')
+        score=min(height,1080)**.40*min(1,headroom/2)/(1+.23*delay)
+        score*=1.2 if codec=='h264' else 1
+        score/=1+max(0,bitrate_max-3)*.18
+        return dict(r,height=height,mbps=round(speed,2),delay=round(delay,2),score=score,
+                    stable=stable,cn=local,codec=codec,bitrate=round(bitrate_max,2))
 
 def scan():
+    load_ranges()
     rows={}
-    for src in Path('sources.txt').read_text().splitlines():
+    sources=Path('sources.txt').read_text().splitlines()
+    sources.extend(['https://live.zhi35.com/iptv.m3u','https://live.zbds.top/tv/iptv4.m3u',
+                    'https://raw.githubusercontent.com/zbefine/iptv/main/iptv.m3u'])
+    for src in sources:
         if not src.startswith('https://'): continue
         try:
             for r in parse(fetch(src,12000000,timeout=25)[0]):
+                if src.endswith('/zbefine/iptv/main/iptv.m3u') and not (r['name'].startswith('CCTV') or '卫视' in r['name']): continue
+                if src.startswith('https://live.fanmingming.com/') and r['host']=='2409:8087:8:21::18' and urlsplit(r['url']).path.startswith('/otttv.bj.chinamobile.com/PLTV/'):
+                    regional.append(r)
                 rows.setdefault(r['url'],r)
         except Exception as e: print('Source unavailable',urlsplit(src).hostname,type(e).__name__)
     hosts=defaultdict(list)
@@ -171,7 +226,7 @@ def category(r):
 
 def select(rows):
     groups=defaultdict(list)
-    for r in sorted(rows,key=lambda r:-r['score']):
+    for r in sorted(rows,key=lambda r:(not r['stable'],not r['cn'],-r['score'])):
         v=groups[r['name']]
         if len(v)<4 and all(x['host']!=r['host'] for x in v): v.append(r)
     return groups
@@ -251,18 +306,35 @@ def render(rows):
         for ext,lines in [('m3u',m),('txt',txt)]:
             (OUT/(stem+'.'+ext)).write_text('\n'.join(lines)+'\n')
     playlist('live',main)
+    smooth=select([r for r in rows if r['stable']])
+    domestic=select([r for r in rows if r['stable'] and r['cn']])
+    if smooth:
+        playlist('smooth',smooth)
+        # TXT does not require logos or guide downloads. Keep several hosts per channel.
+        playlist('lite',{n:v for n,v in smooth.items() if category(v[0])[0][:2] in ('01','03')})
+    playlist('cn',domestic)
+    if regional:
+        mobile={n:list(v) for n,v in smooth.items() if category(v[0])[0][:2] in ('01','03')}
+        for r in regional:
+            n=r['name']
+            if n in main and category(main[n][0])[0][:2] in ('01','03'):
+                mobile[n]=[r]+[x for x in mobile.get(n,[]) if x['url']!=r['url']][:3]
+        playlist('mobile6-test',mobile)
     playlist('best',{n:v[:1] for n,v in main.items()})
     playlist('hd',select([r for r in rows if r['height']>=720]))
     for six in [True,False]:
         playlist('ipv6' if six else 'ipv4',select([r for r in rows if r['v6']==six]))
     stats=dict(updated=datetime.now(TZ).isoformat(),channels=len(main),lines=sum(map(len,main.values())),
                hd=sum(any(r['height']>=720 for r in v) for v in main.values()),epg=len(pg),logos=sum(map(bool,icons.values())))
+    stats.update(smooth=len(smooth),cn=len(domestic),mainland_first=sum(v[0]['cn'] for v in main.values()),
+                 backups=sum(len(v)>1 for v in main.values()))
     print(stats,flush=True)
-    stats['quality']={n:[{k:r[k] for k in ('height','delay','mbps','v6')} for r in v] for n,v in main.items()}
+    stats['quality']={n:[{k:r[k] for k in ('height','delay','mbps','v6','stable','cn','codec','bitrate')} for r in v] for n,v in main.items()}
     (OUT/'status.json').write_text(json.dumps(stats,ensure_ascii=False,indent=2))
     (OUT/'tvbox.json').write_text(json.dumps(dict(sites=[],lives=[dict(name='直播',type=0,url=SITE+'live.m3u',epg=epg)]),ensure_ascii=False))
     links=''.join(f'<p><a href="{f.name}">{f.name}</a></p>' for f in sorted(OUT.iterdir()) if f.is_file())
-    (OUT/'index.html').write_text(f'<!doctype html><meta charset=utf-8><meta name="viewport" content="width=device-width"><title>电视直播</title><style>body{{max-width:44rem;margin:6vh auto;padding:1rem;font:18px/1.6 system-ui;color:#183248;overflow-wrap:anywhere}}a{{color:#006968}}</style><h1>电视直播</h1><p>{len(main)} 个频道 · {stats["lines"]} 条线路 · {stats["updated"][:16]} 北京时间</p><h2>TVBox 直播地址</h2><a href="live.m3u">{SITE}live.m3u</a><h2>全部文件</h2>'+links)
+    (OUT/'index.html').write_text(f'<!doctype html><meta charset=utf-8><meta name="viewport" content="width=device-width"><title>电视直播</title><style>body{{max-width:44rem;margin:6vh auto;padding:1rem;font:18px/1.6 system-ui;color:#183248;overflow-wrap:anywhere}}a{{color:#006968}}</style><h1>电视直播</h1><p>{len(main)} 个频道 · {stats["lines"]} 条线路 · {stats["updated"][:16]} 北京时间</p><h2>TVBox 直播地址</h2><a href="live.m3u">{SITE}live.m3u</a><p>加载慢时用 <a href="smooth.txt">双分片测速版</a> 或 <a href="lite.txt">央视卫视精简版</a>。cn 仅含按 IP 估计的大陆线路，频道较少。mobile6-test 含未验证的移动 IPv6 候选，仅供支持 IPv6 的网络试用。</p><h2>全部文件</h2>'+links)
 
 if __name__=='__main__':
     render(scan())
+

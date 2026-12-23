@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: [build.py, sources.txt]
+    paths: [build.py, sources.txt, .github/workflows/tv.yml]
   schedule:
     - cron: '17 18 * * *'
 concurrency:
@@ -74,8 +74,8 @@ jobs:
           python3 - <<'PY'
           from pathlib import Path
           import os, gzip, re
-          root = os.environ['ROOT'].rstrip('/') + '/'
-          assert re.fullmatch('https?://[a-zA-Z0-9./_-]+/',root)
+          root = os.environ['ROOT'].replace('http://','https://',1).rstrip('/') + '/'
+          assert re.fullmatch('https://[a-zA-Z0-9./_-]+/',root)
           old = b'https://raw.githubusercontent.com/B0T-stan/tvbox-live/tv-output/'
           for path in Path('public').iterdir():
               if path.suffix in ('.html','.xml','.m3u','.json'):

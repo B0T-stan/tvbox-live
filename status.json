@@ -1,20 +1,218 @@
 {
-  "updated": "2026-12-29T10:04:06.073719+08:00",
-  "channels": 290,
-  "lines": 450,
-  "hd": 250,
-  "epg": 117,
-  "logos": 224,
-  "smooth": 267,
-  "cn": 128,
-  "mainland_first": 147,
-  "backups": 72,
+  "updated": "2026-12-30T07:48:26.770318+08:00",
+  "channels": 315,
+  "lines": 471,
+  "hd": 277,
+  "epg": 115,
+  "logos": 239,
+  "smooth": 300,
+  "cn": 159,
+  "mainland_first": 167,
+  "backups": 74,
   "quality": {
-    "浙江国际": [
+    "青田电视台": [
+      {
+        "height": 1080,
+        "delay": 0.35,
+        "mbps": 5.43,
+        "v6": false,
+        "stable": true,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 0.98
+      }
+    ],
+    "余姚新闻综合": [
+      {
+        "height": 1080,
+        "delay": 0.35,
+        "mbps": 8.17,
+        "v6": false,
+        "stable": true,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 1.77
+      }
+    ],
+    "余杭综合": [
+      {
+        "height": 1080,
+        "delay": 0.36,
+        "mbps": 6.79,
+        "v6": false,
+        "stable": true,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 1.28
+      }
+    ],
+    "浙江遂昌": [
+      {
+        "height": 1080,
+        "delay": 0.38,
+        "mbps": 5.39,
+        "v6": false,
+        "stable": true,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 0.88
+      }
+    ],
+    "庆元综合": [
+      {
+        "height": 1080,
+        "delay": 0.38,
+        "mbps": 11.13,
+        "v6": false,
+        "stable": true,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 2.3
+      }
+    ],
+    "余姚综合": [
       {
         "height": 1080,
         "delay": 0.39,
-        "mbps": 5.87,
+        "mbps": 8.39,
+        "v6": false,
+        "stable": true,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 1.77
+      }
+    ],
+    "诸暨新闻综合": [
+      {
+        "height": 1080,
+        "delay": 0.41,
+        "mbps": 14.47,
+        "v6": false,
+        "stable": true,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 2.74
+      }
+    ],
+    "福州生活": [
+      {
+        "height": 1080,
+        "delay": 0.42,
+        "mbps": 1.58,
+        "v6": false,
+        "stable": true,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 0.44
+      }
+    ],
+    "浙江教科": [
+      {
+        "height": 1080,
+        "delay": 0.42,
+        "mbps": 7.03,
+        "v6": false,
+        "stable": true,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 1.95
+      }
+    ],
+    "固镇新闻": [
+      {
+        "height": 1080,
+        "delay": 0.42,
+        "mbps": 5.19,
+        "v6": false,
+        "stable": true,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 2.23
+      }
+    ],
+    "余杭未来E": [
+      {
+        "height": 1080,
+        "delay": 0.42,
+        "mbps": 8.87,
+        "v6": false,
+        "stable": true,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 2.99
+      }
+    ],
+    "龙泉新闻综合": [
+      {
+        "height": 1080,
+        "delay": 0.42,
+        "mbps": 9.13,
+        "v6": false,
+        "stable": true,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 1.72
+      }
+    ],
+    "浙江卫视": [
+      {
+        "height": 1080,
+        "delay": 0.42,
+        "mbps": 7.07,
+        "v6": false,
+        "stable": true,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 2.04
+      },
+      {
+        "height": 1080,
+        "delay": 0.24,
+        "mbps": 46.29,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 3.54
+      },
+      {
+        "height": 1080,
+        "delay": 0.18,
+        "mbps": 47.45,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 3.66
+      },
+      {
+        "height": 1080,
+        "delay": 0.36,
+        "mbps": 33.38,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 3.55
+      }
+    ],
+    "浙江公共新闻": [
+      {
+        "height": 1080,
+        "delay": 0.43,
+        "mbps": 6.11,
+        "v6": false,
+        "stable": true,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 1.85
+      }
+    ],
+    "浙江国际": [
+      {
+        "height": 1080,
+        "delay": 0.43,
+        "mbps": 5.17,
         "v6": false,
         "stable": true,
         "cn": true,
@@ -25,8 +223,8 @@
     "之江纪录": [
       {
         "height": 1080,
-        "delay": 0.39,
-        "mbps": 7.91,
+        "delay": 0.43,
+        "mbps": 5.86,
         "v6": false,
         "stable": true,
         "cn": true,
@@ -34,89 +232,23 @@
         "bitrate": 1.87
       }
     ],
-    "中国蓝新闻": [
+    "遂昌综合": [
       {
         "height": 1080,
-        "delay": 0.39,
-        "mbps": 2.29,
+        "delay": 0.44,
+        "mbps": 4.34,
         "v6": false,
         "stable": true,
         "cn": true,
         "codec": "h264",
-        "bitrate": 0.35
-      }
-    ],
-    "浙江教科": [
-      {
-        "height": 1080,
-        "delay": 0.4,
-        "mbps": 8.09,
-        "v6": false,
-        "stable": true,
-        "cn": true,
-        "codec": "h264",
-        "bitrate": 1.95
-      }
-    ],
-    "浙江卫视": [
-      {
-        "height": 1080,
-        "delay": 0.4,
-        "mbps": 8.15,
-        "v6": false,
-        "stable": true,
-        "cn": true,
-        "codec": "h264",
-        "bitrate": 2.04
-      },
-      {
-        "height": 1080,
-        "delay": 0.11,
-        "mbps": 149.33,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 3.21
-      },
-      {
-        "height": 1080,
-        "delay": 0.08,
-        "mbps": 80.75,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 3.26
-      },
-      {
-        "height": 1080,
-        "delay": 0.13,
-        "mbps": 166.04,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 3.38
-      }
-    ],
-    "浙江钱江频道": [
-      {
-        "height": 1080,
-        "delay": 0.4,
-        "mbps": 8.42,
-        "v6": false,
-        "stable": true,
-        "cn": true,
-        "codec": "h264",
-        "bitrate": 2.25
+        "bitrate": 0.88
       }
     ],
     "浙江经济": [
       {
         "height": 1080,
-        "delay": 0.4,
-        "mbps": 7.7,
+        "delay": 0.44,
+        "mbps": 6.88,
         "v6": false,
         "stable": true,
         "cn": true,
@@ -124,35 +256,123 @@
         "bitrate": 2.1
       }
     ],
-    "浙江公共新闻": [
+    "庆元新闻综合": [
       {
         "height": 1080,
         "delay": 0.44,
-        "mbps": 8.23,
+        "mbps": 11.22,
         "v6": false,
         "stable": true,
         "cn": true,
         "codec": "h264",
-        "bitrate": 1.85
+        "bitrate": 2.3
+      }
+    ],
+    "中国蓝新闻": [
+      {
+        "height": 1080,
+        "delay": 0.46,
+        "mbps": 1.9,
+        "v6": false,
+        "stable": true,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 0.35
+      }
+    ],
+    "奎屯汉语": [
+      {
+        "height": 1080,
+        "delay": 0.47,
+        "mbps": 0.78,
+        "v6": false,
+        "stable": true,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 0.13
+      }
+    ],
+    "新疆卫视": [
+      {
+        "height": 1080,
+        "delay": 0.47,
+        "mbps": 0.74,
+        "v6": false,
+        "stable": true,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 0.13
+      },
+      {
+        "height": 1080,
+        "delay": 0.24,
+        "mbps": 44.04,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 3.41
+      },
+      {
+        "height": 1080,
+        "delay": 0.36,
+        "mbps": 45.08,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 3.41
+      },
+      {
+        "height": 1080,
+        "delay": 0.24,
+        "mbps": 51.78,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 3.69
       }
     ],
     "浙江教科影视": [
       {
         "height": 1080,
-        "delay": 0.48,
-        "mbps": 3.75,
+        "delay": 0.47,
+        "mbps": 4.62,
         "v6": false,
         "stable": true,
         "cn": true,
         "codec": "h264",
         "bitrate": 1.4
+      },
+      {
+        "height": 360,
+        "delay": 0.66,
+        "mbps": 3.7,
+        "v6": false,
+        "stable": true,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 0.61
       }
     ],
-    "嘉兴新闻综合": [
+    "浙江钱江频道": [
       {
         "height": 1080,
-        "delay": 0.49,
-        "mbps": 1.98,
+        "delay": 0.48,
+        "mbps": 7.07,
+        "v6": false,
+        "stable": true,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 2.25
+      }
+    ],
+    "福州少儿": [
+      {
+        "height": 1080,
+        "delay": 0.5,
+        "mbps": 2.53,
         "v6": false,
         "stable": true,
         "cn": true,
@@ -160,21 +380,139 @@
         "bitrate": 0.44
       }
     ],
-    "CCTV13": [
+    "新昌新闻综合": [
       {
         "height": 1080,
-        "delay": 0.54,
-        "mbps": 9.62,
+        "delay": 0.55,
+        "mbps": 10.34,
         "v6": false,
         "stable": true,
         "cn": true,
         "codec": "h264",
-        "bitrate": 2.28
+        "bitrate": 2.21
+      }
+    ],
+    "清河经济综艺": [
+      {
+        "height": 1080,
+        "delay": 0.58,
+        "mbps": 11.57,
+        "v6": false,
+        "stable": true,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 2.61
+      }
+    ],
+    "邯郸科技教育": [
+      {
+        "height": 1080,
+        "delay": 0.57,
+        "mbps": 4.96,
+        "v6": false,
+        "stable": true,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 2.49
+      }
+    ],
+    "云霄综合": [
+      {
+        "height": 1080,
+        "delay": 0.6,
+        "mbps": 0.41,
+        "v6": false,
+        "stable": true,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 0.14
+      }
+    ],
+    "青川综合": [
+      {
+        "height": 1080,
+        "delay": 0.63,
+        "mbps": 6.49,
+        "v6": false,
+        "stable": true,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 2.13
+      }
+    ],
+    "兴隆综合": [
+      {
+        "height": 1080,
+        "delay": 0.63,
+        "mbps": 14.23,
+        "v6": false,
+        "stable": true,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 2.89
+      }
+    ],
+    "浙江钱江都市": [
+      {
+        "height": 1080,
+        "delay": 0.64,
+        "mbps": 4.76,
+        "v6": false,
+        "stable": true,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 1.75
       },
       {
         "height": 1080,
-        "delay": 0.12,
-        "mbps": 171.8,
+        "delay": 0.88,
+        "mbps": 5.53,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 1.69
+      }
+    ],
+    "浙江民生": [
+      {
+        "height": 1080,
+        "delay": 0.64,
+        "mbps": 6.58,
+        "v6": false,
+        "stable": true,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 1.8
+      }
+    ],
+    "浙江少儿": [
+      {
+        "height": 1080,
+        "delay": 0.64,
+        "mbps": 5.48,
+        "v6": false,
+        "stable": true,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 1.92
+      }
+    ],
+    "江西卫视": [
+      {
+        "height": 1080,
+        "delay": 0.44,
+        "mbps": 7.51,
+        "v6": false,
+        "stable": true,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 3.25
+      },
+      {
+        "height": 1080,
+        "delay": 0.17,
+        "mbps": 39.2,
         "v6": false,
         "stable": true,
         "cn": false,
@@ -183,88 +521,30 @@
       },
       {
         "height": 1080,
-        "delay": 0.07,
-        "mbps": 155.13,
+        "delay": 0.25,
+        "mbps": 45.92,
         "v6": false,
         "stable": true,
         "cn": false,
         "codec": "h264",
-        "bitrate": 3.7
-      },
-      {
-        "height": 720,
-        "delay": 0.14,
-        "mbps": 68.66,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 1.15
-      }
-    ],
-    "奎屯汉语": [
-      {
-        "height": 1080,
-        "delay": 0.57,
-        "mbps": 3.44,
-        "v6": false,
-        "stable": true,
-        "cn": true,
-        "codec": "h264",
-        "bitrate": 1.38
-      }
-    ],
-    "浙江少儿": [
-      {
-        "height": 1080,
-        "delay": 0.59,
-        "mbps": 7.95,
-        "v6": false,
-        "stable": true,
-        "cn": true,
-        "codec": "h264",
-        "bitrate": 1.92
-      }
-    ],
-    "浙江钱江都市": [
-      {
-        "height": 1080,
-        "delay": 0.59,
-        "mbps": 7.62,
-        "v6": false,
-        "stable": true,
-        "cn": true,
-        "codec": "h264",
-        "bitrate": 1.75
+        "bitrate": 3.71
       },
       {
         "height": 1080,
-        "delay": 1.14,
-        "mbps": 6.86,
+        "delay": 0.36,
+        "mbps": 43.52,
         "v6": false,
         "stable": true,
         "cn": false,
         "codec": "h264",
-        "bitrate": 2.13
-      }
-    ],
-    "浙江经视": [
-      {
-        "height": 1080,
-        "delay": 0.6,
-        "mbps": 6.81,
-        "v6": false,
-        "stable": true,
-        "cn": true,
-        "codec": "h264",
-        "bitrate": 2.1
+        "bitrate": 3.71
       }
     ],
     "浙江新闻": [
       {
         "height": 1080,
-        "delay": 0.61,
-        "mbps": 7.24,
+        "delay": 0.65,
+        "mbps": 6.72,
         "v6": false,
         "stable": true,
         "cn": true,
@@ -272,21 +552,151 @@
         "bitrate": 1.85
       }
     ],
-    "新疆卫视": [
+    "浙江民生休闲": [
       {
         "height": 1080,
-        "delay": 0.61,
-        "mbps": 3.39,
+        "delay": 0.66,
+        "mbps": 5.46,
         "v6": false,
         "stable": true,
         "cn": true,
         "codec": "h264",
-        "bitrate": 1.38
+        "bitrate": 1.8
+      }
+    ],
+    "金川新闻综合": [
+      {
+        "height": 1080,
+        "delay": 0.66,
+        "mbps": 6.39,
+        "v6": false,
+        "stable": true,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 1.29
       },
       {
         "height": 1080,
-        "delay": 0.14,
-        "mbps": 164.75,
+        "delay": 0.68,
+        "mbps": 4.77,
+        "v6": false,
+        "stable": true,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 1.28
+      }
+    ],
+    "浙江钱江": [
+      {
+        "height": 1080,
+        "delay": 0.67,
+        "mbps": 6.76,
+        "v6": false,
+        "stable": true,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 1.75
+      }
+    ],
+    "上虞新商都": [
+      {
+        "height": 1080,
+        "delay": 0.37,
+        "mbps": 15.86,
+        "v6": false,
+        "stable": true,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 3.39
+      }
+    ],
+    "邯郸公共频道": [
+      {
+        "height": 1080,
+        "delay": 0.7,
+        "mbps": 4.13,
+        "v6": false,
+        "stable": true,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 0.78
+      }
+    ],
+    "上虞新闻综合": [
+      {
+        "height": 1080,
+        "delay": 0.35,
+        "mbps": 16.46,
+        "v6": false,
+        "stable": true,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 3.42
+      }
+    ],
+    "邯郸新闻": [
+      {
+        "height": 1080,
+        "delay": 0.7,
+        "mbps": 7.47,
+        "v6": false,
+        "stable": true,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 1.32
+      }
+    ],
+    "旺苍新闻综合": [
+      {
+        "height": 1080,
+        "delay": 0.68,
+        "mbps": 12.3,
+        "v6": false,
+        "stable": true,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 3.04
+      }
+    ],
+    "衢江新闻综合": [
+      {
+        "height": 1080,
+        "delay": 0.47,
+        "mbps": 15.04,
+        "v6": false,
+        "stable": true,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 3.29
+      }
+    ],
+    "松潘新闻综合": [
+      {
+        "height": 1080,
+        "delay": 0.7,
+        "mbps": 12.61,
+        "v6": false,
+        "stable": true,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 3.04
+      }
+    ],
+    "东南卫视": [
+      {
+        "height": 1080,
+        "delay": 0.74,
+        "mbps": 2.48,
+        "v6": false,
+        "stable": true,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 0.44
+      },
+      {
+        "height": 1080,
+        "delay": 0.24,
+        "mbps": 25.86,
         "v6": false,
         "stable": true,
         "cn": false,
@@ -295,172 +705,30 @@
       },
       {
         "height": 1080,
-        "delay": 0.08,
-        "mbps": 119.7,
+        "delay": 0.36,
+        "mbps": 65.98,
         "v6": false,
         "stable": true,
         "cn": false,
         "codec": "h264",
-        "bitrate": 3.63
+        "bitrate": 3.47
       },
       {
         "height": 1080,
-        "delay": 0.08,
-        "mbps": 164.32,
+        "delay": 0.18,
+        "mbps": 4.5,
         "v6": false,
         "stable": true,
         "cn": false,
         "codec": "h264",
-        "bitrate": 3.7
+        "bitrate": 3.5
       }
     ],
-    "青川综合": [
+    "YichangSanxiaTravel&LifeChannel": [
       {
         "height": 1080,
-        "delay": 0.61,
-        "mbps": 2.98,
-        "v6": false,
-        "stable": true,
-        "cn": true,
-        "codec": "h264",
-        "bitrate": 1.02
-      }
-    ],
-    "浙江钱江": [
-      {
-        "height": 1080,
-        "delay": 0.62,
-        "mbps": 7.45,
-        "v6": false,
-        "stable": true,
-        "cn": true,
-        "codec": "h264",
-        "bitrate": 1.75
-      }
-    ],
-    "浙江民生休闲": [
-      {
-        "height": 1080,
-        "delay": 0.68,
-        "mbps": 7.43,
-        "v6": false,
-        "stable": true,
-        "cn": true,
-        "codec": "h264",
-        "bitrate": 1.8
-      }
-    ],
-    "环球电视": [
-      {
-        "height": 1080,
-        "delay": 0.7,
-        "mbps": 6.49,
-        "v6": false,
-        "stable": true,
-        "cn": true,
-        "codec": "h264",
-        "bitrate": 2.8
-      }
-    ],
-    "云霄综合": [
-      {
-        "height": 1080,
-        "delay": 0.7,
-        "mbps": 1.63,
-        "v6": false,
-        "stable": true,
-        "cn": true,
-        "codec": "h264",
-        "bitrate": 0.7
-      }
-    ],
-    "浙江民生": [
-      {
-        "height": 1080,
-        "delay": 0.72,
-        "mbps": 7.22,
-        "v6": false,
-        "stable": true,
-        "cn": true,
-        "codec": "h264",
-        "bitrate": 1.8
-      }
-    ],
-    "邯郸公共频道": [
-      {
-        "height": 1080,
-        "delay": 0.72,
-        "mbps": 3.61,
-        "v6": false,
-        "stable": true,
-        "cn": true,
-        "codec": "h264",
-        "bitrate": 0.85
-      }
-    ],
-    "金川新闻综合": [
-      {
-        "height": 1080,
-        "delay": 0.75,
-        "mbps": 4.68,
-        "v6": false,
-        "stable": true,
-        "cn": true,
-        "codec": "h264",
-        "bitrate": 1.25
-      },
-      {
-        "height": 1080,
-        "delay": 0.76,
-        "mbps": 4.23,
-        "v6": false,
-        "stable": true,
-        "cn": true,
-        "codec": "h264",
-        "bitrate": 1.28
-      }
-    ],
-    "四川科教": [
-      {
-        "height": 1080,
-        "delay": 0.75,
-        "mbps": 6.14,
-        "v6": false,
-        "stable": true,
-        "cn": true,
-        "codec": "h264",
-        "bitrate": 2.98
-      }
-    ],
-    "清河经济综艺": [
-      {
-        "height": 1080,
-        "delay": 0.76,
-        "mbps": 10.24,
-        "v6": false,
-        "stable": true,
-        "cn": true,
-        "codec": "h264",
-        "bitrate": 2.72
-      }
-    ],
-    "邯郸新闻": [
-      {
-        "height": 1080,
-        "delay": 0.77,
-        "mbps": 2.42,
-        "v6": false,
-        "stable": true,
-        "cn": true,
-        "codec": "h264",
-        "bitrate": 0.42
-      }
-    ],
-    "白银综合": [
-      {
-        "height": 1080,
-        "delay": 0.77,
-        "mbps": 8.83,
+        "delay": 0.85,
+        "mbps": 5.61,
         "v6": false,
         "stable": true,
         "cn": true,
@@ -468,71 +736,11 @@
         "bitrate": 2.33
       }
     ],
-    "邯郸科技教育": [
-      {
-        "height": 1080,
-        "delay": 0.79,
-        "mbps": 1.61,
-        "v6": false,
-        "stable": true,
-        "cn": true,
-        "codec": "h264",
-        "bitrate": 0.35
-      }
-    ],
-    "松潘新闻综合": [
-      {
-        "height": 1080,
-        "delay": 0.8,
-        "mbps": 4.67,
-        "v6": false,
-        "stable": true,
-        "cn": true,
-        "codec": "h264",
-        "bitrate": 0.99
-      }
-    ],
-    "旺苍新闻综合": [
-      {
-        "height": 1080,
-        "delay": 0.8,
-        "mbps": 4.64,
-        "v6": false,
-        "stable": true,
-        "cn": true,
-        "codec": "h264",
-        "bitrate": 0.99
-      }
-    ],
-    "浙江经济生活": [
-      {
-        "height": 1080,
-        "delay": 0.4,
-        "mbps": 12.01,
-        "v6": false,
-        "stable": true,
-        "cn": true,
-        "codec": "h264",
-        "bitrate": 3.48
-      }
-    ],
-    "CGTN": [
-      {
-        "height": 720,
-        "delay": 0.09,
-        "mbps": 65.67,
-        "v6": false,
-        "stable": true,
-        "cn": true,
-        "codec": "h264",
-        "bitrate": 2.21
-      }
-    ],
     "乐至综合": [
       {
         "height": 1080,
-        "delay": 0.48,
-        "mbps": 7.54,
+        "delay": 0.44,
+        "mbps": 7.93,
         "v6": false,
         "stable": true,
         "cn": true,
@@ -540,779 +748,23 @@
         "bitrate": 3.51
       }
     ],
-    "衢江新闻综合": [
+    "上虞文化影院": [
       {
         "height": 1080,
-        "delay": 0.52,
-        "mbps": 6.24,
+        "delay": 0.36,
+        "mbps": 13.19,
         "v6": false,
         "stable": true,
         "cn": true,
         "codec": "h264",
-        "bitrate": 3.29
-      }
-    ],
-    "固镇新闻": [
-      {
-        "height": 1080,
-        "delay": 0.67,
-        "mbps": 4.08,
-        "v6": false,
-        "stable": true,
-        "cn": true,
-        "codec": "h264",
-        "bitrate": 2.26
-      }
-    ],
-    "浙江数码时代": [
-      {
-        "height": 720,
-        "delay": 0.39,
-        "mbps": 10.2,
-        "v6": false,
-        "stable": true,
-        "cn": true,
-        "codec": "h264",
-        "bitrate": 2.26
-      }
-    ],
-    "浙江教育": [
-      {
-        "height": 720,
-        "delay": 0.4,
-        "mbps": 4.08,
-        "v6": false,
-        "stable": true,
-        "cn": true,
-        "codec": "h264",
-        "bitrate": 0.91
+        "bitrate": 3.75
       }
     ],
     "雅安新闻综合": [
       {
         "height": 1080,
-        "delay": 1.3,
-        "mbps": 6.5,
-        "v6": false,
-        "stable": true,
-        "cn": true,
-        "codec": "h264",
-        "bitrate": 2.2
-      }
-    ],
-    "辽宁教育青少": [
-      {
-        "height": 1080,
-        "delay": 0.45,
-        "mbps": 8.5,
-        "v6": false,
-        "stable": true,
-        "cn": true,
-        "codec": "h264",
-        "bitrate": 4.01
-      }
-    ],
-    "名山综合": [
-      {
-        "height": 1080,
-        "delay": 1.35,
-        "mbps": 5.12,
-        "v6": false,
-        "stable": true,
-        "cn": true,
-        "codec": "h264",
-        "bitrate": 2.0
-      }
-    ],
-    "ChifengComprehensiveNewsChanel": [
-      {
-        "height": 1080,
-        "delay": 1.33,
-        "mbps": 4.31,
-        "v6": false,
-        "stable": true,
-        "cn": true,
-        "codec": "h264",
-        "bitrate": 2.17
-      }
-    ],
-    "浙江休闲台": [
-      {
-        "height": 720,
-        "delay": 0.52,
-        "mbps": 8.12,
-        "v6": false,
-        "stable": true,
-        "cn": true,
-        "codec": "h264",
-        "bitrate": 1.65
-      }
-    ],
-    "邢台综合": [
-      {
-        "height": 720,
-        "delay": 0.54,
-        "mbps": 7.28,
-        "v6": false,
-        "stable": true,
-        "cn": true,
-        "codec": "h264",
-        "bitrate": 1.86
-      }
-    ],
-    "广州新闻": [
-      {
-        "height": 720,
-        "delay": 0.56,
-        "mbps": 2.94,
-        "v6": false,
-        "stable": true,
-        "cn": true,
-        "codec": "h264",
-        "bitrate": 1.31
-      }
-    ],
-    "福州少儿": [
-      {
-        "height": 1080,
-        "delay": 1.54,
-        "mbps": 1.59,
-        "v6": false,
-        "stable": true,
-        "cn": true,
-        "codec": "h264",
-        "bitrate": 0.44
-      }
-    ],
-    "广德生活": [
-      {
-        "height": 1080,
-        "delay": 1.54,
-        "mbps": 3.52,
-        "v6": false,
-        "stable": true,
-        "cn": true,
-        "codec": "h264",
-        "bitrate": 1.3
-      }
-    ],
-    "兴隆综合": [
-      {
-        "height": 1080,
-        "delay": 1.55,
-        "mbps": 10.63,
-        "v6": false,
-        "stable": true,
-        "cn": true,
-        "codec": "h264",
-        "bitrate": 2.89
-      }
-    ],
-    "广安公共": [
-      {
-        "height": 1080,
-        "delay": 0.9,
-        "mbps": 15.27,
-        "v6": false,
-        "stable": true,
-        "cn": true,
-        "codec": "h264",
-        "bitrate": 3.71
-      }
-    ],
-    "昌黎综合": [
-      {
-        "height": 720,
-        "delay": 0.72,
-        "mbps": 11.26,
-        "v6": false,
-        "stable": true,
-        "cn": true,
-        "codec": "h264",
-        "bitrate": 2.46
-      }
-    ],
-    "河北农民": [
-      {
-        "height": 720,
-        "delay": 0.72,
-        "mbps": 11.27,
-        "v6": false,
-        "stable": true,
-        "cn": true,
-        "codec": "h264",
-        "bitrate": 2.46
-      }
-    ],
-    "邢台生活": [
-      {
-        "height": 720,
-        "delay": 0.72,
-        "mbps": 3.41,
-        "v6": false,
-        "stable": true,
-        "cn": true,
-        "codec": "h264",
-        "bitrate": 1.06
-      }
-    ],
-    "广州综合": [
-      {
-        "height": 720,
-        "delay": 0.74,
-        "mbps": 2.44,
-        "v6": false,
-        "stable": true,
-        "cn": true,
-        "codec": "h264",
-        "bitrate": 1.13
-      },
-      {
-        "height": 720,
-        "delay": 0.81,
-        "mbps": 2.1,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 1.53
-      }
-    ],
-    "LanzhouCulture&TourismChannel": [
-      {
-        "height": 1080,
-        "delay": 1.48,
-        "mbps": 3.58,
-        "v6": false,
-        "stable": true,
-        "cn": true,
-        "codec": "h264",
-        "bitrate": 1.84
-      }
-    ],
-    "CGTN记录": [
-      {
-        "height": 720,
-        "delay": 0.91,
-        "mbps": 11.45,
-        "v6": false,
-        "stable": true,
-        "cn": true,
-        "codec": "h264",
-        "bitrate": 2.24
-      }
-    ],
-    "珲春新闻": [
-      {
-        "height": 576,
-        "delay": 0.49,
-        "mbps": 1.22,
-        "v6": false,
-        "stable": true,
-        "cn": true,
-        "codec": "h264",
-        "bitrate": 0.5
-      }
-    ],
-    "舒兰新闻综合": [
-      {
-        "height": 576,
-        "delay": 0.5,
-        "mbps": 1.07,
-        "v6": false,
-        "stable": true,
-        "cn": true,
-        "codec": "h264",
-        "bitrate": 0.37
-      }
-    ],
-    "舒兰新闻": [
-      {
-        "height": 576,
-        "delay": 0.52,
-        "mbps": 1.09,
-        "v6": false,
-        "stable": true,
-        "cn": true,
-        "codec": "h264",
-        "bitrate": 0.37
-      }
-    ],
-    "辉南新闻": [
-      {
-        "height": 576,
-        "delay": 0.53,
-        "mbps": 3.29,
-        "v6": false,
-        "stable": true,
-        "cn": true,
-        "codec": "h264",
-        "bitrate": 1.25
-      }
-    ],
-    "磐石": [
-      {
-        "height": 576,
-        "delay": 0.54,
-        "mbps": 2.34,
-        "v6": false,
-        "stable": true,
-        "cn": true,
-        "codec": "h264",
-        "bitrate": 0.81
-      }
-    ],
-    "桦甸": [
-      {
-        "height": 576,
-        "delay": 0.55,
-        "mbps": 1.27,
-        "v6": false,
-        "stable": true,
-        "cn": true,
-        "codec": "h264",
-        "bitrate": 0.59
-      }
-    ],
-    "句容影院": [
-      {
-        "height": 576,
-        "delay": 0.56,
-        "mbps": 0.83,
-        "v6": false,
-        "stable": true,
-        "cn": true,
-        "codec": "h264",
-        "bitrate": 0.09
-      }
-    ],
-    "井研综合": [
-      {
-        "height": 1080,
-        "delay": 1.96,
-        "mbps": 5.07,
-        "v6": false,
-        "stable": true,
-        "cn": true,
-        "codec": "h264",
-        "bitrate": 2.28
-      }
-    ],
-    "辉南新闻综合": [
-      {
-        "height": 576,
-        "delay": 0.57,
-        "mbps": 3.01,
-        "v6": false,
-        "stable": true,
-        "cn": true,
-        "codec": "h264",
-        "bitrate": 1.25
-      }
-    ],
-    "柳河": [
-      {
-        "height": 576,
-        "delay": 0.58,
-        "mbps": 1.99,
-        "v6": false,
-        "stable": true,
-        "cn": true,
-        "codec": "h264",
-        "bitrate": 0.4
-      }
-    ],
-    "滦平新闻": [
-      {
-        "height": 1080,
-        "delay": 0.93,
-        "mbps": 6.24,
-        "v6": false,
-        "stable": true,
-        "cn": true,
-        "codec": "hevc",
-        "bitrate": 1.89
-      }
-    ],
-    "内蒙古卫视": [
-      {
-        "height": 1080,
-        "delay": 0.54,
-        "mbps": 9.33,
-        "v6": false,
-        "stable": true,
-        "cn": true,
-        "codec": "h264",
-        "bitrate": 4.66
-      },
-      {
-        "height": 1080,
-        "delay": 0.08,
-        "mbps": 168.3,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 3.22
-      },
-      {
-        "height": 1080,
-        "delay": 0.12,
-        "mbps": 172.32,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 3.22
-      }
-    ],
-    "LanzhouComprehensiveNewsChannel": [
-      {
-        "height": 1080,
-        "delay": 1.39,
-        "mbps": 2.48,
-        "v6": false,
-        "stable": true,
-        "cn": true,
-        "codec": "h264",
-        "bitrate": 1.38
-      }
-    ],
-    "重温经典": [
-      {
-        "height": 1080,
-        "delay": 2.12,
-        "mbps": 4.91,
-        "v6": false,
-        "stable": true,
-        "cn": true,
-        "codec": "h264",
-        "bitrate": 1.95
-      }
-    ],
-    "SipingTV": [
-      {
-        "height": 576,
-        "delay": 0.69,
-        "mbps": 1.42,
-        "v6": false,
-        "stable": true,
-        "cn": true,
-        "codec": "h264",
-        "bitrate": 0.39
-      }
-    ],
-    "靖宇": [
-      {
-        "height": 576,
-        "delay": 0.48,
-        "mbps": 1.33,
-        "v6": false,
-        "stable": true,
-        "cn": true,
-        "codec": "h264",
-        "bitrate": 0.69
-      }
-    ],
-    "CETV1": [
-      {
-        "height": 1080,
-        "delay": 0.45,
-        "mbps": 6.93,
-        "v6": false,
-        "stable": true,
-        "cn": true,
-        "codec": "h264",
-        "bitrate": 4.04
-      }
-    ],
-    "龙井": [
-      {
-        "height": 576,
-        "delay": 0.49,
-        "mbps": 1.09,
-        "v6": false,
-        "stable": true,
-        "cn": true,
-        "codec": "h264",
-        "bitrate": 0.58
-      }
-    ],
-    "金川乡村": [
-      {
-        "height": 576,
-        "delay": 0.84,
-        "mbps": 5.24,
-        "v6": false,
-        "stable": true,
-        "cn": true,
-        "codec": "h264",
-        "bitrate": 1.77
-      }
-    ],
-    "河北卫视": [
-      {
-        "height": 540,
-        "delay": 0.71,
-        "mbps": 5.11,
-        "v6": false,
-        "stable": true,
-        "cn": true,
-        "codec": "h264",
-        "bitrate": 2.28
-      },
-      {
-        "height": 1080,
-        "delay": 0.11,
-        "mbps": 151.27,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 3.52
-      },
-      {
-        "height": 1080,
-        "delay": 0.13,
-        "mbps": 106.2,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 3.52
-      },
-      {
-        "height": 540,
-        "delay": 1.31,
-        "mbps": 3.22,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 2.21
-      }
-    ],
-    "GuangzhouTV": [
-      {
-        "height": 720,
-        "delay": 1.21,
-        "mbps": 3.12,
-        "v6": false,
-        "stable": true,
-        "cn": true,
-        "codec": "h264",
-        "bitrate": 1.61
-      }
-    ],
-    "HarbinMovieChannel": [
-      {
-        "height": 480,
-        "delay": 0.55,
-        "mbps": 0.55,
-        "v6": false,
-        "stable": true,
-        "cn": true,
-        "codec": "h264",
-        "bitrate": 0.09
-      }
-    ],
-    "德惠综合": [
-      {
-        "height": 576,
-        "delay": 0.93,
-        "mbps": 1.35,
-        "v6": false,
-        "stable": true,
-        "cn": true,
-        "codec": "h264",
-        "bitrate": 0.42
-      }
-    ],
-    "平泉综合": [
-      {
-        "height": 720,
-        "delay": 0.8,
-        "mbps": 13.42,
-        "v6": false,
-        "stable": true,
-        "cn": true,
-        "codec": "h264",
-        "bitrate": 3.7
-      }
-    ],
-    "BaichengTV": [
-      {
-        "height": 576,
-        "delay": 0.95,
-        "mbps": 1.29,
-        "v6": false,
-        "stable": true,
-        "cn": true,
-        "codec": "h264",
-        "bitrate": 0.48
-      }
-    ],
-    "南宁都市生活": [
-      {
-        "height": 720,
-        "delay": 0.68,
-        "mbps": 1.65,
-        "v6": false,
-        "stable": true,
-        "cn": true,
-        "codec": "h264",
-        "bitrate": 0.96
-      }
-    ],
-    "辽宁影视剧": [
-      {
-        "height": 1080,
-        "delay": 0.57,
-        "mbps": 6.77,
-        "v6": false,
-        "stable": true,
-        "cn": true,
-        "codec": "h264",
-        "bitrate": 4.03
-      }
-    ],
-    "白山公共": [
-      {
-        "height": 576,
-        "delay": 1.06,
-        "mbps": 1.9,
-        "v6": false,
-        "stable": true,
-        "cn": true,
-        "codec": "h264",
-        "bitrate": 0.75
-      }
-    ],
-    "HarbinLifestyleChannel": [
-      {
-        "height": 480,
-        "delay": 0.69,
-        "mbps": 1.72,
-        "v6": false,
-        "stable": true,
-        "cn": true,
-        "codec": "h264",
-        "bitrate": 0.78
-      }
-    ],
-    "汾西综合": [
-      {
-        "height": 1080,
-        "delay": 1.57,
-        "mbps": 3.84,
-        "v6": false,
-        "stable": true,
-        "cn": true,
-        "codec": "h264",
-        "bitrate": 2.3
-      }
-    ],
-    "句容生活": [
-      {
-        "height": 576,
-        "delay": 1.19,
-        "mbps": 3.75,
-        "v6": false,
-        "stable": true,
-        "cn": true,
-        "codec": "h264",
-        "bitrate": 0.83
-      }
-    ],
-    "HarbinComprehensiveNewsChannel": [
-      {
-        "height": 480,
-        "delay": 0.84,
-        "mbps": 1.98,
-        "v6": false,
-        "stable": true,
-        "cn": true,
-        "codec": "h264",
-        "bitrate": 0.85
-      }
-    ],
-    "新闻综合": [
-      {
-        "height": 1080,
-        "delay": 1.24,
-        "mbps": 3.09,
-        "v6": false,
-        "stable": true,
-        "cn": true,
-        "codec": "h264",
-        "bitrate": 2.0
-      }
-    ],
-    "铜梁综合": [
-      {
-        "height": 576,
-        "delay": 0.81,
-        "mbps": 1.3,
-        "v6": false,
-        "stable": true,
-        "cn": true,
-        "codec": "h264",
-        "bitrate": 0.71
-      }
-    ],
-    "中华特产": [
-      {
-        "height": 576,
-        "delay": 0.45,
-        "mbps": 4.05,
-        "v6": false,
-        "stable": true,
-        "cn": true,
-        "codec": "h264",
-        "bitrate": 2.41
-      }
-    ],
-    "七台河新闻综合": [
-      {
-        "height": 720,
-        "delay": 1.9,
-        "mbps": 3.6,
-        "v6": false,
-        "stable": true,
-        "cn": true,
-        "codec": "h264",
-        "bitrate": 1.29
-      }
-    ],
-    "东丰": [
-      {
-        "height": 576,
-        "delay": 0.53,
-        "mbps": 1.97,
-        "v6": false,
-        "stable": true,
-        "cn": true,
-        "codec": "h264",
-        "bitrate": 1.16
-      }
-    ],
-    "句容党建": [
-      {
-        "height": 576,
-        "delay": 1.41,
-        "mbps": 0.77,
-        "v6": false,
-        "stable": true,
-        "cn": true,
-        "codec": "h264",
-        "bitrate": 0.09
-      }
-    ],
-    "璧山综合": [
-      {
-        "height": 1080,
-        "delay": 0.78,
-        "mbps": 4.08,
+        "delay": 1.03,
+        "mbps": 7.25,
         "v6": false,
         "stable": true,
         "cn": true,
@@ -1320,113 +772,35 @@
         "bitrate": 2.94
       }
     ],
-    "东莞新闻综合": [
+    "名山综合": [
       {
-        "height": 720,
-        "delay": 2.29,
-        "mbps": 2.1,
+        "height": 1080,
+        "delay": 1.05,
+        "mbps": 7.44,
         "v6": false,
         "stable": true,
         "cn": true,
         "codec": "h264",
-        "bitrate": 0.91
+        "bitrate": 2.29
       }
     ],
-    "JingmenComprehensiveNewsChannel": [
+    "荥经综合": [
       {
         "height": 1080,
-        "delay": 1.57,
-        "mbps": 1.94,
+        "delay": 1.09,
+        "mbps": 8.05,
         "v6": false,
         "stable": true,
         "cn": true,
         "codec": "h264",
-        "bitrate": 1.3
-      }
-    ],
-    "怀仁综合": [
-      {
-        "height": 1080,
-        "delay": 1.12,
-        "mbps": 1.1,
-        "v6": false,
-        "stable": true,
-        "cn": true,
-        "codec": "h264",
-        "bitrate": 0.82
-      }
-    ],
-    "福州生活": [
-      {
-        "height": 1080,
-        "delay": 1.72,
-        "mbps": 11.74,
-        "v6": false,
-        "stable": true,
-        "cn": true,
-        "codec": "h264",
-        "bitrate": 5.14
-      }
-    ],
-    "东南卫视": [
-      {
-        "height": 1080,
-        "delay": 1.07,
-        "mbps": 13.05,
-        "v6": false,
-        "stable": true,
-        "cn": true,
-        "codec": "h264",
-        "bitrate": 6.26
-      },
-      {
-        "height": 1080,
-        "delay": 0.12,
-        "mbps": 122.51,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 2.99
-      },
-      {
-        "height": 1080,
-        "delay": 0.07,
-        "mbps": 128.62,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 3.11
-      },
-      {
-        "height": 1080,
-        "delay": 0.14,
-        "mbps": 157.67,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 3.18
-      }
-    ],
-    "西峰综合": [
-      {
-        "height": 720,
-        "delay": 1.74,
-        "mbps": 4.59,
-        "v6": false,
-        "stable": true,
-        "cn": true,
-        "codec": "h264",
-        "bitrate": 2.76
+        "bitrate": 2.29
       }
     ],
     "XizangTVTibetan": [
       {
         "height": 1080,
-        "delay": 1.59,
-        "mbps": 3.65,
+        "delay": 1.09,
+        "mbps": 6.12,
         "v6": false,
         "stable": true,
         "cn": true,
@@ -1434,35 +808,1159 @@
         "bitrate": 2.65
       }
     ],
-    "张掖新闻综合": [
+    "环球电视": [
       {
         "height": 1080,
-        "delay": 4.37,
-        "mbps": 6.24,
+        "delay": 0.6,
+        "mbps": 1.82,
         "v6": false,
         "stable": true,
         "cn": true,
         "codec": "h264",
-        "bitrate": 2.3
+        "bitrate": 1.02
+      }
+    ],
+    "广安公共": [
+      {
+        "height": 1080,
+        "delay": 0.82,
+        "mbps": 14.56,
+        "v6": false,
+        "stable": true,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 3.37
+      }
+    ],
+    "萧山生活": [
+      {
+        "height": 720,
+        "delay": 0.35,
+        "mbps": 10.24,
+        "v6": false,
+        "stable": true,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 2.21
+      }
+    ],
+    "文成综合": [
+      {
+        "height": 720,
+        "delay": 0.35,
+        "mbps": 8.47,
+        "v6": false,
+        "stable": true,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 1.64
+      }
+    ],
+    "嵊州新闻综合": [
+      {
+        "height": 720,
+        "delay": 0.35,
+        "mbps": 9.38,
+        "v6": false,
+        "stable": true,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 1.76
+      }
+    ],
+    "云和新闻综合": [
+      {
+        "height": 720,
+        "delay": 0.38,
+        "mbps": 12.55,
+        "v6": false,
+        "stable": true,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 2.67
+      }
+    ],
+    "LanzhouCulture&TourismChannel": [
+      {
+        "height": 1080,
+        "delay": 1.21,
+        "mbps": 5.45,
+        "v6": false,
+        "stable": true,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 2.19
+      }
+    ],
+    "开化新闻综合": [
+      {
+        "height": 720,
+        "delay": 0.38,
+        "mbps": 8.7,
+        "v6": false,
+        "stable": true,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 1.67
+      }
+    ],
+    "开化国家公园": [
+      {
+        "height": 720,
+        "delay": 0.38,
+        "mbps": 8.05,
+        "v6": false,
+        "stable": true,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 1.62
+      }
+    ],
+    "缙云新闻综合": [
+      {
+        "height": 720,
+        "delay": 0.38,
+        "mbps": 9.04,
+        "v6": false,
+        "stable": true,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 1.67
+      }
+    ],
+    "文成新闻综合": [
+      {
+        "height": 720,
+        "delay": 0.38,
+        "mbps": 3.77,
+        "v6": false,
+        "stable": true,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 1.64
+      }
+    ],
+    "龙游生活娱乐": [
+      {
+        "height": 720,
+        "delay": 0.38,
+        "mbps": 9.09,
+        "v6": false,
+        "stable": true,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 1.7
+      }
+    ],
+    "缙云综合": [
+      {
+        "height": 720,
+        "delay": 0.39,
+        "mbps": 8.89,
+        "v6": false,
+        "stable": true,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 1.64
+      }
+    ],
+    "平湖民生休闲": [
+      {
+        "height": 720,
+        "delay": 0.39,
+        "mbps": 2.67,
+        "v6": false,
+        "stable": true,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 0.28
+      }
+    ],
+    "平湖新闻综合": [
+      {
+        "height": 720,
+        "delay": 0.39,
+        "mbps": 3.03,
+        "v6": false,
+        "stable": true,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 0.35
+      }
+    ],
+    "兰溪新闻综合": [
+      {
+        "height": 720,
+        "delay": 0.41,
+        "mbps": 9.8,
+        "v6": false,
+        "stable": true,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 1.78
+      }
+    ],
+    "普陀电视台": [
+      {
+        "height": 720,
+        "delay": 0.41,
+        "mbps": 9.22,
+        "v6": false,
+        "stable": true,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 1.65
+      }
+    ],
+    "龙游新闻综合": [
+      {
+        "height": 720,
+        "delay": 0.36,
+        "mbps": 13.41,
+        "v6": false,
+        "stable": true,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 3.07
+      }
+    ],
+    "象山新闻综合": [
+      {
+        "height": 720,
+        "delay": 0.42,
+        "mbps": 8.56,
+        "v6": false,
+        "stable": true,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 1.8
+      }
+    ],
+    "浙江休闲台": [
+      {
+        "height": 720,
+        "delay": 0.43,
+        "mbps": 6.01,
+        "v6": false,
+        "stable": true,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 1.65
+      }
+    ],
+    "萧山综合": [
+      {
+        "height": 720,
+        "delay": 0.43,
+        "mbps": 13.08,
+        "v6": false,
+        "stable": true,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 2.78
+      }
+    ],
+    "CCTV13": [
+      {
+        "height": 1080,
+        "delay": 1.3,
+        "mbps": 8.55,
+        "v6": false,
+        "stable": true,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 2.28
+      },
+      {
+        "height": 1080,
+        "delay": 0.24,
+        "mbps": 49.19,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 3.57
+      },
+      {
+        "height": 1080,
+        "delay": 0.36,
+        "mbps": 39.56,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 3.42
+      },
+      {
+        "height": 720,
+        "delay": 0.59,
+        "mbps": 2.98,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 0.98
+      }
+    ],
+    "广州综合": [
+      {
+        "height": 720,
+        "delay": 0.46,
+        "mbps": 3.39,
+        "v6": false,
+        "stable": true,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 1.61
+      },
+      {
+        "height": 720,
+        "delay": 0.86,
+        "mbps": 2.78,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 1.3
+      }
+    ],
+    "浙江数码时代": [
+      {
+        "height": 720,
+        "delay": 0.46,
+        "mbps": 6.68,
+        "v6": false,
+        "stable": true,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 2.26
+      }
+    ],
+    "浙江经视": [
+      {
+        "height": 720,
+        "delay": 0.46,
+        "mbps": 5.76,
+        "v6": false,
+        "stable": true,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 1.76
+      }
+    ],
+    "浙江经济生活": [
+      {
+        "height": 1080,
+        "delay": 0.42,
+        "mbps": 6.37,
+        "v6": false,
+        "stable": true,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 3.48
+      }
+    ],
+    "浙江教育": [
+      {
+        "height": 720,
+        "delay": 0.47,
+        "mbps": 3.14,
+        "v6": false,
+        "stable": true,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 0.91
+      }
+    ],
+    "广州新闻": [
+      {
+        "height": 720,
+        "delay": 0.48,
+        "mbps": 4.36,
+        "v6": false,
+        "stable": true,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 1.75
+      }
+    ],
+    "广德生活": [
+      {
+        "height": 1080,
+        "delay": 1.42,
+        "mbps": 5.3,
+        "v6": false,
+        "stable": true,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 1.34
+      }
+    ],
+    "邢台生活": [
+      {
+        "height": 720,
+        "delay": 0.59,
+        "mbps": 7.03,
+        "v6": false,
+        "stable": true,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 1.04
+      }
+    ],
+    "井研综合": [
+      {
+        "height": 1080,
+        "delay": 1.47,
+        "mbps": 5.63,
+        "v6": false,
+        "stable": true,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 2.33
+      }
+    ],
+    "万荣综合": [
+      {
+        "height": 720,
+        "delay": 0.61,
+        "mbps": 1.67,
+        "v6": false,
+        "stable": true,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 0.83
+      }
+    ],
+    "昌黎综合": [
+      {
+        "height": 720,
+        "delay": 0.62,
+        "mbps": 14.47,
+        "v6": false,
+        "stable": true,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 2.47
+      }
+    ],
+    "萧山新闻综合": [
+      {
+        "height": 720,
+        "delay": 0.63,
+        "mbps": 12.17,
+        "v6": false,
+        "stable": true,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 2.78
+      }
+    ],
+    "河北农民": [
+      {
+        "height": 720,
+        "delay": 0.73,
+        "mbps": 15.1,
+        "v6": false,
+        "stable": true,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 2.48
+      }
+    ],
+    "东莞新闻综合": [
+      {
+        "height": 720,
+        "delay": 0.74,
+        "mbps": 3.73,
+        "v6": false,
+        "stable": true,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 0.91
+      }
+    ],
+    "重温经典": [
+      {
+        "height": 1080,
+        "delay": 1.67,
+        "mbps": 8.32,
+        "v6": false,
+        "stable": true,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 2.15
+      }
+    ],
+    "武义新闻综合": [
+      {
+        "height": 576,
+        "delay": 0.36,
+        "mbps": 6.33,
+        "v6": false,
+        "stable": true,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 1.12
+      }
+    ],
+    "HunanPolitics&LawChannel": [
+      {
+        "height": 720,
+        "delay": 0.81,
+        "mbps": 9.43,
+        "v6": false,
+        "stable": true,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 2.83
+      }
+    ],
+    "LanzhouComprehensiveNewsChannel": [
+      {
+        "height": 1080,
+        "delay": 1.25,
+        "mbps": 2.1,
+        "v6": false,
+        "stable": true,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 1.14
+      }
+    ],
+    "龙井": [
+      {
+        "height": 576,
+        "delay": 0.39,
+        "mbps": 2.05,
+        "v6": false,
+        "stable": true,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 0.36
+      }
+    ],
+    "余姚姚江文化": [
+      {
+        "height": 576,
+        "delay": 0.39,
+        "mbps": 5.72,
+        "v6": false,
+        "stable": true,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 0.88
+      }
+    ],
+    "舒兰新闻": [
+      {
+        "height": 576,
+        "delay": 0.4,
+        "mbps": 2.38,
+        "v6": false,
+        "stable": true,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 0.47
+      }
+    ],
+    "磐石": [
+      {
+        "height": 576,
+        "delay": 0.4,
+        "mbps": 3.41,
+        "v6": false,
+        "stable": true,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 1.15
+      }
+    ],
+    "辉南新闻": [
+      {
+        "height": 576,
+        "delay": 0.42,
+        "mbps": 2.16,
+        "v6": false,
+        "stable": true,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 0.47
+      }
+    ],
+    "桦甸": [
+      {
+        "height": 576,
+        "delay": 0.42,
+        "mbps": 1.88,
+        "v6": false,
+        "stable": true,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 0.49
+      }
+    ],
+    "SipingTV": [
+      {
+        "height": 576,
+        "delay": 0.43,
+        "mbps": 2.5,
+        "v6": false,
+        "stable": true,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 0.34
+      }
+    ],
+    "珲春新闻": [
+      {
+        "height": 576,
+        "delay": 0.44,
+        "mbps": 2.62,
+        "v6": false,
+        "stable": true,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 0.41
+      }
+    ],
+    "GuangzhouTV": [
+      {
+        "height": 720,
+        "delay": 0.89,
+        "mbps": 2.44,
+        "v6": false,
+        "stable": true,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 1.08
+      }
+    ],
+    "嵊泗综合": [
+      {
+        "height": 576,
+        "delay": 0.44,
+        "mbps": 8.18,
+        "v6": false,
+        "stable": true,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 1.62
+      }
+    ],
+    "舒兰新闻综合": [
+      {
+        "height": 576,
+        "delay": 0.46,
+        "mbps": 1.96,
+        "v6": false,
+        "stable": true,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 0.47
+      }
+    ],
+    "靖宇": [
+      {
+        "height": 576,
+        "delay": 0.46,
+        "mbps": 8.4,
+        "v6": false,
+        "stable": true,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 2.86
+      }
+    ],
+    "辉南新闻综合": [
+      {
+        "height": 576,
+        "delay": 0.46,
+        "mbps": 1.29,
+        "v6": false,
+        "stable": true,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 0.49
+      }
+    ],
+    "柳河": [
+      {
+        "height": 576,
+        "delay": 0.47,
+        "mbps": 6.07,
+        "v6": false,
+        "stable": true,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 1.61
+      }
+    ],
+    "洞头综合": [
+      {
+        "height": 540,
+        "delay": 0.35,
+        "mbps": 9.63,
+        "v6": false,
+        "stable": true,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 1.74
+      }
+    ],
+    "CGTN英语": [
+      {
+        "height": 720,
+        "delay": 0.93,
+        "mbps": 11.33,
+        "v6": false,
+        "stable": true,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 2.23
+      }
+    ],
+    "海宁新闻综合": [
+      {
+        "height": 720,
+        "delay": 0.97,
+        "mbps": 3.06,
+        "v6": false,
+        "stable": true,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 1.45
+      }
+    ],
+    "江夏新闻综合": [
+      {
+        "height": 576,
+        "delay": 0.54,
+        "mbps": 4.12,
+        "v6": false,
+        "stable": true,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 0.88
+      }
+    ],
+    "CGTN记录": [
+      {
+        "height": 720,
+        "delay": 1.04,
+        "mbps": 10.48,
+        "v6": false,
+        "stable": true,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 2.25
+      }
+    ],
+    "泸县新闻综合": [
+      {
+        "height": 720,
+        "delay": 1.09,
+        "mbps": 7.76,
+        "v6": false,
+        "stable": true,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 2.31
+      }
+    ],
+    "湖州文化娱乐": [
+      {
+        "height": 720,
+        "delay": 0.44,
+        "mbps": 1.48,
+        "v6": false,
+        "stable": true,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 0.84
+      }
+    ],
+    "BaichengTV": [
+      {
+        "height": 576,
+        "delay": 0.67,
+        "mbps": 2.01,
+        "v6": false,
+        "stable": true,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 0.53
+      }
+    ],
+    "太谷新闻综合": [
+      {
+        "height": 768,
+        "delay": 1.21,
+        "mbps": 8.54,
+        "v6": false,
+        "stable": true,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 3.07
+      }
+    ],
+    "汾西综合": [
+      {
+        "height": 1080,
+        "delay": 1.97,
+        "mbps": 4.51,
+        "v6": false,
+        "stable": true,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 2.32
+      }
+    ],
+    "平泉综合": [
+      {
+        "height": 720,
+        "delay": 0.58,
+        "mbps": 14.03,
+        "v6": false,
+        "stable": true,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 3.71
+      }
+    ],
+    "HarbinMovieChannel": [
+      {
+        "height": 480,
+        "delay": 0.42,
+        "mbps": 0.67,
+        "v6": false,
+        "stable": true,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 0.09
+      }
+    ],
+    "河北卫视": [
+      {
+        "height": 540,
+        "delay": 0.66,
+        "mbps": 7.65,
+        "v6": false,
+        "stable": true,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 2.51
+      },
+      {
+        "height": 1080,
+        "delay": 0.18,
+        "mbps": 36.17,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 3.43
+      },
+      {
+        "height": 1080,
+        "delay": 0.36,
+        "mbps": 60.92,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 3.43
+      },
+      {
+        "height": 540,
+        "delay": 3.04,
+        "mbps": 1.94,
+        "v6": false,
+        "stable": false,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 2.38
+      }
+    ],
+    "邢台综合": [
+      {
+        "height": 720,
+        "delay": 1.27,
+        "mbps": 5.99,
+        "v6": false,
+        "stable": true,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 1.98
+      }
+    ],
+    "ChangshaNewsChannel": [
+      {
+        "height": 720,
+        "delay": 1.13,
+        "mbps": 9.36,
+        "v6": false,
+        "stable": true,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 3.2
+      }
+    ],
+    "兵团五师双河影": [
+      {
+        "height": 576,
+        "delay": 0.85,
+        "mbps": 0.98,
+        "v6": false,
+        "stable": true,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 0.37
+      }
+    ],
+    "白山公共": [
+      {
+        "height": 576,
+        "delay": 0.86,
+        "mbps": 2.19,
+        "v6": false,
+        "stable": true,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 0.53
+      }
+    ],
+    "句容影院": [
+      {
+        "height": 576,
+        "delay": 0.87,
+        "mbps": 1.31,
+        "v6": false,
+        "stable": true,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 0.09
+      }
+    ],
+    "滦平新闻": [
+      {
+        "height": 1080,
+        "delay": 1.25,
+        "mbps": 3.8,
+        "v6": false,
+        "stable": true,
+        "cn": true,
+        "codec": "hevc",
+        "bitrate": 1.56
+      }
+    ],
+    "HarbinLifestyleChannel": [
+      {
+        "height": 480,
+        "delay": 0.51,
+        "mbps": 2.23,
+        "v6": false,
+        "stable": true,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 0.74
+      }
+    ],
+    "延边卫视": [
+      {
+        "height": 1080,
+        "delay": 2.38,
+        "mbps": 4.89,
+        "v6": false,
+        "stable": true,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 1.67
+      },
+      {
+        "height": 1080,
+        "delay": 2.08,
+        "mbps": 28.47,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 1.87
+      }
+    ],
+    "南宁都市生活": [
+      {
+        "height": 720,
+        "delay": 0.57,
+        "mbps": 3.25,
+        "v6": false,
+        "stable": true,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 1.91
+      }
+    ],
+    "任丘综合": [
+      {
+        "height": 1080,
+        "delay": 1.21,
+        "mbps": 16.32,
+        "v6": false,
+        "stable": true,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 4.24
+      }
+    ],
+    "句容生活": [
+      {
+        "height": 576,
+        "delay": 0.94,
+        "mbps": 4.93,
+        "v6": false,
+        "stable": true,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 0.82
+      }
+    ],
+    "HarbinComprehensiveNewsChannel": [
+      {
+        "height": 480,
+        "delay": 0.61,
+        "mbps": 1.95,
+        "v6": false,
+        "stable": true,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 0.95
+      }
+    ],
+    "永嘉新闻综合": [
+      {
+        "height": 1080,
+        "delay": 0.39,
+        "mbps": 20.84,
+        "v6": false,
+        "stable": true,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 5.5
+      }
+    ],
+    "梨园": [
+      {
+        "height": 1080,
+        "delay": 1.5,
+        "mbps": 8.08,
+        "v6": false,
+        "stable": true,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 4.01
+      }
+    ],
+    "七台河新闻综合": [
+      {
+        "height": 720,
+        "delay": 1.59,
+        "mbps": 3.96,
+        "v6": false,
+        "stable": true,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 1.33
+      }
+    ],
+    "嘉兴新闻综合": [
+      {
+        "height": 1080,
+        "delay": 0.43,
+        "mbps": 17.78,
+        "v6": false,
+        "stable": true,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 5.58
+      }
+    ],
+    "怀仁综合": [
+      {
+        "height": 1080,
+        "delay": 0.77,
+        "mbps": 6.63,
+        "v6": false,
+        "stable": true,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 3.91
+      }
+    ],
+    "金川乡村": [
+      {
+        "height": 576,
+        "delay": 0.68,
+        "mbps": 12.48,
+        "v6": false,
+        "stable": true,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 3.51
       }
     ],
     "兵团五师双河新闻综合": [
       {
         "height": 576,
-        "delay": 1.74,
-        "mbps": 2.18,
+        "delay": 1.22,
+        "mbps": 1.65,
         "v6": false,
         "stable": true,
         "cn": true,
         "codec": "h264",
-        "bitrate": 1.22
+        "bitrate": 0.61
+      }
+    ],
+    "璧山综合": [
+      {
+        "height": 1080,
+        "delay": 0.62,
+        "mbps": 4.08,
+        "v6": false,
+        "stable": true,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 2.98
+      }
+    ],
+    "句容党建": [
+      {
+        "height": 576,
+        "delay": 1.3,
+        "mbps": 1.31,
+        "v6": false,
+        "stable": true,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 0.09
+      }
+    ],
+    "湖州新闻综合": [
+      {
+        "height": 720,
+        "delay": 0.44,
+        "mbps": 2.27,
+        "v6": false,
+        "stable": true,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 1.52
       }
     ],
     "浙江留学": [
       {
         "height": 360,
-        "delay": 1.31,
-        "mbps": 0.67,
+        "delay": 0.52,
+        "mbps": 1.54,
         "v6": false,
         "stable": true,
         "cn": true,
@@ -1473,114 +1971,100 @@
     "湖州公共民生": [
       {
         "height": 720,
-        "delay": 0.64,
-        "mbps": 1.64,
+        "delay": 0.84,
+        "mbps": 2.3,
         "v6": false,
         "stable": true,
         "cn": true,
         "codec": "h264",
-        "bitrate": 1.25
-      }
-    ],
-    "武进新闻": [
-      {
-        "height": 576,
-        "delay": 1.27,
-        "mbps": 0.72,
-        "v6": false,
-        "stable": true,
-        "cn": true,
-        "codec": "h264",
-        "bitrate": 0.46
-      }
-    ],
-    "ChuxiongNewsChannel": [
-      {
-        "height": 720,
-        "delay": 0.94,
-        "mbps": 4.5,
-        "v6": false,
-        "stable": true,
-        "cn": true,
-        "codec": "h264",
-        "bitrate": 3.34
-      }
-    ],
-    "AndoTV": [
-      {
-        "height": 576,
-        "delay": 2.28,
-        "mbps": 1.83,
-        "v6": false,
-        "stable": true,
-        "cn": true,
-        "codec": "h264",
-        "bitrate": 1.06
+        "bitrate": 1.47
       }
     ],
     "南宁影视娱乐": [
       {
         "height": 720,
-        "delay": 2.18,
-        "mbps": 1.63,
+        "delay": 1.97,
+        "mbps": 2.68,
         "v6": false,
         "stable": true,
         "cn": true,
         "codec": "h264",
-        "bitrate": 1.05
+        "bitrate": 1.42
       }
     ],
-    "南国都市": [
+    "东阳影视生活": [
       {
-        "height": 1080,
-        "delay": 0.5,
-        "mbps": 8.35,
+        "height": 720,
+        "delay": 2.38,
+        "mbps": 12.01,
         "v6": false,
         "stable": true,
         "cn": true,
         "codec": "h264",
-        "bitrate": 5.81
+        "bitrate": 2.42
+      }
+    ],
+    "ChuxiongNewsChannel": [
+      {
+        "height": 720,
+        "delay": 0.91,
+        "mbps": 5.89,
+        "v6": false,
+        "stable": true,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 3.51
+      }
+    ],
+    "内蒙古卫视": [
+      {
+        "height": 1080,
+        "delay": 1.32,
+        "mbps": 7.19,
+        "v6": false,
+        "stable": true,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 4.5
       },
       {
         "height": 1080,
-        "delay": 1.5,
-        "mbps": 5.08,
+        "delay": 0.24,
+        "mbps": 48.23,
         "v6": false,
-        "stable": false,
+        "stable": true,
         "cn": false,
         "codec": "h264",
-        "bitrate": 4.94
-      }
-    ],
-    "农林卫视": [
+        "bitrate": 3.22
+      },
       {
-        "height": 576,
-        "delay": 0.45,
-        "mbps": 9.58,
+        "height": 1080,
+        "delay": 0.36,
+        "mbps": 21.96,
         "v6": false,
         "stable": true,
-        "cn": true,
-        "codec": "mpeg2video",
-        "bitrate": 5.0
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 3.22
       }
     ],
-    "武进生活": [
+    "松阳综合": [
       {
-        "height": 576,
-        "delay": 1.69,
-        "mbps": 0.96,
+        "height": 1080,
+        "delay": 0.35,
+        "mbps": 31.04,
         "v6": false,
         "stable": true,
         "cn": true,
         "codec": "h264",
-        "bitrate": 0.7
+        "bitrate": 8.56
       }
     ],
-    "汶川新闻综合": [
+    "镇江新闻综合": [
       {
-        "height": 720,
-        "delay": 0.97,
-        "mbps": 5.35,
+        "height": 1080,
+        "delay": 0.85,
+        "mbps": 5.65,
         "v6": false,
         "stable": true,
         "cn": true,
@@ -1588,657 +2072,195 @@
         "bitrate": 4.23
       }
     ],
-    "新视觉": [
+    "苍南新闻综合": [
       {
         "height": 1080,
-        "delay": 0.45,
-        "mbps": 12.13,
+        "delay": 0.56,
+        "mbps": 28.47,
         "v6": false,
         "stable": true,
         "cn": true,
         "codec": "h264",
-        "bitrate": 8.03
+        "bitrate": 8.27
       }
     ],
-    "宁夏卫视": [
+    "南国都市": [
+      {
+        "height": 1080,
+        "delay": 0.46,
+        "mbps": 6.8,
+        "v6": false,
+        "stable": true,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 5.19
+      },
+      {
+        "height": 1080,
+        "delay": 1.01,
+        "mbps": 4.01,
+        "v6": false,
+        "stable": false,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 4.19
+      }
+    ],
+    "古县综合": [
       {
         "height": 576,
-        "delay": 0.45,
-        "mbps": 7.95,
-        "v6": false,
-        "stable": true,
-        "cn": true,
-        "codec": "mpeg2video",
-        "bitrate": 4.99
-      },
-      {
-        "height": 1080,
-        "delay": 0.09,
-        "mbps": 173.61,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 3.09
-      },
-      {
-        "height": 1080,
-        "delay": 0.09,
-        "mbps": 161.47,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 3.09
-      }
-    ],
-    "河北4K": [
-      {
-        "height": 2160,
-        "delay": 1.12,
-        "mbps": 11.47,
+        "delay": 1.57,
+        "mbps": 7.49,
         "v6": false,
         "stable": true,
         "cn": true,
         "codec": "h264",
-        "bitrate": 7.44
-      }
-    ],
-    "贵州卫视": [
-      {
-        "height": 2160,
-        "delay": 1.16,
-        "mbps": 8.29,
-        "v6": false,
-        "stable": true,
-        "cn": true,
-        "codec": "hevc",
-        "bitrate": 5.54
-      },
-      {
-        "height": 1080,
-        "delay": 0.08,
-        "mbps": 155.72,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 3.35
-      },
-      {
-        "height": 1080,
-        "delay": 0.08,
-        "mbps": 138.96,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 3.58
-      },
-      {
-        "height": 1080,
-        "delay": 0.13,
-        "mbps": 151.12,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 3.58
+        "bitrate": 4.23
       }
     ],
     "KangbaTV": [
       {
         "height": 1080,
-        "delay": 0.49,
-        "mbps": 11.3,
+        "delay": 0.43,
+        "mbps": 13.27,
         "v6": false,
         "stable": true,
         "cn": true,
         "codec": "h264",
-        "bitrate": 8.07
+        "bitrate": 7.98
       }
     ],
-    "湖北卫视": [
+    "河北4K": [
       {
-        "height": 1080,
-        "delay": 0.46,
-        "mbps": 14.72,
+        "height": 2160,
+        "delay": 0.99,
+        "mbps": 13.72,
         "v6": false,
         "stable": true,
         "cn": true,
         "codec": "h264",
-        "bitrate": 10.1
-      },
-      {
-        "height": 1080,
-        "delay": 0.08,
-        "mbps": 159.22,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 3.36
-      },
-      {
-        "height": 1080,
-        "delay": 0.12,
-        "mbps": 172.92,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 3.36
+        "bitrate": 8.01
       }
     ],
-    "海南卫视": [
+    "苏州4K": [
       {
-        "height": 1080,
-        "delay": 0.45,
-        "mbps": 14.34,
+        "height": 2160,
+        "delay": 1.07,
+        "mbps": 14.16,
         "v6": false,
         "stable": true,
         "cn": true,
         "codec": "h264",
-        "bitrate": 10.01
-      }
-    ],
-    "山东卫视": [
-      {
-        "height": 1080,
-        "delay": 0.45,
-        "mbps": 14.23,
-        "v6": false,
-        "stable": true,
-        "cn": true,
-        "codec": "h264",
-        "bitrate": 10.11
-      },
-      {
-        "height": 1080,
-        "delay": 0.09,
-        "mbps": 146.45,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 3.21
-      },
-      {
-        "height": 1080,
-        "delay": 0.08,
-        "mbps": 178.2,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 3.26
-      },
-      {
-        "height": 1080,
-        "delay": 0.12,
-        "mbps": 191.44,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 3.23
-      }
-    ],
-    "广东卫视": [
-      {
-        "height": 1080,
-        "delay": 0.45,
-        "mbps": 13.21,
-        "v6": false,
-        "stable": true,
-        "cn": true,
-        "codec": "h264",
-        "bitrate": 10.05
-      },
-      {
-        "height": 1080,
-        "delay": 0.13,
-        "mbps": 77.34,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 3.61
-      },
-      {
-        "height": 1080,
-        "delay": 0.13,
-        "mbps": 120.05,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 3.61
-      },
-      {
-        "height": 1080,
-        "delay": 0.3,
-        "mbps": 88.44,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 3.61
-      }
-    ],
-    "环球旅游": [
-      {
-        "height": 1080,
-        "delay": 0.45,
-        "mbps": 13.04,
-        "v6": false,
-        "stable": true,
-        "cn": true,
-        "codec": "h264",
-        "bitrate": 9.99
-      }
-    ],
-    "青海卫视": [
-      {
-        "height": 1080,
-        "delay": 0.45,
-        "mbps": 12.8,
-        "v6": false,
-        "stable": true,
-        "cn": true,
-        "codec": "h264",
-        "bitrate": 9.95
-      },
-      {
-        "height": 1080,
-        "delay": 0.08,
-        "mbps": 159.75,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 3.68
-      },
-      {
-        "height": 1080,
-        "delay": 0.12,
-        "mbps": 156.3,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 3.68
-      }
-    ],
-    "深圳卫视": [
-      {
-        "height": 1080,
-        "delay": 0.45,
-        "mbps": 12.76,
-        "v6": false,
-        "stable": true,
-        "cn": true,
-        "codec": "h264",
-        "bitrate": 10.07
-      },
-      {
-        "height": 1080,
-        "delay": 0.13,
-        "mbps": 149.82,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 3.13
-      },
-      {
-        "height": 1080,
-        "delay": 0.08,
-        "mbps": 175.57,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 3.29
-      },
-      {
-        "height": 1080,
-        "delay": 0.12,
-        "mbps": 159.98,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 3.47
-      }
-    ],
-    "云南卫视": [
-      {
-        "height": 1080,
-        "delay": 0.44,
-        "mbps": 13.4,
-        "v6": false,
-        "stable": true,
-        "cn": true,
-        "codec": "h264",
-        "bitrate": 10.37
-      },
-      {
-        "height": 1080,
-        "delay": 0.08,
-        "mbps": 209.66,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 3.39
-      },
-      {
-        "height": 1080,
-        "delay": 0.08,
-        "mbps": 212.89,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 3.47
-      },
-      {
-        "height": 1080,
-        "delay": 0.12,
-        "mbps": 140.61,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 3.51
-      }
-    ],
-    "四海钓鱼": [
-      {
-        "height": 1080,
-        "delay": 0.65,
-        "mbps": 13.38,
-        "v6": false,
-        "stable": true,
-        "cn": true,
-        "codec": "h264",
-        "bitrate": 10.25
-      }
-    ],
-    "CCTV6": [
-      {
-        "height": 1080,
-        "delay": 0.08,
-        "mbps": 140.47,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 2.78
-      },
-      {
-        "height": 1080,
-        "delay": 0.12,
-        "mbps": 134.76,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 2.76
+        "bitrate": 8.51
       },
       {
         "height": 720,
-        "delay": 0.07,
-        "mbps": 57.39,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 0.86
-      },
-      {
-        "height": 720,
-        "delay": 0.07,
-        "mbps": 54.87,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 0.71
-      }
-    ],
-    "CHC家庭影院": [
-      {
-        "height": 1080,
-        "delay": 0.08,
-        "mbps": 11.77,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 1.55
-      },
-      {
-        "height": 1080,
-        "delay": 0.08,
-        "mbps": 80.29,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 3.6
-      },
-      {
-        "height": 720,
-        "delay": 0.6,
-        "mbps": 37.0,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 0.59
-      },
-      {
-        "height": 1080,
-        "delay": 0.09,
-        "mbps": 3.45,
-        "v6": false,
-        "stable": false,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 2.68
-      }
-    ],
-    "亳州农村": [
-      {
-        "height": 1080,
-        "delay": 0.08,
-        "mbps": 35.72,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 2.39
-      }
-    ],
-    "广西新闻": [
-      {
-        "height": 1080,
-        "delay": 0.08,
-        "mbps": 130.21,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 2.43
-      },
-      {
-        "height": 1080,
-        "delay": 0.12,
-        "mbps": 130.18,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 2.43
-      },
-      {
-        "height": 1080,
-        "delay": 0.14,
-        "mbps": 70.68,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 1.8
-      },
-      {
-        "height": 1080,
-        "delay": 0.1,
-        "mbps": 157.69,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 3.27
-      }
-    ],
-    "台视新闻": [
-      {
-        "height": 1080,
-        "delay": 0.09,
-        "mbps": 6.41,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 1.17
-      }
-    ],
-    "TVBS亚洲": [
-      {
-        "height": 1080,
-        "delay": 0.09,
+        "delay": 0.56,
         "mbps": 6.84,
         "v6": false,
         "stable": true,
         "cn": false,
         "codec": "h264",
-        "bitrate": 2.77
+        "bitrate": 1.49
       }
     ],
-    "CCTV1": [
+    "XinjiangTV8": [
       {
         "height": 1080,
-        "delay": 0.12,
-        "mbps": 151.98,
+        "delay": 0.49,
+        "mbps": 11.72,
         "v6": false,
         "stable": true,
-        "cn": false,
+        "cn": true,
         "codec": "h264",
-        "bitrate": 2.95
-      },
-      {
-        "height": 1080,
-        "delay": 0.07,
-        "mbps": 112.39,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 3.12
-      },
-      {
-        "height": 720,
-        "delay": 0.07,
-        "mbps": 55.89,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 1.32
-      },
-      {
-        "height": 720,
-        "delay": 0.08,
-        "mbps": 43.42,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 0.69
+        "bitrate": 8.77
       }
     ],
-    "重庆卫视": [
+    "西藏卫视": [
       {
-        "height": 1080,
-        "delay": 0.1,
-        "mbps": 171.57,
+        "height": 576,
+        "delay": 0.45,
+        "mbps": 6.63,
         "v6": false,
         "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 3.04
+        "cn": true,
+        "codec": "mpeg2video",
+        "bitrate": 5.06
       },
       {
         "height": 1080,
-        "delay": 0.11,
-        "mbps": 177.82,
+        "delay": 0.24,
+        "mbps": 33.31,
         "v6": false,
         "stable": true,
         "cn": false,
         "codec": "h264",
-        "bitrate": 3.4
+        "bitrate": 3.2
+      },
+      {
+        "height": 1080,
+        "delay": 0.36,
+        "mbps": 61.52,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 3.25
       }
     ],
-    "广西卫视": [
+    "亳州农村": [
       {
         "height": 1080,
-        "delay": 0.09,
-        "mbps": 13.62,
+        "delay": 0.05,
+        "mbps": 75.3,
         "v6": false,
         "stable": true,
         "cn": false,
         "codec": "h264",
-        "bitrate": 3.07
-      },
+        "bitrate": 2.21
+      }
+    ],
+    "台视新闻": [
       {
         "height": 1080,
-        "delay": 0.09,
-        "mbps": 159.2,
+        "delay": 0.06,
+        "mbps": 19.16,
         "v6": false,
         "stable": true,
         "cn": false,
         "codec": "h264",
-        "bitrate": 3.19
-      },
+        "bitrate": 1.12
+      }
+    ],
+    "东森超视": [
       {
         "height": 1080,
-        "delay": 0.12,
-        "mbps": 187.42,
+        "delay": 0.06,
+        "mbps": 29.32,
         "v6": false,
         "stable": true,
         "cn": false,
         "codec": "h264",
-        "bitrate": 3.19
-      },
+        "bitrate": 1.18
+      }
+    ],
+    "TVBS亚洲": [
       {
         "height": 1080,
-        "delay": 0.13,
-        "mbps": 141.9,
+        "delay": 0.06,
+        "mbps": 5.84,
         "v6": false,
         "stable": true,
         "cn": false,
         "codec": "h264",
-        "bitrate": 3.19
+        "bitrate": 2.74
       }
     ],
     "广东珠江": [
       {
         "height": 1080,
-        "delay": 0.15,
-        "mbps": 124.78,
+        "delay": 0.17,
+        "mbps": 42.04,
         "v6": false,
         "stable": true,
         "cn": false,
@@ -2247,332 +2269,588 @@
       },
       {
         "height": 1080,
-        "delay": 0.49,
-        "mbps": 11.15,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 2.77
-      }
-    ],
-    "东森超视": [
-      {
-        "height": 1080,
-        "delay": 0.16,
-        "mbps": 6.27,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 1.28
-      }
-    ],
-    "吉林卫视": [
-      {
-        "height": 1080,
-        "delay": 0.08,
-        "mbps": 179.07,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 3.11
-      },
-      {
-        "height": 1080,
-        "delay": 0.12,
-        "mbps": 158.41,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 3.11
-      },
-      {
-        "height": 1080,
-        "delay": 0.14,
-        "mbps": 157.64,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 3.27
-      }
-    ],
-    "北京卫视": [
-      {
-        "height": 1080,
-        "delay": 0.12,
-        "mbps": 162.02,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 3.08
-      },
-      {
-        "height": 1080,
-        "delay": 0.09,
-        "mbps": 120.87,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 3.11
-      },
-      {
-        "height": 720,
-        "delay": 0.6,
-        "mbps": 16.67,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 0.79
-      },
-      {
-        "height": 1080,
-        "delay": 0.44,
-        "mbps": 10.04,
-        "v6": false,
-        "stable": false,
-        "cn": true,
-        "codec": "h264",
-        "bitrate": 10.82
-      }
-    ],
-    "CCTV15": [
-      {
-        "height": 1080,
-        "delay": 0.08,
-        "mbps": 62.15,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 3.13
-      },
-      {
-        "height": 720,
-        "delay": 0.08,
-        "mbps": 71.37,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 1.09
-      },
-      {
-        "height": 720,
-        "delay": 0.08,
-        "mbps": 54.99,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 0.73
-      },
-      {
-        "height": 720,
-        "delay": 0.14,
-        "mbps": 116.6,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 1.96
-      }
-    ],
-    "陕西卫视": [
-      {
-        "height": 1080,
-        "delay": 0.11,
-        "mbps": 205.09,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 3.09
-      },
-      {
-        "height": 1080,
-        "delay": 0.08,
-        "mbps": 89.85,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 3.16
-      },
-      {
-        "height": 1080,
-        "delay": 0.08,
-        "mbps": 198.8,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 3.58
-      }
-    ],
-    "明珠台": [
-      {
-        "height": 1080,
-        "delay": 0.2,
-        "mbps": 78.5,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 2.87
-      }
-    ],
-    "CCTV17": [
-      {
-        "height": 1080,
-        "delay": 0.12,
-        "mbps": 8.73,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 3.09
-      },
-      {
-        "height": 1080,
-        "delay": 0.08,
-        "mbps": 133.64,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 3.47
-      },
-      {
-        "height": 720,
-        "delay": 0.59,
-        "mbps": 22.47,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 0.37
-      },
-      {
-        "height": 1080,
         "delay": 0.45,
-        "mbps": 9.8,
+        "mbps": 84.27,
         "v6": false,
-        "stable": false,
-        "cn": true,
+        "stable": true,
+        "cn": false,
         "codec": "h264",
-        "bitrate": 9.0
+        "bitrate": 2.76
+      }
+    ],
+    "CHC家庭影院": [
+      {
+        "height": 1080,
+        "delay": 0.18,
+        "mbps": 11.27,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 2.03
+      },
+      {
+        "height": 1080,
+        "delay": 0.24,
+        "mbps": 10.68,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 2.03
+      },
+      {
+        "height": 1080,
+        "delay": 0.25,
+        "mbps": 17.53,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 2.97
+      },
+      {
+        "height": 1080,
+        "delay": 0.25,
+        "mbps": 7.99,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 2.15
       }
     ],
     "CHC动作电影": [
       {
         "height": 1080,
-        "delay": 0.08,
-        "mbps": 127.42,
+        "delay": 0.18,
+        "mbps": 17.38,
         "v6": false,
         "stable": true,
         "cn": false,
         "codec": "h264",
-        "bitrate": 3.15
+        "bitrate": 2.72
       },
       {
         "height": 1080,
-        "delay": 0.08,
-        "mbps": 3.25,
+        "delay": 0.26,
+        "mbps": 19.81,
         "v6": false,
-        "stable": false,
+        "stable": true,
         "cn": false,
         "codec": "h264",
-        "bitrate": 2.18
+        "bitrate": 2.89
       },
       {
         "height": 1080,
-        "delay": 0.13,
-        "mbps": 3.63,
+        "delay": 0.25,
+        "mbps": 42.35,
         "v6": false,
-        "stable": false,
+        "stable": true,
         "cn": false,
         "codec": "h264",
-        "bitrate": 2.94
+        "bitrate": 3.09
+      }
+    ],
+    "CCTV6": [
+      {
+        "height": 1080,
+        "delay": 0.25,
+        "mbps": 38.15,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 2.55
+      },
+      {
+        "height": 1080,
+        "delay": 0.36,
+        "mbps": 37.74,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 2.58
+      },
+      {
+        "height": 720,
+        "delay": 0.24,
+        "mbps": 12.39,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 0.76
+      },
+      {
+        "height": 720,
+        "delay": 0.24,
+        "mbps": 14.72,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 0.86
+      }
+    ],
+    "苏州社会经济": [
+      {
+        "height": 1080,
+        "delay": 0.26,
+        "mbps": 12.01,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 1.15
+      }
+    ],
+    "四川卫视": [
+      {
+        "height": 1080,
+        "delay": 0.24,
+        "mbps": 45.53,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 3.04
+      },
+      {
+        "height": 1080,
+        "delay": 0.4,
+        "mbps": 40.02,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 3.04
+      },
+      {
+        "height": 1080,
+        "delay": 0.18,
+        "mbps": 51.29,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 3.45
+      }
+    ],
+    "东方卫视": [
+      {
+        "height": 1080,
+        "delay": 0.18,
+        "mbps": 42.93,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 3.16
+      },
+      {
+        "height": 1080,
+        "delay": 0.36,
+        "mbps": 42.46,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 3.39
+      },
+      {
+        "height": 720,
+        "delay": 1.07,
+        "mbps": 11.99,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 0.78
+      },
+      {
+        "height": 1080,
+        "delay": 0.5,
+        "mbps": 4.96,
+        "v6": false,
+        "stable": false,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 3.99
+      }
+    ],
+    "CCTV世界地理": [
+      {
+        "height": 1080,
+        "delay": 0.18,
+        "mbps": 45.29,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 3.17
+      }
+    ],
+    "吉林卫视": [
+      {
+        "height": 1080,
+        "delay": 0.18,
+        "mbps": 45.65,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 3.19
+      },
+      {
+        "height": 1080,
+        "delay": 0.24,
+        "mbps": 44.2,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 3.28
+      },
+      {
+        "height": 1080,
+        "delay": 0.38,
+        "mbps": 50.06,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 3.28
+      }
+    ],
+    "CCTV卫生健康": [
+      {
+        "height": 1080,
+        "delay": 0.17,
+        "mbps": 41.3,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 3.22
+      }
+    ],
+    "CCTV10": [
+      {
+        "height": 1080,
+        "delay": 0.24,
+        "mbps": 39.13,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 3.18
+      },
+      {
+        "height": 1080,
+        "delay": 0.24,
+        "mbps": 31.76,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 3.49
+      },
+      {
+        "height": 720,
+        "delay": 0.24,
+        "mbps": 15.52,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 1.75
+      },
+      {
+        "height": 720,
+        "delay": 0.62,
+        "mbps": 7.82,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 0.64
+      }
+    ],
+    "HOYTV": [
+      {
+        "height": 1080,
+        "delay": 0.21,
+        "mbps": 109.11,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 3.22
+      },
+      {
+        "height": 1080,
+        "delay": 0.41,
+        "mbps": 96.57,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 4.64
+      }
+    ],
+    "广东卫视": [
+      {
+        "height": 1080,
+        "delay": 0.24,
+        "mbps": 38.02,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 3.19
+      },
+      {
+        "height": 1080,
+        "delay": 0.18,
+        "mbps": 48.91,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 3.28
+      },
+      {
+        "height": 1080,
+        "delay": 0.36,
+        "mbps": 38.13,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 3.19
       }
     ],
     "CCTV怀旧剧场": [
       {
         "height": 1080,
-        "delay": 0.13,
-        "mbps": 133.69,
+        "delay": 0.18,
+        "mbps": 32.48,
         "v6": false,
         "stable": true,
         "cn": false,
         "codec": "h264",
-        "bitrate": 3.1
+        "bitrate": 3.28
       }
     ],
-    "山西卫视": [
+    "辽宁卫视": [
       {
         "height": 1080,
-        "delay": 0.09,
-        "mbps": 187.03,
+        "delay": 0.24,
+        "mbps": 47.76,
         "v6": false,
         "stable": true,
         "cn": false,
         "codec": "h264",
-        "bitrate": 3.16
+        "bitrate": 3.2
       },
       {
         "height": 1080,
-        "delay": 0.12,
-        "mbps": 209.8,
+        "delay": 0.25,
+        "mbps": 49.18,
         "v6": false,
         "stable": true,
         "cn": false,
         "codec": "h264",
-        "bitrate": 3.16
-      }
-    ],
-    "西藏卫视": [
-      {
-        "height": 1080,
-        "delay": 0.09,
-        "mbps": 160.09,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 3.18
+        "bitrate": 3.23
       },
       {
         "height": 1080,
-        "delay": 0.13,
-        "mbps": 156.57,
+        "delay": 0.17,
+        "mbps": 49.72,
         "v6": false,
         "stable": true,
         "cn": false,
         "codec": "h264",
-        "bitrate": 3.18
+        "bitrate": 3.43
       },
       {
         "height": 1080,
-        "delay": 0.45,
-        "mbps": 8.4,
+        "delay": 0.24,
+        "mbps": 44.96,
         "v6": false,
-        "stable": false,
-        "cn": true,
+        "stable": true,
+        "cn": false,
         "codec": "h264",
-        "bitrate": 10.25
+        "bitrate": 3.37
       }
     ],
-    "CCTV14": [
+    "CCTV4": [
       {
         "height": 1080,
-        "delay": 0.08,
-        "mbps": 25.37,
+        "delay": 0.25,
+        "mbps": 53.93,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 3.19
+      },
+      {
+        "height": 720,
+        "delay": 0.24,
+        "mbps": 7.91,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 0.38
+      },
+      {
+        "height": 720,
+        "delay": 0.67,
+        "mbps": 7.4,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 1.13
+      }
+    ],
+    "宁夏卫视": [
+      {
+        "height": 1080,
+        "delay": 0.24,
+        "mbps": 44.67,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 3.21
+      },
+      {
+        "height": 1080,
+        "delay": 0.24,
+        "mbps": 54.34,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 3.64
+      }
+    ],
+    "CCTV2": [
+      {
+        "height": 1080,
+        "delay": 0.24,
+        "mbps": 43.13,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 3.22
+      },
+      {
+        "height": 720,
+        "delay": 0.24,
+        "mbps": 15.1,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 0.98
+      },
+      {
+        "height": 720,
+        "delay": 0.24,
+        "mbps": 13.78,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 1.23
+      },
+      {
+        "height": 720,
+        "delay": 0.24,
+        "mbps": 11.19,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 0.63
+      }
+    ],
+    "CCTV风云剧场": [
+      {
+        "height": 1080,
+        "delay": 0.18,
+        "mbps": 49.41,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 3.3
+      }
+    ],
+    "山东卫视": [
+      {
+        "height": 1080,
+        "delay": 0.17,
+        "mbps": 49.4,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 3.37
+      },
+      {
+        "height": 1080,
+        "delay": 0.24,
+        "mbps": 49.78,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 3.42
+      },
+      {
+        "height": 1080,
+        "delay": 0.24,
+        "mbps": 49.11,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 3.45
+      },
+      {
+        "height": 1080,
+        "delay": 0.37,
+        "mbps": 59.15,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 3.33
+      }
+    ],
+    "北京卫视": [
+      {
+        "height": 1080,
+        "delay": 0.24,
+        "mbps": 36.42,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 3.32
+      },
+      {
+        "height": 1080,
+        "delay": 0.36,
+        "mbps": 61.87,
         "v6": false,
         "stable": true,
         "cn": false,
@@ -2581,198 +2859,30 @@
       },
       {
         "height": 720,
-        "delay": 0.08,
-        "mbps": 72.83,
+        "delay": 0.63,
+        "mbps": 4.19,
         "v6": false,
         "stable": true,
         "cn": false,
         "codec": "h264",
-        "bitrate": 1.1
-      },
-      {
-        "height": 720,
-        "delay": 0.08,
-        "mbps": 48.16,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 0.77
-      },
-      {
-        "height": 720,
-        "delay": 0.12,
-        "mbps": 16.64,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 1.11
+        "bitrate": 0.64
       }
     ],
-    "安徽卫视": [
+    "深圳卫视": [
       {
         "height": 1080,
-        "delay": 0.08,
-        "mbps": 138.6,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 3.27
-      },
-      {
-        "height": 1080,
-        "delay": 0.13,
-        "mbps": 174.88,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 3.3
-      },
-      {
-        "height": 1080,
-        "delay": 0.09,
-        "mbps": 13.93,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 3.38
-      },
-      {
-        "height": 1080,
-        "delay": 0.09,
-        "mbps": 10.79,
+        "delay": 0.18,
+        "mbps": 49.29,
         "v6": false,
         "stable": true,
         "cn": false,
         "codec": "h264",
         "bitrate": 3.4
-      }
-    ],
-    "CCTV4": [
-      {
-        "height": 1080,
-        "delay": 0.08,
-        "mbps": 116.95,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 3.29
-      },
-      {
-        "height": 720,
-        "delay": 0.07,
-        "mbps": 50.25,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 0.97
-      },
-      {
-        "height": 720,
-        "delay": 0.08,
-        "mbps": 72.81,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 1.16
-      }
-    ],
-    "河南卫视": [
-      {
-        "height": 1080,
-        "delay": 0.08,
-        "mbps": 199.39,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 3.32
       },
       {
         "height": 1080,
-        "delay": 0.12,
-        "mbps": 156.81,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 3.32
-      },
-      {
-        "height": 1080,
-        "delay": 0.14,
-        "mbps": 22.62,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 3.88
-      },
-      {
-        "height": 720,
-        "delay": 0.53,
-        "mbps": 29.63,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 0.45
-      }
-    ],
-    "江西卫视": [
-      {
-        "height": 1080,
-        "delay": 0.08,
-        "mbps": 167.58,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 3.35
-      },
-      {
-        "height": 1080,
-        "delay": 0.14,
-        "mbps": 30.32,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 3.3
-      },
-      {
-        "height": 1080,
-        "delay": 0.13,
-        "mbps": 173.1,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 3.35
-      }
-    ],
-    "CCTV10": [
-      {
-        "height": 1080,
-        "delay": 0.08,
-        "mbps": 150.39,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 3.38
-      },
-      {
-        "height": 1080,
-        "delay": 0.08,
-        "mbps": 149.01,
+        "delay": 0.24,
+        "mbps": 50.55,
         "v6": false,
         "stable": true,
         "cn": false,
@@ -2780,31 +2890,21 @@
         "bitrate": 3.5
       },
       {
-        "height": 720,
-        "delay": 0.08,
-        "mbps": 93.21,
+        "height": 1080,
+        "delay": 0.36,
+        "mbps": 50.16,
         "v6": false,
         "stable": true,
         "cn": false,
         "codec": "h264",
-        "bitrate": 2.06
-      },
-      {
-        "height": 720,
-        "delay": 0.59,
-        "mbps": 20.52,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 0.79
+        "bitrate": 3.5
       }
     ],
-    "CCTV3": [
+    "CCTV11": [
       {
         "height": 1080,
-        "delay": 0.08,
-        "mbps": 162.16,
+        "delay": 0.18,
+        "mbps": 39.45,
         "v6": false,
         "stable": true,
         "cn": false,
@@ -2812,139 +2912,9 @@
         "bitrate": 3.4
       },
       {
-        "height": 720,
-        "delay": 0.08,
-        "mbps": 107.41,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 2.21
-      },
-      {
-        "height": 720,
-        "delay": 0.12,
-        "mbps": 90.17,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 1.35
-      },
-      {
-        "height": 720,
-        "delay": 0.98,
-        "mbps": 33.52,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 0.51
-      }
-    ],
-    "CCTV4K": [
-      {
         "height": 1080,
-        "delay": 0.14,
-        "mbps": 68.97,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 3.36
-      }
-    ],
-    "四川卫视": [
-      {
-        "height": 1080,
-        "delay": 0.09,
-        "mbps": 18.97,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 3.44
-      },
-      {
-        "height": 1080,
-        "delay": 0.12,
-        "mbps": 136.61,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 3.42
-      },
-      {
-        "height": 1080,
-        "delay": 0.14,
-        "mbps": 206.24,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 3.7
-      }
-    ],
-    "黑龙江卫视": [
-      {
-        "height": 1080,
-        "delay": 0.11,
-        "mbps": 67.44,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 3.42
-      },
-      {
-        "height": 1080,
-        "delay": 0.07,
-        "mbps": 176.23,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 3.59
-      },
-      {
-        "height": 720,
-        "delay": 0.59,
-        "mbps": 5.93,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 0.7
-      }
-    ],
-    "CCTV台球": [
-      {
-        "height": 1080,
-        "delay": 0.13,
-        "mbps": 154.52,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 3.4
-      }
-    ],
-    "江苏卫视": [
-      {
-        "height": 1080,
-        "delay": 0.13,
-        "mbps": 150.18,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 3.44
-      },
-      {
-        "height": 1080,
-        "delay": 0.12,
-        "mbps": 183.12,
+        "delay": 0.24,
+        "mbps": 50.95,
         "v6": false,
         "stable": true,
         "cn": false,
@@ -2953,84 +2923,128 @@
       },
       {
         "height": 1080,
-        "delay": 0.08,
-        "mbps": 154.92,
+        "delay": 0.24,
+        "mbps": 39.07,
         "v6": false,
         "stable": true,
         "cn": false,
         "codec": "h264",
-        "bitrate": 3.65
-      },
-      {
-        "height": 2160,
-        "delay": 1.75,
-        "mbps": 8.95,
-        "v6": false,
-        "stable": false,
-        "cn": true,
-        "codec": "h264",
-        "bitrate": 7.2
-      }
-    ],
-    "CCTV世界地理": [
-      {
-        "height": 1080,
-        "delay": 0.13,
-        "mbps": 146.18,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 3.44
-      }
-    ],
-    "湖南卫视": [
-      {
-        "height": 1080,
-        "delay": 0.08,
-        "mbps": 149.02,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 3.54
-      },
-      {
-        "height": 1080,
-        "delay": 0.13,
-        "mbps": 150.48,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 3.54
+        "bitrate": 3.61
       },
       {
         "height": 720,
-        "delay": 0.07,
-        "mbps": 60.36,
+        "delay": 0.24,
+        "mbps": 14.33,
         "v6": false,
         "stable": true,
         "cn": false,
         "codec": "h264",
-        "bitrate": 1.1
-      },
+        "bitrate": 0.84
+      }
+    ],
+    "陕西卫视": [
       {
         "height": 1080,
-        "delay": 0.77,
-        "mbps": 1.82,
+        "delay": 0.24,
+        "mbps": 69.08,
         "v6": false,
         "stable": true,
         "cn": false,
-        "codec": "hevc",
-        "bitrate": 0.51
-      }
-    ],
-    "CCTV风云剧场": [
+        "codec": "h264",
+        "bitrate": 3.33
+      },
       {
         "height": 1080,
-        "delay": 0.14,
-        "mbps": 10.73,
+        "delay": 0.24,
+        "mbps": 20.54,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 3.49
+      },
+      {
+        "height": 1080,
+        "delay": 0.37,
+        "mbps": 62.66,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 3.5
+      }
+    ],
+    "CCTV女性时尚": [
+      {
+        "height": 1080,
+        "delay": 0.18,
+        "mbps": 39.26,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 3.43
+      }
+    ],
+    "黑龙江卫视": [
+      {
+        "height": 1080,
+        "delay": 0.17,
+        "mbps": 52.5,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 3.45
+      },
+      {
+        "height": 1080,
+        "delay": 0.24,
+        "mbps": 40.2,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 3.43
+      },
+      {
+        "height": 1080,
+        "delay": 0.37,
+        "mbps": 46.4,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 3.43
+      }
+    ],
+    "甘肃卫视": [
+      {
+        "height": 1080,
+        "delay": 0.17,
+        "mbps": 53.06,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 3.46
+      },
+      {
+        "height": 1080,
+        "delay": 0.36,
+        "mbps": 43.12,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 3.39
+      }
+    ],
+    "CCTV兵器科技": [
+      {
+        "height": 1080,
+        "delay": 0.17,
+        "mbps": 19.14,
         "v6": false,
         "stable": true,
         "cn": false,
@@ -3038,91 +3052,153 @@
         "bitrate": 3.47
       }
     ],
-    "TVB娱乐新闻台": [
+    "CCTV文化精品": [
       {
         "height": 1080,
-        "delay": 0.31,
-        "mbps": 184.12,
+        "delay": 0.18,
+        "mbps": 48.93,
         "v6": false,
         "stable": true,
         "cn": false,
         "codec": "h264",
-        "bitrate": 3.26
+        "bitrate": 3.47
       }
     ],
-    "CCTV12": [
+    "CCTV5+": [
       {
         "height": 1080,
-        "delay": 0.14,
-        "mbps": 126.16,
+        "delay": 0.17,
+        "mbps": 51.53,
         "v6": false,
         "stable": true,
         "cn": false,
         "codec": "h264",
-        "bitrate": 3.5
+        "bitrate": 3.49
+      }
+    ],
+    "安徽卫视": [
+      {
+        "height": 1080,
+        "delay": 0.24,
+        "mbps": 47.09,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 3.4
       },
       {
-        "height": 720,
-        "delay": 0.07,
-        "mbps": 114.99,
+        "height": 1080,
+        "delay": 0.36,
+        "mbps": 70.69,
         "v6": false,
         "stable": true,
         "cn": false,
         "codec": "h264",
-        "bitrate": 2.26
+        "bitrate": 3.64
       },
       {
-        "height": 720,
-        "delay": 0.08,
-        "mbps": 54.48,
+        "height": 1080,
+        "delay": 0.25,
+        "mbps": 5.51,
         "v6": false,
         "stable": true,
         "cn": false,
         "codec": "h264",
-        "bitrate": 0.9
+        "bitrate": 3.42
+      },
+      {
+        "height": 1080,
+        "delay": 0.25,
+        "mbps": 5.31,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 3.55
       }
     ],
     "CCTV第一剧场": [
       {
         "height": 1080,
-        "delay": 0.13,
-        "mbps": 11.98,
+        "delay": 0.18,
+        "mbps": 34.51,
         "v6": false,
         "stable": true,
         "cn": false,
         "codec": "h264",
-        "bitrate": 3.51
+        "bitrate": 3.5
       }
     ],
-    "苏州新闻综合": [
+    "CCTV3": [
       {
         "height": 1080,
-        "delay": 0.55,
-        "mbps": 7.36,
+        "delay": 0.24,
+        "mbps": 49.23,
         "v6": false,
         "stable": true,
         "cn": false,
         "codec": "h264",
-        "bitrate": 1.14
+        "bitrate": 3.43
+      },
+      {
+        "height": 1080,
+        "delay": 0.24,
+        "mbps": 49.71,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 3.49
+      },
+      {
+        "height": 1080,
+        "delay": 0.36,
+        "mbps": 45.27,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 3.49
+      },
+      {
+        "height": 720,
+        "delay": 0.24,
+        "mbps": 10.46,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 0.59
       }
     ],
-    "美亚C+": [
+    "青海卫视": [
       {
         "height": 1080,
-        "delay": 0.55,
-        "mbps": 8.58,
+        "delay": 0.24,
+        "mbps": 52.17,
         "v6": false,
         "stable": true,
         "cn": false,
         "codec": "h264",
-        "bitrate": 2.33
+        "bitrate": 3.49
+      },
+      {
+        "height": 1080,
+        "delay": 0.36,
+        "mbps": 60.94,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 3.65
       }
     ],
     "天津卫视": [
       {
         "height": 1080,
-        "delay": 0.08,
-        "mbps": 128.04,
+        "delay": 0.17,
+        "mbps": 25.22,
         "v6": false,
         "stable": true,
         "cn": false,
@@ -3131,52 +3207,92 @@
       },
       {
         "height": 1080,
-        "delay": 0.12,
-        "mbps": 145.39,
+        "delay": 0.24,
+        "mbps": 47.96,
         "v6": false,
         "stable": true,
         "cn": false,
         "codec": "h264",
-        "bitrate": 3.56
+        "bitrate": 3.58
       },
       {
         "height": 1080,
-        "delay": 0.14,
-        "mbps": 157.27,
+        "delay": 0.37,
+        "mbps": 59.83,
         "v6": false,
         "stable": true,
         "cn": false,
         "codec": "h264",
-        "bitrate": 3.68
+        "bitrate": 3.54
       }
     ],
-    "CCTV女性时尚": [
+    "CCTV7": [
       {
         "height": 1080,
-        "delay": 0.14,
-        "mbps": 191.47,
+        "delay": 0.24,
+        "mbps": 29.3,
         "v6": false,
         "stable": true,
         "cn": false,
         "codec": "h264",
-        "bitrate": 3.52
-      }
-    ],
-    "东方卫视": [
-      {
-        "height": 1080,
-        "delay": 0.11,
-        "mbps": 183.01,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 3.56
+        "bitrate": 3.5
       },
       {
         "height": 1080,
-        "delay": 0.14,
-        "mbps": 205.73,
+        "delay": 0.24,
+        "mbps": 44.54,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 3.7
+      },
+      {
+        "height": 720,
+        "delay": 0.24,
+        "mbps": 20.97,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 1.55
+      },
+      {
+        "height": 720,
+        "delay": 0.36,
+        "mbps": 29.62,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 1.95
+      }
+    ],
+    "河南卫视": [
+      {
+        "height": 1080,
+        "delay": 0.18,
+        "mbps": 23.64,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 3.61
+      },
+      {
+        "height": 1080,
+        "delay": 0.24,
+        "mbps": 58.22,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 3.74
+      },
+      {
+        "height": 1080,
+        "delay": 0.36,
+        "mbps": 68.54,
         "v6": false,
         "stable": true,
         "cn": false,
@@ -3185,62 +3301,160 @@
       },
       {
         "height": 720,
-        "delay": 0.97,
-        "mbps": 20.77,
+        "delay": 0.68,
+        "mbps": 5.79,
         "v6": false,
         "stable": true,
         "cn": false,
         "codec": "h264",
-        "bitrate": 0.43
+        "bitrate": 0.36
       }
     ],
-    "CCTV7": [
+    "山西卫视": [
       {
         "height": 1080,
-        "delay": 0.08,
-        "mbps": 182.9,
+        "delay": 0.24,
+        "mbps": 67.31,
         "v6": false,
         "stable": true,
         "cn": false,
         "codec": "h264",
-        "bitrate": 3.63
+        "bitrate": 3.52
       },
       {
         "height": 1080,
-        "delay": 0.07,
-        "mbps": 159.17,
+        "delay": 0.36,
+        "mbps": 22.88,
         "v6": false,
         "stable": true,
         "cn": false,
         "codec": "h264",
-        "bitrate": 3.73
+        "bitrate": 3.52
+      },
+      {
+        "height": 1080,
+        "delay": 0.26,
+        "mbps": 3.84,
+        "v6": false,
+        "stable": false,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 3.46
+      }
+    ],
+    "CCTV1": [
+      {
+        "height": 1080,
+        "delay": 0.36,
+        "mbps": 33.58,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 3.37
+      },
+      {
+        "height": 1080,
+        "delay": 0.24,
+        "mbps": 48.93,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 3.57
       },
       {
         "height": 720,
-        "delay": 0.07,
-        "mbps": 60.25,
+        "delay": 0.24,
+        "mbps": 27.38,
         "v6": false,
         "stable": true,
         "cn": false,
         "codec": "h264",
-        "bitrate": 1.0
+        "bitrate": 1.66
       },
       {
         "height": 720,
-        "delay": 0.13,
-        "mbps": 60.66,
+        "delay": 0.25,
+        "mbps": 25.02,
         "v6": false,
         "stable": true,
         "cn": false,
         "codec": "h264",
-        "bitrate": 0.83
+        "bitrate": 2.94
       }
     ],
-    "甘肃卫视": [
+    "湖南电影": [
       {
         "height": 1080,
-        "delay": 0.13,
-        "mbps": 194.53,
+        "delay": 0.42,
+        "mbps": 83.04,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 3.3
+      }
+    ],
+    "TVB娱乐新闻台": [
+      {
+        "height": 1080,
+        "delay": 0.39,
+        "mbps": 105.19,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 3.34
+      }
+    ],
+    "江苏卫视": [
+      {
+        "height": 1080,
+        "delay": 0.24,
+        "mbps": 41.3,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 3.55
+      },
+      {
+        "height": 1080,
+        "delay": 0.18,
+        "mbps": 40.71,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 3.74
+      },
+      {
+        "height": 1080,
+        "delay": 0.46,
+        "mbps": 41.96,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 3.55
+      },
+      {
+        "height": 2160,
+        "delay": 1.7,
+        "mbps": 5.99,
+        "v6": false,
+        "stable": false,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 6.86
+      }
+    ],
+    "湖北卫视": [
+      {
+        "height": 1080,
+        "delay": 0.24,
+        "mbps": 54.29,
         "v6": false,
         "stable": true,
         "cn": false,
@@ -3249,96 +3463,110 @@
       },
       {
         "height": 1080,
-        "delay": 0.14,
-        "mbps": 146.03,
+        "delay": 0.36,
+        "mbps": 51.73,
         "v6": false,
         "stable": true,
         "cn": false,
         "codec": "h264",
-        "bitrate": 3.64
+        "bitrate": 3.56
       }
     ],
-    "CCTV文化精品": [
+    "苏州新闻综合": [
       {
         "height": 1080,
-        "delay": 0.13,
-        "mbps": 132.83,
+        "delay": 0.7,
+        "mbps": 7.07,
         "v6": false,
         "stable": true,
         "cn": false,
         "codec": "h264",
-        "bitrate": 3.57
+        "bitrate": 1.16
       }
     ],
-    "HOYTV": [
+    "CCTV风云音乐": [
       {
         "height": 1080,
-        "delay": 0.31,
-        "mbps": 115.91,
+        "delay": 0.18,
+        "mbps": 50.92,
         "v6": false,
         "stable": true,
         "cn": false,
         "codec": "h264",
-        "bitrate": 3.36
-      },
-      {
-        "height": 1080,
-        "delay": 0.3,
-        "mbps": 108.7,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 3.93
+        "bitrate": 3.65
       }
     ],
-    "无线新闻台": [
+    "CCTV5": [
       {
         "height": 1080,
-        "delay": 0.19,
-        "mbps": 139.13,
+        "delay": 0.24,
+        "mbps": 43.49,
         "v6": false,
         "stable": true,
         "cn": false,
         "codec": "h264",
-        "bitrate": 3.51
+        "bitrate": 3.58
       },
       {
         "height": 720,
-        "delay": 0.18,
-        "mbps": 51.33,
+        "delay": 0.66,
+        "mbps": 11.94,
         "v6": false,
         "stable": true,
         "cn": false,
         "codec": "h264",
-        "bitrate": 1.58
-      },
-      {
-        "height": 1080,
-        "delay": 0.15,
-        "mbps": 168.67,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 4.53
+        "bitrate": 1.14
       }
     ],
-    "辽宁卫视": [
+    "CCTV风云足球": [
       {
         "height": 1080,
-        "delay": 0.09,
-        "mbps": 174.6,
+        "delay": 0.18,
+        "mbps": 50.47,
         "v6": false,
         "stable": true,
         "cn": false,
         "codec": "h264",
-        "bitrate": 3.67
+        "bitrate": 3.69
+      }
+    ],
+    "CCTV台球": [
+      {
+        "height": 1080,
+        "delay": 0.18,
+        "mbps": 47.36,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 3.7
+      }
+    ],
+    "贵州卫视": [
+      {
+        "height": 1080,
+        "delay": 0.25,
+        "mbps": 39.8,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 3.61
       },
       {
         "height": 1080,
-        "delay": 0.08,
-        "mbps": 205.43,
+        "delay": 0.18,
+        "mbps": 53.08,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 3.77
+      },
+      {
+        "height": 1080,
+        "delay": 0.24,
+        "mbps": 49.26,
         "v6": false,
         "stable": true,
         "cn": false,
@@ -3347,268 +3575,162 @@
       },
       {
         "height": 1080,
-        "delay": 0.13,
-        "mbps": 182.42,
+        "delay": 0.36,
+        "mbps": 52.25,
         "v6": false,
         "stable": true,
         "cn": false,
         "codec": "h264",
-        "bitrate": 3.88
-      },
-      {
-        "height": 1080,
-        "delay": 0.09,
-        "mbps": 156.96,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 3.98
+        "bitrate": 3.93
       }
     ],
-    "CCTV11": [
+    "凤凰中文台": [
       {
         "height": 1080,
-        "delay": 0.09,
-        "mbps": 156.49,
+        "delay": 0.21,
+        "mbps": 158.25,
         "v6": false,
         "stable": true,
         "cn": false,
         "codec": "h264",
-        "bitrate": 3.67
-      },
+        "bitrate": 3.69
+      }
+    ],
+    "重庆卫视": [
       {
         "height": 1080,
-        "delay": 0.07,
-        "mbps": 173.31,
+        "delay": 0.36,
+        "mbps": 63.31,
         "v6": false,
         "stable": true,
         "cn": false,
         "codec": "h264",
-        "bitrate": 3.72
-      },
-      {
-        "height": 1080,
-        "delay": 0.14,
-        "mbps": 189.33,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 3.78
+        "bitrate": 3.54
       },
       {
         "height": 720,
-        "delay": 0.07,
-        "mbps": 95.49,
+        "delay": 1.06,
+        "mbps": 5.08,
         "v6": false,
         "stable": true,
         "cn": false,
         "codec": "h264",
-        "bitrate": 1.51
-      }
-    ],
-    "CCTV卫生健康": [
-      {
-        "height": 1080,
-        "delay": 0.14,
-        "mbps": 173.43,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 3.64
-      }
-    ],
-    "CCTV9": [
-      {
-        "height": 1080,
-        "delay": 0.08,
-        "mbps": 178.24,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 3.74
-      },
-      {
-        "height": 1080,
-        "delay": 0.11,
-        "mbps": 171.85,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 3.74
-      },
-      {
-        "height": 720,
-        "delay": 0.07,
-        "mbps": 106.15,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 1.85
-      },
-      {
-        "height": 720,
-        "delay": 0.08,
-        "mbps": 67.76,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 2.02
-      }
-    ],
-    "CCTV5+": [
-      {
-        "height": 1080,
-        "delay": 0.14,
-        "mbps": 132.11,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 3.65
-      },
-      {
-        "height": 1080,
-        "delay": 0.45,
-        "mbps": 7.88,
-        "v6": false,
-        "stable": false,
-        "cn": true,
-        "codec": "h264",
-        "bitrate": 9.96
-      },
-      {
-        "height": 1080,
-        "delay": 3.86,
-        "mbps": 10.76,
-        "v6": false,
-        "stable": false,
-        "cn": true,
-        "codec": "h264",
-        "bitrate": 9.0
-      }
-    ],
-    "象山综合": [
-      {
-        "height": 1080,
-        "delay": 0.67,
-        "mbps": 6.67,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 1.69
-      }
-    ],
-    "苏州社会经济": [
-      {
-        "height": 1080,
-        "delay": 0.75,
-        "mbps": 10.83,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 1.17
-      }
-    ],
-    "CCTV兵器科技": [
-      {
-        "height": 1080,
-        "delay": 0.14,
-        "mbps": 29.46,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 3.8
+        "bitrate": 0.49
       }
     ],
     "凤凰资讯台": [
       {
         "height": 1080,
-        "delay": 0.3,
-        "mbps": 142.36,
+        "delay": 0.23,
+        "mbps": 134.71,
         "v6": false,
         "stable": true,
         "cn": false,
         "codec": "h264",
-        "bitrate": 3.65
+        "bitrate": 3.77
       },
       {
         "height": 1080,
-        "delay": 0.39,
-        "mbps": 187.58,
+        "delay": 0.43,
+        "mbps": 167.17,
         "v6": false,
         "stable": true,
         "cn": false,
         "codec": "h264",
-        "bitrate": 3.65
+        "bitrate": 3.84
       }
     ],
-    "CCTV8": [
+    "CCTV17": [
       {
-        "height": 720,
-        "delay": 0.07,
-        "mbps": 58.09,
+        "height": 1080,
+        "delay": 0.24,
+        "mbps": 50.73,
         "v6": false,
         "stable": true,
         "cn": false,
         "codec": "h264",
-        "bitrate": 0.82
+        "bitrate": 3.8
+      },
+      {
+        "height": 1080,
+        "delay": 0.36,
+        "mbps": 44.63,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 3.68
       },
       {
         "height": 720,
-        "delay": 0.08,
-        "mbps": 56.13,
+        "delay": 0.63,
+        "mbps": 6.73,
         "v6": false,
         "stable": true,
         "cn": false,
         "codec": "h264",
-        "bitrate": 0.91
+        "bitrate": 0.64
       }
     ],
-    "CCTV2": [
+    "凤凰卫视台": [
       {
-        "height": 720,
-        "delay": 0.07,
-        "mbps": 40.08,
+        "height": 1080,
+        "delay": 0.31,
+        "mbps": 170.1,
         "v6": false,
         "stable": true,
         "cn": false,
         "codec": "h264",
-        "bitrate": 0.62
-      },
+        "bitrate": 3.73
+      }
+    ],
+    "湖南卫视": [
       {
-        "height": 720,
-        "delay": 0.08,
-        "mbps": 44.86,
+        "height": 1080,
+        "delay": 0.24,
+        "mbps": 36.96,
         "v6": false,
         "stable": true,
         "cn": false,
         "codec": "h264",
-        "bitrate": 0.69
+        "bitrate": 3.83
       },
       {
         "height": 720,
-        "delay": 0.08,
-        "mbps": 42.24,
+        "delay": 0.24,
+        "mbps": 15.6,
         "v6": false,
         "stable": true,
         "cn": false,
         "codec": "h264",
-        "bitrate": 0.93
+        "bitrate": 1.11
       },
       {
-        "height": 720,
-        "delay": 0.08,
-        "mbps": 90.33,
+        "height": 1080,
+        "delay": 0.36,
+        "mbps": 51.04,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 3.83
+      },
+      {
+        "height": 1080,
+        "delay": 2.18,
+        "mbps": 7.2,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "hevc",
+        "bitrate": 0.51
+      }
+    ],
+    "HunanEconomyChannel": [
+      {
+        "height": 1080,
+        "delay": 0.93,
+        "mbps": 27.48,
         "v6": false,
         "stable": true,
         "cn": false,
@@ -3616,23 +3738,119 @@
         "bitrate": 2.8
       }
     ],
-    "湖南娱乐": [
+    "CCTV12": [
       {
-        "height": 720,
-        "delay": 0.08,
-        "mbps": 102.81,
+        "height": 1080,
+        "delay": 0.18,
+        "mbps": 19.09,
         "v6": false,
         "stable": true,
         "cn": false,
         "codec": "h264",
-        "bitrate": 2.15
-      }
-    ],
-    "CCTV5": [
+        "bitrate": 3.94
+      },
+      {
+        "height": 1080,
+        "delay": 0.24,
+        "mbps": 52.88,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 3.89
+      },
       {
         "height": 720,
-        "delay": 0.08,
-        "mbps": 101.12,
+        "delay": 0.24,
+        "mbps": 18.84,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 1.27
+      }
+    ],
+    "CCTV15": [
+      {
+        "height": 1080,
+        "delay": 0.24,
+        "mbps": 52.51,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 3.88
+      },
+      {
+        "height": 720,
+        "delay": 0.64,
+        "mbps": 7.97,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 0.45
+      },
+      {
+        "height": 720,
+        "delay": 0.24,
+        "mbps": 36.87,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 3.58
+      },
+      {
+        "height": 720,
+        "delay": 0.24,
+        "mbps": 54.86,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 3.85
+      }
+    ],
+    "明珠台": [
+      {
+        "height": 1080,
+        "delay": 0.29,
+        "mbps": 71.21,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 3.81
+      },
+      {
+        "height": 1080,
+        "delay": 0.38,
+        "mbps": 18.81,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "hevc",
+        "bitrate": 0.71
+      }
+    ],
+    "广东新闻": [
+      {
+        "height": 720,
+        "delay": 0.17,
+        "mbps": 14.46,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 1.24
+      }
+    ],
+    "天津体育": [
+      {
+        "height": 720,
+        "delay": 0.18,
+        "mbps": 29.25,
         "v6": false,
         "stable": true,
         "cn": false,
@@ -3641,20 +3859,94 @@
       },
       {
         "height": 720,
-        "delay": 0.54,
-        "mbps": 29.92,
+        "delay": 0.37,
+        "mbps": 28.85,
         "v6": false,
         "stable": true,
         "cn": false,
         "codec": "h264",
-        "bitrate": 0.49
+        "bitrate": 1.73
       }
     ],
-    "CCTV风云音乐": [
+    "广东民生": [
+      {
+        "height": 720,
+        "delay": 0.18,
+        "mbps": 13.48,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 3.0
+      }
+    ],
+    "无线新闻台": [
+      {
+        "height": 720,
+        "delay": 0.19,
+        "mbps": 46.27,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 1.73
+      },
       {
         "height": 1080,
-        "delay": 0.13,
-        "mbps": 196.6,
+        "delay": 0.25,
+        "mbps": 302.79,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 4.05
+      },
+      {
+        "height": 1080,
+        "delay": 0.41,
+        "mbps": 140.22,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 4.05
+      }
+    ],
+    "CCTV9": [
+      {
+        "height": 1080,
+        "delay": 0.24,
+        "mbps": 22.36,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 3.91
+      },
+      {
+        "height": 720,
+        "delay": 0.24,
+        "mbps": 27.27,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 2.19
+      },
+      {
+        "height": 720,
+        "delay": 0.24,
+        "mbps": 16.37,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 1.18
+      },
+      {
+        "height": 1080,
+        "delay": 0.36,
+        "mbps": 43.7,
         "v6": false,
         "stable": true,
         "cn": false,
@@ -3662,23 +3954,129 @@
         "bitrate": 3.91
       }
     ],
-    "TVB星河": [
+    "广西新闻": [
       {
         "height": 1080,
         "delay": 0.24,
-        "mbps": 84.82,
+        "mbps": 57.18,
         "v6": false,
         "stable": true,
         "cn": false,
         "codec": "h264",
-        "bitrate": 3.77
+        "bitrate": 3.96
+      },
+      {
+        "height": 1080,
+        "delay": 0.24,
+        "mbps": 59.82,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 3.98
+      },
+      {
+        "height": 1080,
+        "delay": 0.24,
+        "mbps": 51.16,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 4.01
+      },
+      {
+        "height": 1080,
+        "delay": 0.36,
+        "mbps": 49.93,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 4.01
       }
     ],
-    "天津体育": [
+    "广西卫视": [
+      {
+        "height": 1080,
+        "delay": 0.25,
+        "mbps": 28.6,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 3.95
+      },
+      {
+        "height": 1080,
+        "delay": 0.36,
+        "mbps": 29.3,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 3.95
+      },
+      {
+        "height": 1080,
+        "delay": 0.25,
+        "mbps": 4.69,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 3.42
+      },
+      {
+        "height": 1080,
+        "delay": 0.18,
+        "mbps": 4.31,
+        "v6": false,
+        "stable": false,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 3.45
+      }
+    ],
+    "华丽翡翠台": [
+      {
+        "height": 1080,
+        "delay": 0.41,
+        "mbps": 96.15,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 3.73
+      }
+    ],
+    "CCTV8": [
       {
         "height": 720,
-        "delay": 0.12,
-        "mbps": 94.29,
+        "delay": 0.24,
+        "mbps": 24.13,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 2.08
+      },
+      {
+        "height": 720,
+        "delay": 0.24,
+        "mbps": 11.32,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 0.63
+      }
+    ],
+    "CCTV14": [
+      {
+        "height": 720,
+        "delay": 0.24,
+        "mbps": 23.09,
         "v6": false,
         "stable": true,
         "cn": false,
@@ -3687,216 +4085,144 @@
       },
       {
         "height": 720,
-        "delay": 0.13,
-        "mbps": 79.78,
+        "delay": 0.24,
+        "mbps": 16.78,
         "v6": false,
         "stable": true,
         "cn": false,
         "codec": "h264",
-        "bitrate": 1.13
-      }
-    ],
-    "广东体育": [
-      {
-        "height": 720,
-        "delay": 0.13,
-        "mbps": 87.17,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 2.18
+        "bitrate": 1.44
       },
       {
         "height": 720,
-        "delay": 0.7,
-        "mbps": 2.78,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 0.6
-      },
-      {
-        "height": 1080,
         "delay": 0.36,
-        "mbps": 102.56,
+        "mbps": 29.84,
         "v6": false,
         "stable": true,
         "cn": false,
         "codec": "h264",
-        "bitrate": 8.68
+        "bitrate": 2.28
       },
-      {
-        "height": 1080,
-        "delay": 0.45,
-        "mbps": 16.62,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 8.68
-      }
-    ],
-    "广东民生": [
       {
         "height": 720,
-        "delay": 0.13,
-        "mbps": 22.65,
+        "delay": 0.62,
+        "mbps": 7.6,
         "v6": false,
         "stable": true,
         "cn": false,
         "codec": "h264",
-        "bitrate": 0.73
+        "bitrate": 0.47
       }
     ],
-    "大湾区卫视": [
-      {
-        "height": 1080,
-        "delay": 0.08,
-        "mbps": 173.78,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 4.07
-      },
-      {
-        "height": 1080,
-        "delay": 0.08,
-        "mbps": 73.75,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 4.23
-      },
-      {
-        "height": 1080,
-        "delay": 0.12,
-        "mbps": 173.14,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 4.23
-      },
-      {
-        "height": 1080,
-        "delay": 0.13,
-        "mbps": 195.68,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 4.26
-      }
-    ],
-    "广东新闻": [
+    "湖南娱乐": [
       {
         "height": 720,
-        "delay": 0.14,
-        "mbps": 90.5,
+        "delay": 0.24,
+        "mbps": 32.74,
         "v6": false,
         "stable": true,
         "cn": false,
         "codec": "h264",
-        "bitrate": 2.02
+        "bitrate": 2.17
       }
     ],
-    "凤凰卫视台": [
+    "TVB星河": [
       {
         "height": 1080,
-        "delay": 0.32,
-        "mbps": 153.71,
+        "delay": 0.27,
+        "mbps": 80.95,
         "v6": false,
         "stable": true,
         "cn": false,
         "codec": "h264",
-        "bitrate": 3.76
+        "bitrate": 3.95
       }
     ],
-    "三沙卫视": [
+    "象山综合": [
       {
         "height": 1080,
-        "delay": 0.07,
-        "mbps": 223.68,
+        "delay": 1.08,
+        "mbps": 4.91,
         "v6": false,
         "stable": true,
         "cn": false,
         "codec": "h264",
-        "bitrate": 4.14
-      },
+        "bitrate": 1.69
+      }
+    ],
+    "YanbianCineseComprehensiveChannel": [
       {
         "height": 1080,
-        "delay": 0.08,
-        "mbps": 162.64,
+        "delay": 1.12,
+        "mbps": 18.02,
         "v6": false,
         "stable": true,
         "cn": false,
         "codec": "h264",
-        "bitrate": 4.17
-      },
-      {
-        "height": 1080,
-        "delay": 0.13,
-        "mbps": 197.3,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 4.17
-      },
-      {
-        "height": 1080,
-        "delay": 0.14,
-        "mbps": 157.53,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 4.24
+        "bitrate": 2.34
       }
     ],
     "都市剧场": [
       {
         "height": 1080,
-        "delay": 0.13,
-        "mbps": 206.62,
+        "delay": 0.17,
+        "mbps": 51.7,
         "v6": false,
         "stable": true,
         "cn": false,
         "codec": "h264",
-        "bitrate": 4.08
-      }
-    ],
-    "HunanEconomyChannel": [
-      {
-        "height": 1080,
-        "delay": 1.02,
-        "mbps": 12.21,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 2.8
+        "bitrate": 4.18
       }
     ],
     "CETV-1": [
       {
         "height": 1080,
-        "delay": 0.08,
-        "mbps": 175.51,
+        "delay": 0.17,
+        "mbps": 55.84,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 4.22
+      },
+      {
+        "height": 1080,
+        "delay": 0.24,
+        "mbps": 57.83,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 4.17
+      },
+      {
+        "height": 1080,
+        "delay": 0.36,
+        "mbps": 62.13,
         "v6": false,
         "stable": true,
         "cn": false,
         "codec": "h264",
         "bitrate": 4.19
-      },
+      }
+    ],
+    "WionNews": [
       {
         "height": 1080,
-        "delay": 0.11,
-        "mbps": 124.46,
+        "delay": 0.77,
+        "mbps": 8.76,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 3.46
+      }
+    ],
+    "云南卫视": [
+      {
+        "height": 1080,
+        "delay": 0.24,
+        "mbps": 79.72,
         "v6": false,
         "stable": true,
         "cn": false,
@@ -3905,8 +4231,114 @@
       },
       {
         "height": 1080,
-        "delay": 0.13,
-        "mbps": 183.57,
+        "delay": 0.24,
+        "mbps": 67.81,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 4.22
+      },
+      {
+        "height": 1080,
+        "delay": 0.36,
+        "mbps": 61.65,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 4.18
+      }
+    ],
+    "大湾区卫视": [
+      {
+        "height": 1080,
+        "delay": 0.18,
+        "mbps": 46.9,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 4.3
+      },
+      {
+        "height": 1080,
+        "delay": 0.24,
+        "mbps": 53.82,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 4.3
+      },
+      {
+        "height": 1080,
+        "delay": 0.24,
+        "mbps": 61.3,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 4.29
+      },
+      {
+        "height": 1080,
+        "delay": 0.36,
+        "mbps": 63.06,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 4.29
+      }
+    ],
+    "欢笑剧场": [
+      {
+        "height": 1080,
+        "delay": 0.18,
+        "mbps": 61.81,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 4.31
+      }
+    ],
+    "三沙卫视": [
+      {
+        "height": 1080,
+        "delay": 0.24,
+        "mbps": 29.97,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 4.22
+      },
+      {
+        "height": 1080,
+        "delay": 0.24,
+        "mbps": 62.55,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 4.25
+      },
+      {
+        "height": 1080,
+        "delay": 0.36,
+        "mbps": 60.34,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 4.22
+      },
+      {
+        "height": 1080,
+        "delay": 0.47,
+        "mbps": 60.35,
         "v6": false,
         "stable": true,
         "cn": false,
@@ -3914,181 +4346,75 @@
         "bitrate": 4.2
       }
     ],
-    "韩国电影2": [
+    "凤凰香港台": [
       {
-        "height": 720,
-        "delay": 0.24,
-        "mbps": 17.93,
+        "height": 1080,
+        "delay": 0.2,
+        "mbps": 317.41,
         "v6": false,
         "stable": true,
         "cn": false,
         "codec": "h264",
-        "bitrate": 2.08
+        "bitrate": 4.28
+      },
+      {
+        "height": 1080,
+        "delay": 0.41,
+        "mbps": 189.89,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 4.28
       }
     ],
     "CCTV8K": [
       {
         "height": 1080,
-        "delay": 0.11,
-        "mbps": 187.73,
+        "delay": 0.24,
+        "mbps": 60.34,
         "v6": false,
         "stable": true,
         "cn": false,
         "codec": "h264",
-        "bitrate": 4.21
+        "bitrate": 4.23
       },
-      {
-        "height": 720,
-        "delay": 0.53,
-        "mbps": 1.65,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 0.6
-      }
-    ],
-    "华丽翡翠台": [
       {
         "height": 1080,
         "delay": 0.37,
-        "mbps": 107.63,
+        "mbps": 54.75,
         "v6": false,
         "stable": true,
         "cn": false,
         "codec": "h264",
-        "bitrate": 3.87
+        "bitrate": 4.2
       }
     ],
     "广西国际": [
       {
         "height": 1080,
-        "delay": 0.08,
-        "mbps": 197.71,
+        "delay": 0.24,
+        "mbps": 61.37,
         "v6": false,
         "stable": true,
         "cn": false,
         "codec": "h264",
-        "bitrate": 4.31
+        "bitrate": 4.25
       },
       {
         "height": 1080,
-        "delay": 0.07,
-        "mbps": 222.91,
+        "delay": 0.25,
+        "mbps": 60.58,
         "v6": false,
         "stable": true,
         "cn": false,
         "codec": "h264",
-        "bitrate": 4.35
+        "bitrate": 4.27
       },
       {
         "height": 1080,
-        "delay": 0.08,
-        "mbps": 192.05,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 4.36
-      },
-      {
-        "height": 1080,
-        "delay": 0.12,
-        "mbps": 194.74,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 4.31
-      }
-    ],
-    "WionNews": [
-      {
-        "height": 1080,
-        "delay": 0.67,
-        "mbps": 11.91,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 3.57
-      }
-    ],
-    "亚洲武侠": [
-      {
-        "height": 720,
-        "delay": 0.37,
-        "mbps": 132.09,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 1.82
-      }
-    ],
-    "延边卫视": [
-      {
-        "height": 1080,
-        "delay": 1.21,
-        "mbps": 11.15,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 1.87
-      }
-    ],
-    "湖南电影": [
-      {
-        "height": 720,
-        "delay": 0.39,
-        "mbps": 29.45,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 0.99
-      }
-    ],
-    "凤凰香港台": [
-      {
-        "height": 1080,
-        "delay": 0.21,
-        "mbps": 265.76,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 4.28
-      },
-      {
-        "height": 1080,
-        "delay": 0.28,
-        "mbps": 258.63,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 4.28
-      }
-    ],
-    "欢笑剧场": [
-      {
-        "height": 1080,
-        "delay": 0.13,
-        "mbps": 187.33,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 4.42
-      }
-    ],
-    "翡翠台": [
-      {
-        "height": 1080,
-        "delay": 0.18,
-        "mbps": 135.24,
+        "delay": 0.24,
+        "mbps": 59.35,
         "v6": false,
         "stable": true,
         "cn": false,
@@ -4097,164 +4423,68 @@
       },
       {
         "height": 1080,
-        "delay": 2.4,
-        "mbps": 90.19,
+        "delay": 0.36,
+        "mbps": 61.73,
         "v6": false,
         "stable": true,
         "cn": false,
-        "codec": "hevc",
-        "bitrate": 5.02
+        "codec": "h264",
+        "bitrate": 4.25
+      }
+    ],
+    "苏州生活资讯": [
+      {
+        "height": 720,
+        "delay": 0.43,
+        "mbps": 5.95,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 0.93
+      }
+    ],
+    "亚洲武侠": [
+      {
+        "height": 720,
+        "delay": 0.43,
+        "mbps": 133.7,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 1.83
+      }
+    ],
+    "韩国电影2": [
+      {
+        "height": 720,
+        "delay": 0.44,
+        "mbps": 43.67,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 2.12
       }
     ],
     "韩国电影1": [
       {
         "height": 720,
-        "delay": 0.47,
-        "mbps": 10.26,
+        "delay": 0.44,
+        "mbps": 6.14,
         "v6": false,
         "stable": true,
         "cn": false,
         "codec": "h264",
-        "bitrate": 2.14
+        "bitrate": 1.53
       }
     ],
-    "Newsmax": [
+    "CBCNews": [
       {
         "height": 1080,
-        "delay": 0.24,
-        "mbps": 99.08,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 4.34
-      }
-    ],
-    "AstroAOD": [
-      {
-        "height": 1080,
-        "delay": 0.31,
-        "mbps": 161.76,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 4.23
-      }
-    ],
-    "TVBPlus": [
-      {
-        "height": 1080,
-        "delay": 0.14,
-        "mbps": 103.08,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 4.5
-      }
-    ],
-    "水浒传": [
-      {
-        "height": 720,
-        "delay": 0.53,
-        "mbps": 64.26,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 0.97
-      }
-    ],
-    "西游记": [
-      {
-        "height": 720,
-        "delay": 0.53,
-        "mbps": 30.22,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 0.49
-      }
-    ],
-    "南京新闻综合": [
-      {
-        "height": 720,
-        "delay": 0.54,
-        "mbps": 1.29,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 0.56
-      }
-    ],
-    "闯关东": [
-      {
-        "height": 720,
-        "delay": 0.55,
-        "mbps": 30.9,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 0.49
-      }
-    ],
-    "翡翠台北美版": [
-      {
-        "height": 1080,
-        "delay": 0.28,
-        "mbps": 211.55,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 4.36
-      }
-    ],
-    "CCTV16": [
-      {
-        "height": 720,
-        "delay": 0.59,
-        "mbps": 16.54,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 0.79
-      }
-    ],
-    "CGTN西语": [
-      {
-        "height": 1080,
-        "delay": 0.37,
-        "mbps": 12.39,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 4.33
-      }
-    ],
-    "凤凰中文台": [
-      {
-        "height": 1080,
-        "delay": 0.97,
-        "mbps": 174.2,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 3.57
-      }
-    ],
-    "CGTN法语": [
-      {
-        "height": 1080,
-        "delay": 0.47,
-        "mbps": 9.85,
+        "delay": 0.3,
+        "mbps": 225.99,
         "v6": false,
         "stable": true,
         "cn": false,
@@ -4262,35 +4492,195 @@
         "bitrate": 4.27
       }
     ],
-    "苏州生活资讯": [
+    "翡翠台": [
       {
-        "height": 720,
-        "delay": 0.69,
-        "mbps": 3.6,
+        "height": 1080,
+        "delay": 0.27,
+        "mbps": 84.43,
         "v6": false,
         "stable": true,
         "cn": false,
         "codec": "h264",
-        "bitrate": 0.81
+        "bitrate": 4.35
+      },
+      {
+        "height": 1080,
+        "delay": 0.49,
+        "mbps": 102.61,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "hevc",
+        "bitrate": 4.69
+      }
+    ],
+    "CGTN法语": [
+      {
+        "height": 1080,
+        "delay": 0.27,
+        "mbps": 13.43,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 4.37
+      }
+    ],
+    "CCTV16": [
+      {
+        "height": 720,
+        "delay": 0.58,
+        "mbps": 7.54,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 0.64
+      }
+    ],
+    "翡翠台北美版": [
+      {
+        "height": 1080,
+        "delay": 0.38,
+        "mbps": 96.74,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 4.27
+      }
+    ],
+    "Newsmax": [
+      {
+        "height": 1080,
+        "delay": 0.32,
+        "mbps": 97.86,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 4.38
+      }
+    ],
+    "广东体育": [
+      {
+        "height": 720,
+        "delay": 0.61,
+        "mbps": 5.06,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 0.31
+      },
+      {
+        "height": 720,
+        "delay": 0.86,
+        "mbps": 3.16,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 0.64
+      },
+      {
+        "height": 1080,
+        "delay": 0.28,
+        "mbps": 14.63,
+        "v6": false,
+        "stable": false,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 8.28
+      },
+      {
+        "height": 1080,
+        "delay": 1.99,
+        "mbps": 140.08,
+        "v6": false,
+        "stable": false,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 8.5
+      }
+    ],
+    "闯关东": [
+      {
+        "height": 720,
+        "delay": 0.64,
+        "mbps": 6.52,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 0.36
+      }
+    ],
+    "西游记": [
+      {
+        "height": 720,
+        "delay": 0.67,
+        "mbps": 13.34,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 1.14
+      }
+    ],
+    "DragonTVInternational": [
+      {
+        "height": 1080,
+        "delay": 1.18,
+        "mbps": 5.71,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 3.04
+      }
+    ],
+    "AstroAOD": [
+      {
+        "height": 1080,
+        "delay": 0.42,
+        "mbps": 97.22,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 4.37
+      }
+    ],
+    "水浒传": [
+      {
+        "height": 720,
+        "delay": 0.75,
+        "mbps": 5.79,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 0.67
       }
     ],
     "WildEarth": [
       {
         "height": 1080,
-        "delay": 0.15,
-        "mbps": 119.52,
+        "delay": 0.26,
+        "mbps": 40.25,
         "v6": false,
         "stable": true,
         "cn": false,
         "codec": "h264",
-        "bitrate": 4.79
+        "bitrate": 4.7
       }
     ],
     "VIUTV": [
       {
         "height": 1080,
-        "delay": 0.27,
-        "mbps": 147.07,
+        "delay": 0.34,
+        "mbps": 127.59,
         "v6": false,
         "stable": true,
         "cn": false,
@@ -4299,186 +4689,236 @@
       },
       {
         "height": 1080,
-        "delay": 0.5,
-        "mbps": 76.79,
+        "delay": 0.57,
+        "mbps": 157.15,
         "v6": false,
         "stable": true,
         "cn": false,
         "codec": "h264",
-        "bitrate": 4.71
+        "bitrate": 4.58
       }
     ],
     "苏州文化生活": [
       {
         "height": 720,
-        "delay": 0.72,
-        "mbps": 3.48,
+        "delay": 0.82,
+        "mbps": 4.88,
         "v6": false,
         "stable": true,
         "cn": false,
         "codec": "h264",
-        "bitrate": 0.86
+        "bitrate": 0.72
       }
     ],
-    "CNA": [
+    "TVBPlus": [
       {
         "height": 1080,
-        "delay": 0.09,
-        "mbps": 153.93,
+        "delay": 0.22,
+        "mbps": 100.65,
         "v6": false,
         "stable": true,
         "cn": false,
         "codec": "h264",
-        "bitrate": 4.92
-      }
-    ],
-    "TraceSports": [
-      {
-        "height": 1080,
-        "delay": 0.12,
-        "mbps": 172.03,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 4.87
-      }
-    ],
-    "苏州4K": [
-      {
-        "height": 720,
-        "delay": 0.74,
-        "mbps": 5.12,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 1.38
-      },
-      {
-        "height": 2160,
-        "delay": 1.27,
-        "mbps": 9.79,
-        "v6": false,
-        "stable": false,
-        "cn": true,
-        "codec": "h264",
-        "bitrate": 9.41
-      }
-    ],
-    "CGTN阿语": [
-      {
-        "height": 1080,
-        "delay": 0.54,
-        "mbps": 19.4,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 4.28
-      }
-    ],
-    "CBCNews": [
-      {
-        "height": 1080,
-        "delay": 0.3,
-        "mbps": 88.65,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 4.68
-      }
-    ],
-    "太谷新闻综合": [
-      {
-        "height": 768,
-        "delay": 0.62,
-        "mbps": 5.49,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 2.95
-      }
-    ],
-    "CGTN纪录": [
-      {
-        "height": 720,
-        "delay": 1.03,
-        "mbps": 11.66,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 2.28
-      }
-    ],
-    "港台电视32": [
-      {
-        "height": 1080,
-        "delay": 0.13,
-        "mbps": 129.03,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 5.43
-      }
-    ],
-    "CGTN英语": [
-      {
-        "height": 720,
-        "delay": 1.17,
-        "mbps": 11.3,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 2.19
-      }
-    ],
-    "RTArabic（阿语）": [
-      {
-        "height": 1080,
-        "delay": 1.43,
-        "mbps": 10.26,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 3.74
-      }
-    ],
-    "RTHK31": [
-      {
-        "height": 1080,
-        "delay": 0.31,
-        "mbps": 199.8,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 5.32
+        "bitrate": 5.0
       }
     ],
     "CCTV+2": [
       {
         "height": 600,
-        "delay": 0.93,
-        "mbps": 14.47,
+        "delay": 0.6,
+        "mbps": 13.69,
         "v6": false,
         "stable": true,
         "cn": false,
         "codec": "h264",
-        "bitrate": 1.67
+        "bitrate": 1.34
       }
     ],
-    "RTEspañol（西语）": [
+    "CNA": [
+      {
+        "height": 1080,
+        "delay": 0.23,
+        "mbps": 88.68,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 5.05
+      }
+    ],
+    "TraceSports": [
+      {
+        "height": 1080,
+        "delay": 0.21,
+        "mbps": 85.71,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 5.19
+      }
+    ],
+    "三立戏剧": [
+      {
+        "height": 720,
+        "delay": 0.31,
+        "mbps": 2.76,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 1.61
+      }
+    ],
+    "港台电视32": [
+      {
+        "height": 1080,
+        "delay": 0.11,
+        "mbps": 91.4,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 5.42
+      }
+    ],
+    "CGTN西语": [
+      {
+        "height": 1080,
+        "delay": 0.77,
+        "mbps": 32.36,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 4.4
+      }
+    ],
+    "CGTN纪录": [
+      {
+        "height": 720,
+        "delay": 1.11,
+        "mbps": 10.96,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 2.31
+      }
+    ],
+    "CGTN阿语": [
+      {
+        "height": 1080,
+        "delay": 0.77,
+        "mbps": 22.47,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 4.51
+      }
+    ],
+    "港台电视31": [
+      {
+        "height": 1080,
+        "delay": 0.17,
+        "mbps": 86.78,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 5.48
+      }
+    ],
+    "海峡卫视": [
+      {
+        "height": 1080,
+        "delay": 0.78,
+        "mbps": 30.01,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 4.55
+      }
+    ],
+    "RTFrançais（法语）": [
       {
         "height": 1080,
         "delay": 1.44,
-        "mbps": 11.04,
+        "mbps": 7.97,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 3.76
+      }
+    ],
+    "RTArabic（阿语）": [
+      {
+        "height": 1080,
+        "delay": 1.54,
+        "mbps": 8.85,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 3.77
+      }
+    ],
+    "CGTN": [
+      {
+        "height": 720,
+        "delay": 1.39,
+        "mbps": 10.23,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 2.21
+      }
+    ],
+    "南京新闻综合": [
+      {
+        "height": 720,
+        "delay": 1.42,
+        "mbps": 4.72,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 1.78
+      }
+    ],
+    "RTBalkan（塞尔维亚语）": [
+      {
+        "height": 1080,
+        "delay": 1.4,
+        "mbps": 7.47,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 3.85
+      }
+    ],
+    "RTDE（德语）": [
+      {
+        "height": 1080,
+        "delay": 1.52,
+        "mbps": 9.18,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 3.98
+      }
+    ],
+    "RTDocumentary（英语纪录）": [
+      {
+        "height": 1080,
+        "delay": 1.7,
+        "mbps": 8.87,
         "v6": false,
         "stable": true,
         "cn": false,
@@ -4486,257 +4926,221 @@
         "bitrate": 3.86
       }
     ],
-    "RTHK32": [
+    "RTNews（英语国际）": [
       {
         "height": 1080,
-        "delay": 0.43,
-        "mbps": 120.86,
+        "delay": 1.65,
+        "mbps": 7.99,
         "v6": false,
         "stable": true,
         "cn": false,
         "codec": "h264",
-        "bitrate": 5.28
+        "bitrate": 3.96
       }
     ],
-    "RTFrançais（法语）": [
+    "RTEspañol（西语）": [
       {
         "height": 1080,
-        "delay": 1.64,
-        "mbps": 10.06,
+        "delay": 1.7,
+        "mbps": 8.99,
         "v6": false,
         "stable": true,
         "cn": false,
         "codec": "h264",
-        "bitrate": 3.77
+        "bitrate": 3.95
+      }
+    ],
+    "CCTV4K": [
+      {
+        "height": 1080,
+        "delay": 0.18,
+        "mbps": 4.3,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 3.22
+      }
+    ],
+    "RTHK31": [
+      {
+        "height": 1080,
+        "delay": 0.41,
+        "mbps": 159.15,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 5.77
       }
     ],
     "厦门卫视": [
       {
         "height": 576,
-        "delay": 0.07,
-        "mbps": 157.63,
+        "delay": 0.24,
+        "mbps": 56.49,
         "v6": false,
         "stable": true,
         "cn": false,
         "codec": "h264",
-        "bitrate": 4.17
+        "bitrate": 4.18
       },
       {
         "height": 576,
-        "delay": 0.07,
-        "mbps": 218.15,
+        "delay": 0.24,
+        "mbps": 38.97,
         "v6": false,
         "stable": true,
         "cn": false,
         "codec": "h264",
-        "bitrate": 4.23
+        "bitrate": 4.18
       },
       {
         "height": 576,
-        "delay": 0.08,
-        "mbps": 180.27,
+        "delay": 0.24,
+        "mbps": 59.09,
         "v6": false,
         "stable": true,
         "cn": false,
         "codec": "h264",
-        "bitrate": 4.22
+        "bitrate": 4.19
       },
       {
         "height": 576,
-        "delay": 0.11,
-        "mbps": 149.92,
+        "delay": 0.36,
+        "mbps": 56.33,
         "v6": false,
         "stable": true,
         "cn": false,
         "codec": "h264",
-        "bitrate": 4.23
-      }
-    ],
-    "南京教科": [
-      {
-        "height": 720,
-        "delay": 0.75,
-        "mbps": 1.32,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 0.76
-      }
-    ],
-    "祁门综合": [
-      {
-        "height": 1080,
-        "delay": 2.57,
-        "mbps": 35.19,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 2.54
-      }
-    ],
-    "RTDE（德语）": [
-      {
-        "height": 1080,
-        "delay": 1.71,
-        "mbps": 10.48,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 3.81
-      }
-    ],
-    "RTBalkan（塞尔维亚语）": [
-      {
-        "height": 1080,
-        "delay": 1.79,
-        "mbps": 10.42,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 3.77
-      }
-    ],
-    "XizangTVChinese": [
-      {
-        "height": 1080,
-        "delay": 1.03,
-        "mbps": 4.03,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 2.62
+        "bitrate": 4.18
       }
     ],
     "ABNChina": [
       {
         "height": 360,
-        "delay": 0.17,
-        "mbps": 9.23,
+        "delay": 0.28,
+        "mbps": 3.99,
         "v6": false,
         "stable": true,
         "cn": false,
         "codec": "h264",
-        "bitrate": 0.49
-      }
-    ],
-    "CCTV+1": [
-      {
-        "height": 600,
-        "delay": 1.22,
-        "mbps": 15.46,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 1.86
-      }
-    ],
-    "港台电视31": [
-      {
-        "height": 1080,
-        "delay": 0.13,
-        "mbps": 113.83,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 6.19
-      }
-    ],
-    "YanbianCineseComprehensiveChannel": [
-      {
-        "height": 1080,
-        "delay": 1.77,
-        "mbps": 3.85,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 2.34
-      }
-    ],
-    "RTDoc-Русский（俄语纪录）": [
-      {
-        "height": 1080,
-        "delay": 1.8,
-        "mbps": 16.82,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 4.42
-      }
-    ],
-    "AnhuiTV": [
-      {
-        "height": 1080,
-        "delay": 1.35,
-        "mbps": 5.57,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 3.5
+        "bitrate": 0.41
       }
     ],
     "VoATVChina": [
       {
         "height": 1080,
-        "delay": 0.91,
-        "mbps": 34.88,
+        "delay": 0.43,
+        "mbps": 142.35,
         "v6": false,
         "stable": true,
         "cn": false,
         "codec": "h264",
-        "bitrate": 5.79
+        "bitrate": 5.8
       }
     ],
-    "RTDocumentary（英语纪录）": [
+    "南京教科": [
       {
-        "height": 1080,
-        "delay": 2.61,
-        "mbps": 10.28,
+        "height": 720,
+        "delay": 1.47,
+        "mbps": 2.59,
         "v6": false,
         "stable": true,
         "cn": false,
         "codec": "h264",
-        "bitrate": 3.87
+        "bitrate": 1.37
+      }
+    ],
+    "纬来精采": [
+      {
+        "height": 720,
+        "delay": 0.32,
+        "mbps": 2.76,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 1.84
+      }
+    ],
+    "祁门综合": [
+      {
+        "height": 1080,
+        "delay": 3.03,
+        "mbps": 64.72,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 2.81
+      }
+    ],
+    "AngelTVChinese": [
+      {
+        "height": 720,
+        "delay": 1.94,
+        "mbps": 6.31,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 2.26
+      }
+    ],
+    "RTDoc-Русский（俄语纪录）": [
+      {
+        "height": 1080,
+        "delay": 1.79,
+        "mbps": 13.58,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 4.23
+      }
+    ],
+    "RTHK32": [
+      {
+        "height": 1080,
+        "delay": 0.51,
+        "mbps": 176.5,
+        "v6": false,
+        "stable": true,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 6.08
       }
     ],
     "大立电视台": [
       {
         "height": 720,
-        "delay": 0.95,
-        "mbps": 10.33,
+        "delay": 0.72,
+        "mbps": 18.37,
         "v6": false,
         "stable": true,
         "cn": false,
         "codec": "h264",
-        "bitrate": 4.76
+        "bitrate": 4.85
       }
     ],
-    "海峡卫视": [
+    "NeiMonggolTV": [
       {
-        "height": 360,
-        "delay": 1.09,
-        "mbps": 4.41,
+        "height": 720,
+        "delay": 1.4,
+        "mbps": 5.95,
         "v6": false,
         "stable": true,
         "cn": false,
         "codec": "h264",
-        "bitrate": 0.37
+        "bitrate": 3.39
       }
     ],
     "韩国EBS少儿": [
       {
         "height": 360,
-        "delay": 1.22,
-        "mbps": 4.92,
+        "delay": 1.04,
+        "mbps": 5.34,
         "v6": false,
         "stable": true,
         "cn": false,
@@ -4747,8 +5151,8 @@
     "福建综合": [
       {
         "height": 360,
-        "delay": 1.48,
-        "mbps": 4.68,
+        "delay": 1.31,
+        "mbps": 5.37,
         "v6": false,
         "stable": true,
         "cn": false,
@@ -4756,338 +5160,194 @@
         "bitrate": 0.37
       }
     ],
-    "NeiMonggolTV": [
-      {
-        "height": 720,
-        "delay": 2.16,
-        "mbps": 5.99,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 3.44
-      }
-    ],
-    "海宁新闻综合": [
-      {
-        "height": 720,
-        "delay": 1.39,
-        "mbps": 2.03,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 1.46
-      }
-    ],
-    "TVBRICSChinese": [
-      {
-        "height": 1080,
-        "delay": 2.48,
-        "mbps": 16.17,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 5.84
-      }
-    ],
-    "RTNews（英语国际）": [
-      {
-        "height": 1080,
-        "delay": 4.94,
-        "mbps": 9.98,
-        "v6": false,
-        "stable": true,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 3.85
-      }
-    ],
-    "余杭未来E": [
-      {
-        "height": 1080,
-        "delay": 0.53,
-        "mbps": 7.88,
-        "v6": false,
-        "stable": false,
-        "cn": true,
-        "codec": "h264",
-        "bitrate": 2.99
-      }
-    ],
-    "文成新闻综合": [
-      {
-        "height": 720,
-        "delay": 0.45,
-        "mbps": 4.46,
-        "v6": false,
-        "stable": false,
-        "cn": true,
-        "codec": "h264",
-        "bitrate": 1.64
-      }
-    ],
-    "云和新闻综合": [
-      {
-        "height": 720,
-        "delay": 0.49,
-        "mbps": 7.29,
-        "v6": false,
-        "stable": false,
-        "cn": true,
-        "codec": "h264",
-        "bitrate": 2.65
-      }
-    ],
-    "缙云新闻综合": [
-      {
-        "height": 720,
-        "delay": 0.51,
-        "mbps": 6.17,
-        "v6": false,
-        "stable": false,
-        "cn": true,
-        "codec": "h264",
-        "bitrate": 1.61
-      }
-    ],
-    "余姚姚江文化": [
-      {
-        "height": 576,
-        "delay": 0.49,
-        "mbps": 3.21,
-        "v6": false,
-        "stable": false,
-        "cn": true,
-        "codec": "h264",
-        "bitrate": 0.88
-      }
-    ],
-    "梨园": [
-      {
-        "height": 1080,
-        "delay": 1.06,
-        "mbps": 2.77,
-        "v6": false,
-        "stable": false,
-        "cn": true,
-        "codec": "h264",
-        "bitrate": 2.48
-      }
-    ],
-    "嘉峪关综合": [
-      {
-        "height": 1080,
-        "delay": 5.65,
-        "mbps": 8.77,
-        "v6": false,
-        "stable": false,
-        "cn": true,
-        "codec": "h264",
-        "bitrate": 2.29
-      }
-    ],
-    "江夏新闻综合": [
-      {
-        "height": 576,
-        "delay": 0.69,
-        "mbps": 1.82,
-        "v6": false,
-        "stable": false,
-        "cn": true,
-        "codec": "h264",
-        "bitrate": 1.58
-      }
-    ],
-    "松阳综合": [
-      {
-        "height": 1080,
-        "delay": 0.52,
-        "mbps": 13.65,
-        "v6": false,
-        "stable": false,
-        "cn": true,
-        "codec": "h264",
-        "bitrate": 8.37
-      }
-    ],
-    "FujianStraitsTV": [
+    "荆门新闻综合": [
       {
         "height": 1080,
         "delay": 0.45,
-        "mbps": 3.96,
+        "mbps": 3.45,
         "v6": false,
         "stable": false,
         "cn": true,
-        "codec": "hevc",
-        "bitrate": 3.63
+        "codec": "h264",
+        "bitrate": 1.25
       }
     ],
-    "FujianChildren'sChannel": [
+    "JingmenComprehensiveNewsChannel": [
       {
         "height": 1080,
-        "delay": 0.78,
+        "delay": 0.97,
+        "mbps": 2.91,
+        "v6": false,
+        "stable": false,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 1.25
+      }
+    ],
+    "YichangSanxiaGeneralChannel": [
+      {
+        "height": 1080,
+        "delay": 1.07,
+        "mbps": 26.94,
+        "v6": false,
+        "stable": false,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 7.8
+      }
+    ],
+    "来宾综合": [
+      {
+        "height": 1080,
+        "delay": 1.35,
+        "mbps": 3.25,
+        "v6": false,
+        "stable": false,
+        "cn": true,
+        "codec": "h264",
+        "bitrate": 3.23
+      }
+    ],
+    "汶川新闻综合": [
+      {
+        "height": 720,
+        "delay": 0.95,
         "mbps": 4.32,
         "v6": false,
         "stable": false,
         "cn": true,
-        "codec": "hevc",
-        "bitrate": 3.75
+        "codec": "h264",
+        "bitrate": 4.23
       }
     ],
-    "镇江新闻综合": [
+    "ChifengComprehensiveNewsChanel": [
       {
         "height": 1080,
-        "delay": 1.11,
-        "mbps": 4.51,
+        "delay": 1.61,
+        "mbps": 1.66,
         "v6": false,
         "stable": false,
         "cn": true,
         "codec": "h264",
-        "bitrate": 4.24
+        "bitrate": 2.17
       }
     ],
-    "湖州新闻综合": [
+    "德惠综合": [
       {
-        "height": 720,
-        "delay": 0.52,
-        "mbps": 1.21,
-        "v6": false,
-        "stable": false,
-        "cn": true,
-        "codec": "h264",
-        "bitrate": 1.58
-      }
-    ],
-    "万荣综合": [
-      {
-        "height": 720,
-        "delay": 0.73,
-        "mbps": 2.46,
-        "v6": false,
-        "stable": false,
-        "cn": true,
-        "codec": "h264",
-        "bitrate": 3.1
-      }
-    ],
-    "XinjiangTV8": [
-      {
-        "height": 1080,
+        "height": 576,
         "delay": 0.57,
-        "mbps": 10.28,
+        "mbps": 1.47,
         "v6": false,
         "stable": false,
         "cn": true,
         "codec": "h264",
-        "bitrate": 8.77
+        "bitrate": 1.83
       }
     ],
-    "辽宁公共": [
+    "东丰": [
       {
-        "height": 1080,
-        "delay": 0.45,
-        "mbps": 10.24,
+        "height": 576,
+        "delay": 0.47,
+        "mbps": 0.66,
         "v6": false,
         "stable": false,
         "cn": true,
         "codec": "h264",
-        "bitrate": 8.95
+        "bitrate": 1.09
       }
     ],
-    "朝阳新闻综合": [
+    "CCTV+1": [
       {
-        "height": 1080,
-        "delay": 0.45,
-        "mbps": 9.64,
-        "v6": false,
-        "stable": false,
-        "cn": true,
-        "codec": "h264",
-        "bitrate": 8.97
-      }
-    ],
-    "湖州文化娱乐": [
-      {
-        "height": 720,
-        "delay": 0.59,
-        "mbps": 4.24,
-        "v6": false,
-        "stable": false,
-        "cn": true,
-        "codec": "h264",
-        "bitrate": 6.59
-      }
-    ],
-    "天祝综合": [
-      {
-        "height": 1080,
-        "delay": 4.04,
-        "mbps": 10.64,
-        "v6": false,
-        "stable": false,
-        "cn": true,
-        "codec": "h264",
-        "bitrate": 19.59
-      }
-    ],
-    "Arirang": [
-      {
-        "height": 1080,
-        "delay": 0.29,
-        "mbps": 3.67,
+        "height": 600,
+        "delay": 1.08,
+        "mbps": 9.18,
         "v6": false,
         "stable": false,
         "cn": false,
         "codec": "h264",
-        "bitrate": 3.13
+        "bitrate": 1.11
+      }
+    ],
+    "CCTV高尔夫网球": [
+      {
+        "height": 1080,
+        "delay": 0.18,
+        "mbps": 4.11,
+        "v6": false,
+        "stable": false,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 3.32
+      }
+    ],
+    "AnhuiTV": [
+      {
+        "height": 1080,
+        "delay": 1.21,
+        "mbps": 3.59,
+        "v6": false,
+        "stable": false,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 3.02
       }
     ],
     "人间卫视": [
       {
         "height": 720,
         "delay": 0.69,
-        "mbps": 2.35,
+        "mbps": 2.59,
         "v6": false,
         "stable": false,
         "cn": false,
         "codec": "h264",
-        "bitrate": 2.31
+        "bitrate": 2.24
       },
       {
         "height": 720,
-        "delay": 0.5,
-        "mbps": 1.7,
+        "delay": 0.49,
+        "mbps": 2.38,
         "v6": false,
         "stable": false,
         "cn": false,
         "codec": "h264",
-        "bitrate": 2.17
+        "bitrate": 2.27
+      }
+    ],
+    "XizangTVChinese": [
+      {
+        "height": 1080,
+        "delay": 1.26,
+        "mbps": 4.79,
+        "v6": false,
+        "stable": false,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 4.26
+      }
+    ],
+    "Arirang": [
+      {
+        "height": 1080,
+        "delay": 0.49,
+        "mbps": 3.55,
+        "v6": false,
+        "stable": false,
+        "cn": false,
+        "codec": "h264",
+        "bitrate": 4.28
       }
     ],
     "津南一套": [
       {
         "height": 576,
-        "delay": 6.83,
-        "mbps": 21.97,
+        "delay": 7.44,
+        "mbps": 48.24,
         "v6": false,
         "stable": false,
         "cn": false,
         "codec": "h264",
-        "bitrate": 0.6
-      }
-    ],
-    "DragonTVInternational": [
-      {
-        "height": 1080,
-        "delay": 1.3,
-        "mbps": 2.66,
-        "v6": false,
-        "stable": false,
-        "cn": false,
-        "codec": "h264",
-        "bitrate": 4.43
+        "bitrate": 0.61
       }
     ]
   }
